@@ -126,7 +126,7 @@ async function news() {
     }
   }
   const seen = new Set(), minDate = new Date(Date.now() - 30 * 864e5).toISOString();
-  const junk = /^(результат|статистика|прогноз|ставк)|букмекер|коэффициент/i;
+  const junk = /^(результат|статистика|прогноз|ставк)|букмекер|коэффициент|рубин ялта|хоккей|волейбол/i;
   const out = items.filter(n => n.title && /рубин/i.test(n.title) && !junk.test(n.title) && n.date > minDate
       && !/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.source + n.title) && !seen.has(n.title.toLowerCase()) && seen.add(n.title.toLowerCase()))
     .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
