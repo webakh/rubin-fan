@@ -1101,6 +1101,13 @@
  },
  "news": [
   {
+   "title": "Бывший футболист «Рубина» Нобоа стал почётным консулом России в Эквадоре",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFNSaF9jaVVEUmt3Nkhqd0lRUlNpbm1uZWpJMzl3eXdsdjB6YUJQY3l6Rm84TEtqbzR5MzNGeE80ZTNJRFNoci16eGRnNXY4ZlFPRjNSeDBYUDNwNGUzd01ZVVR4dnZ5Z0dCczI4NXBPTXljYVl6ZWJHX3owS09lYXZnS3h6R1Q5QnVodTctWGN4V1N0RzdPYWR6LVpWMkN6Z3VCYm9sNW1yT2w1RlRqdHNiR2ZkNWPSAboBQVVfeXFMTWVYZmd3WTlYZE1KcDRkTVlhNzJGME04WmZEZ18wdTJibFFQMjBvSFJPcUZfNk5hTmZMVEpsa2lYc3NVNmVXLTdZQjlzTWlsTnVDZXd6STFBRUhWSzdpRmtycEl5TS15WFdOSlk4djhROEpHSFNHTjljMm5tbGNPVklwWlpfcUdwN0ZOQ1U1Q005b1YyQllLWEdJRjJ2WGZ0UGpkTll2TmFteTdyWjcwbGhpbHRGcUdobFZB?oc=5",
+   "date": "2026-12-12T12:06:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» утвердил Кузьмина на минимальную зарплату",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjJRQ2pHV2FZNkthTVhRdkVHaWlWQ1M4akZYMTN4QmNrYWZ6TlNBcjYtZ0ozUnpXbmJ5R1g3bk1oRVo0SHA5cUhyT2FVVW8wREVmb0xBaFdWRHdNb0JUcjdfMDY0LWt1N2huMVlDQWs5RzZEUkVKTEI2MFM1SVo3LWtCN0NGOXhMQ2l0NTRJbW1LRWk1aklfOTMtREVrdw?oc=5",
@@ -1119,13 +1126,6 @@
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0RPMGIwQ1NSNWlTV0ZZU05WekgxX1Y5c1VjTjZUbllEVG1iQ0V5X2dlazZvYTVPamtWWDItZjRRblBHbEdRbU91NWRRbXU1WUJDbjRhNWVjSGdtcDU2UHBOdGliT0JzX01DaS1xczFIYVZhS0RveTRvY1NneU4yd2VnWk9MM0JndlZ1ajItTFRjaXNKcUpubGVzOA?oc=5",
    "date": "2026-12-12T10:14:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» договорился с главным тренером",
-   "source": "Бомбардир",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrNm01ZW5MdGNkRzZqaTFrbUl6TlAwRzZ2T2ZFNTdDd0VnWjdXd0xlVS1Ub1dpdFRabmQwbHZjVGVmNXpMdnRfLVc4X3Z6aEUxLVFfRmdQenFpaHRqbVgtcWpNcl84cndrTjRwWXQyZXhsMUJndEd3M1FB0gFMQVVfeXFMTk5KQTV6U1V3WEZvc0NCbER6Z2JScG1UTi1JSGZFVy1PWTF6RHF6ZkZNUWZRLURDY3Z3QmQxYUJockJuMmRPbFZCd1VmVA?oc=5",
-   "date": "2026-12-12T09:24:00.000Z",
    "transfer": false
   },
   {
@@ -1185,13 +1185,6 @@
    "transfer": false
   },
   {
-   "title": "«Динамо» осталось в Казани после матча с «Рубином»",
-   "source": "Реальное время",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTm02aENINUxDaE1ZVS0wUXZGdEZYRURadHBHam1UZ0hsLWQ4WnZZZWFNbDBUVWN1dFJzSDhMRHdGM2l0OWsyNEVjU3RHY2hteEhFZTEzeENqbUVfaXVLRy1ZSFR6M3hzN2ppNkwwSDR5cG9ReHBhVzJRLW55eTVOOVJoZDVUVDhkNGJ3?oc=5",
-   "date": "2026-12-10T10:58:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Радимов: «При Кузьмине «Рубин» знает, что делать на поле»",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbURMQWlZd2pRTWsxQ3FQVl9pOXdBNjMzZ0x1YTlpQXJ4dnZscEFuWEJVU0tNTWlhQTU2TVQwM1RPdmpNbU40ckRmTmtfc1BwbnUwT3piQy10QldMUVlJQlRNcHo4ZzZKcjItQ21TcFJqVUxxU2lSNC0yUFBhVFBRaXNaV0EwajkzX0doa1BqUnd3aFJFQjg3bdIBngFBVV95cUxQclVta24zbG40TVo0bGI4dzNaUVBhT1JaRWpzVHNPMXpXSUJOMUVZUU1Wa1d2NTF0V25UcnNrLVEzZ0U3TzRoX1R6bTB0blBNeEpmMWJjVDA3WFlmV29pV2k1Y0taRFVxbkc5cEF0MFQ5NThMNkFqb1BkUHREeWxVdEJxTzI0d1ZSbVVDSnhjMFN1QlFENHVOTXhoOEg5UQ?oc=5",
@@ -1199,24 +1192,10 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» начнет весеннюю часть сезона матчем с лидером чемпионата",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXY4ZGNzSjVnSWY4LVR5Rk5nR2plU01YMGN2Y0lDT3FsYnUtNDRlemdmVnJZXzJzVzJSZzBVS2Q5aVlBa2xoaVA4V2c3RkIxc1R1VGxwU3pIdllLUk44ZVIxQzNmaHgwbURfWHZXaHFGMlRTaHVKeGdiRFh3TVlNc3I0RFBIM2xFUXFPNnNtY0RHOThxUU5BSFp0Zk5jbDN6SEg2NGRoMmVfdU5sRVNV0gG0AUFVX3lxTE9pdVZZdjhtTjlYeDcxUjFIU0x0U095bXQ4Tnl3ai1XX0FoR2YtaDRiWkl6dlh4aXQxMko4Ym9VcTlteHRNNi0xQlhiSEx0UF8tNDFpVjNHMTc3ckRFTHprWEk1NG90bE51eGVxZG82Y2dOT1o2dUYyOEliRG14Ti1DcE5RRHltbU5INXNzNTNsSGs0dm9mQU5UdHVmUGRIa1FPOE9sTVJGRTgtRjViTkJ5aFdTaQ?oc=5",
-   "date": "2026-12-10T08:18:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "«VAR вносит сумятицу»: по делу ли «Рубин» уступил «Динамо» на глазах у Минниханова?",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNC1uUk1NNmRUczRkWm5uRmFVWEpsaUg5ZWV4cVBCcjY4cFRuYV9obWFRWFJXVDZwZ1BqQ2dKTEFqT3dzVmFidVhkejZqM2QzazRaME5GMjdUU2dyRWVKbDltbXpMcFVDc0hPeXBjM002U1IyWHBCNVhObnpYMWg5NFY0WWdnOFZYVTZNNVcwLVBady1QZVJsYg?oc=5",
    "date": "2026-12-09T22:15:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Футболистки «Зенита» разгромили «Рубин» в матче Суперлиги",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU9Rc1hJZ2ZQYnJRVmpobGVDU2g4UWh6SFpSZGNRRExEV1ctSFlsR1lEWlJOSEowSjl6SVVWaTRaZmdjeW9sU1lqbHNYd0VkcjJNbkNyQjVBSHhiNDZJY1lyM0JEcTJKdG1fUy1PWmhEeTFpTE0xUUtMRFJGYWV6b2lPM2RXdkV0OS1vaEloTGJBOTRJUjlBX3NyYmpfSnJUUkczQV9ndXBXOERickwwWg?oc=5",
-   "date": "2026-12-09T19:56:19.000Z",
    "transfer": false
   },
   {
@@ -1269,10 +1248,17 @@
    "transfer": false
   },
   {
-   "title": "Краснодар — Рубин: прогноз и ставка Павла Яковлева 06.12.2026",
-   "source": "Рейтинг Букмекеров",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3V6TE14cXZ6VlFjTTMxX0tWWldoSE84U3MxU0d3MndpV0txRzc3aHBmOGx6TnZ6OWxwNTVuNXctRGdxamxKNWo4UDdlX05kWUVZOG9KX2FONDFUeUZSYmxVWU45ZXJVM0ZmMTllM1plb2xoVzJ0cE41alNsSDFRNXFoVEphY3ppZTVQTnd3?oc=5",
-   "date": "2026-12-07T08:29:46.000Z",
+   "title": "Игрок «Рубина» Сааведра обозначил свою позицию по Кузьмину",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1BCRUYtdFZySkROT1p1NFdwV1FjMHdWcklWWHhUTkF5MFRWQnY2eVFmM0ZYa3VZZmFXempkeERBUm9USmg1ekRrUDN0azlFeG1kdk1aUkp1UzBtNTJydTkycFN3ZGdJMkxmR3JIbjBsMWIyeDM5emJuT0I0ZkctUm1SRXZHYnlJbFRadWF1aFNnelQyVkNnUFBDcmdFbzJpUU5sbWJ6WWhQcTBOd1E?oc=5",
+   "date": "2026-12-07T08:49:12.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Важная победа». Хавбек «Краснодара» Черников подвёл итоги матча с «Рубином»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWW1YakpPbjBlc0FISVgzUnRVeC1pM3JqU256ak83cE5fVEY0dEJlUS14Rjk4ZXZqUGhoQnE4c3dmN0JIV3AteFhFekdkV2tIZWRKZndLS3Z4TVFidEEzUHNDTXVTUzVKUVp6bGExNFZ1MndHZEFJbWZKc08yQ0hGYjdoTl9GeGhWOHNsNE9ISEpWS0lnS3Qyd0kya3MzRHN3b3VMODRaSTM3TndmOVBlVktiUGI5Rks4d3JjVG15cEVrV0pFTkE?oc=5",
+   "date": "2026-12-07T08:31:34.000Z",
    "transfer": false
   },
   {
@@ -1309,6 +1295,20 @@
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSU5xUlFwNXZMS0hPbWRuYVQ2UURmelhWZWEyOUZZV2hzUmVfXzlLQXA2c3JZa3d0RDlpSVNwdWpYU1VTY19mb0k0Vm1lMVVqMnE2cHpKUTJtMEw0VTBIdml0WHJRX3JrU0lwUm1CUi1IanFVaTczN04waHBJV1l6RWhGVXhTdXVKdnNWc1dsVk1vT0h3bWZfT2lmalpqbnB0NWRMemtINVlWanVwc1ViVi1FcEZWNVplaUl1MHh1Z1B3Y0dtRUNXY01Uekc3RzR0MUVwSk13NG5kaGI4VFZoemdLZDQyVGgyMHhveV85WTFPbk5ZRWtoc0RVdWE?oc=5",
    "date": "2026-12-06T20:34:32.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Мы в гонке». Магомед Оздоев — после победы «Краснодара» над «Рубином»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2xoM2dnYkdNVnREUFhpQ2NqVDlXSUQwX1JOeEt4VDhMc0JQS3ZndnYyTEx0LVplQ1BGYUVQLXFuMnBwR0ozTnpMeEVGZ1VZRGQ0ekRqV3NkY2VWVXJwNGk1NGdsMHVhZ0FYLWljbG9CaDVidUhtaXFHTTVxNV9LcVVjMEdwZGJROEYtWjFlb3V5Y3dua2wtYUF5RXhsYkNG?oc=5",
+   "date": "2026-12-06T20:27:23.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Тренер «Краснодара» Мусаев прокомментировал победу над «Рубином» в 17-м туре РПЛ",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLUhndmhic1BLOHQwN3Vra2JYWkpWY0I4bHN0cEduNkNiNnQ4M3dobHdwOTRXakpZTmtlZXd2VzFjSk5wRVBKWDRBM183M01MdHNEc2ZPTEQwWG9PSzdiS1dLWDBWMDVYYTBOSm1nb095MWNqbDJEdHFhdkJOdFpOUGltallwN3hlM0xmeThnZmplUGtvNXJ3bi1CUExrdjI2UldjNVllSGtLbjc0aVBTeDl2dmd3Yl9IcUpGdlo0TUUxMlZ4X05MWg?oc=5",
+   "date": "2026-12-06T20:23:32.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-12T11:31:41.568Z",
+ "updated": "2026-12-12T12:33:30.410Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
