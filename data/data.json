@@ -484,7 +484,190 @@
     "venue": "Kazan Arena"
    }
   ],
-  "upcoming": []
+  "upcoming": [
+   {
+    "id": "401879783",
+    "date": "2027-02-28T16:45Z",
+    "comp": "РПЛ",
+    "home": "Динамо",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "2/28 - 11:45 AM EST",
+    "venue": "VTB Arena"
+   },
+   {
+    "id": "401879771",
+    "date": "2027-03-07T17:00Z",
+    "comp": "РПЛ",
+    "home": "Ахмат",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "3/7 - 12:00 PM EST",
+    "venue": "Akhmat-Arena"
+   },
+   {
+    "id": "401879762",
+    "date": "2027-03-13T14:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Ростов",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "3/13 - 9:30 AM EST",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879753",
+    "date": "2027-03-21T11:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Спартак",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "3/21 - 7:00 AM EDT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879748",
+    "date": "2027-04-04T18:00Z",
+    "comp": "РПЛ",
+    "home": "Оренбург",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Gazovik Stadium"
+   },
+   {
+    "id": "401879742",
+    "date": "2027-04-11T18:00Z",
+    "comp": "РПЛ",
+    "home": "Динамо Мх",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Anzhi Arena"
+   },
+   {
+    "id": "401879730",
+    "date": "2027-04-18T18:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Балтика",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879721",
+    "date": "2027-04-25T18:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Локомотив",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879712",
+    "date": "2027-05-02T18:00Z",
+    "comp": "РПЛ",
+    "home": "Факел",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Stadion Fakel"
+   },
+   {
+    "id": "401879709",
+    "date": "2027-05-09T18:00Z",
+    "comp": "РПЛ",
+    "home": "Крылья Советов",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Samara Arena"
+   },
+   {
+    "id": "401879699",
+    "date": "2027-05-16T18:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "ЦСКА",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879690",
+    "date": "2027-05-23T18:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Родина",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879490",
+    "date": "2027-05-29T18:00Z",
+    "comp": "РПЛ",
+    "home": "Зенит",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "",
+    "res": "",
+    "done": false,
+    "status": "TBD",
+    "venue": "Saint Petersburg Stadium"
+   }
+  ]
  },
  "squad": {
   "gk": [
@@ -708,45 +891,31 @@
  },
  "news": [
   {
-   "title": "Результат Ростов vs Рубин Казань (1-2) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VT0E0dEx5NWNNNHplSmYtdWFDYlVzRi1iVHZKMDJEaFdqcG12WDlKaUpsb2lWbGl4T3RTVTVoemJnZ0ctcFdwS2oyR1d3RW5kWlJz?oc=5",
-   "date": "2026-12-12T01:21:47.000Z",
+   "title": "Экс-футболист «Рубина» и «Зенита» Нобоа стал почётным консулом России в Эквадоре",
+   "source": "Рейтинг Букмекеров",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVzNobG9WUFV0c0FvVlZKQk0zSHhaNG9KRkkyd1FZX1dFekQtQmozbjRoSlhyOUZ6Tjh1clkxYjc4dmo0RGVsX19QY1BUZ25VYk93YmpabUgwTWd6dm1ZWDB2VW5yMnNXWUk2N0k0c01wRzhtTGxNdXNDZUl2Z3ZMZlpNdGIybDJ0YWl0WkhWZUtzRnp1c3M4S1h4UVVxU242VlJfNGNmb3VXTTlYS0Fsenp3?oc=5",
+   "date": "2026-12-11T19:30:44.000Z",
    "transfer": false
   },
   {
-   "title": "Результат Anzhi vs Рубин Казань (1-1) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tRWFJV2M4Y0NqUzNkY0lYRlJQYzVIaVE3elNOVndrV1N5VUJ2cl9ZdnU4QWhYeU1Wb1V1NDAyTjI2c0pKQ2VNb3VnSVdwUEtfTDdj?oc=5",
-   "date": "2026-12-11T22:58:33.000Z",
+   "title": "Рахимов отказался выделять футболиста «Рубина», которого забрал бы в другой клуб",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamlfd3JoeDhHeTJILW5YQjh4LVJ3MHVGQ2lPNC05T0ZkQm9rMTFZNWI0S2p1YWYtUlhXUFlDM0F5a0szc2psQ1NhRUpiUGQ0X3doc3lwSWFMekEzeFZ2UUowSHptT1RMMFRfUTlya1dpMjEycml1RmNFeVJkUHZIcURkZ01WMl93amJPVGViNjhaLTZ2TWlqQkZGN21taGJGd28yVDBZcnAwb0l2OEZGMWdBQ0doVUVpNWhF0gHAAUFVX3lxTE5BX2NRdU1MYmM4X1FMZl8xRGs4OU9kTGpxZC1ycGU1OTFYU3AtY0NaTGVhZXYtSXJJZjJ1TGVvQlYyMVplaEp2bGF2aDV2T2pGQkhjeGZQNGVLV3o4eVFNaFNhVUVtLUxIT0VjVEc3cHljZjFRTUdxSDMteHBydkNSQmM4bFdsa2VBYTc0c3RXX2pocjd3MzdxWEZ6Ui11azdqXzBwZElQeEV1OWNpQ3d2TXV0THhpRzZIM0h5SThCMg?oc=5",
+   "date": "2026-12-11T10:00:00.000Z",
    "transfer": false
   },
   {
-   "title": "Результат Зенит vs Рубин Казань (1-2) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxdWw2UWU5VEpzVXhncVJOWjVST0hmaGhvSDFIcWN0bmdaTUg3VDVzenZjMHBhSlNhOVFzaEROclZ1cDlZZ0dxMGRuOWJ5TUkzQXcw?oc=5",
-   "date": "2026-12-11T21:50:36.000Z",
+   "title": "«Рубин» зимой проведет три сбора в Турции",
+   "source": "Газета «Республика Татарстан",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EcXdPYVRDMDVtcnZLa0NzaU56UlVIUXNiMmpLdUNmNUhoSFc0QXh6UzM1WEF6N0oyc1ZCOE9vYjBic2l5cUdSVFdybGtJU3dIREQwbTdiMEVzTF9PcUx6ODd4azZsMDluSEJiOEVNVGtRYV9UTlB2YndWekI?oc=5",
+   "date": "2026-12-11T09:33:00.000Z",
    "transfer": false
   },
   {
-   "title": "Статистика голов Рубин Казань 2023/24: ТБ 2,5, обе забьют и сухие матчи",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HR0FFS2FkT19aM29VSmh2OHQ4aW1rU0NCN2s2ajFIcEFHUF9zU0JhV2g3X1FoTXR5dm9RZTFxek00MU1YMVhkMEtrTFNycXZPYTBjeGRWMVhacWhnbjRFMkd6MA?oc=5",
-   "date": "2026-12-11T14:49:35.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Статистика голов Рубин Казань 2024/25 (Кубок России): ТБ 2,5, обе забьют и сухие матчи | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4weGNjLVJ4ZkdLQjc2TFZ1eDdldHY0aE1YQTRtS0VSblFudkdpLW10YnFxVDQ2ZmUxNWpNbElaaFJoemZ4QlJyb2w1dWhVbGhqN1FqSURfcm9IcXlQWm9NVEZhNA?oc=5",
-   "date": "2026-12-11T11:48:56.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Статистика голов Рубин Казань 2012/13: ТБ 2,5, обе забьют и сухие матчи",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82WWlybVhSN2Z4LXoyeFh1anRueVRLUFhFZGZMUFRqNWZKaW5TdmpJanJ4T2tnZ2ZyZmZfLVlsbFJXMVFvRzduY1pBU2JUT05fVzVha3lFWDFNVnlzTHNLd2V3?oc=5",
-   "date": "2026-12-11T09:36:27.000Z",
+   "title": "Игрок «Рубина» Иву: «Мы доверяем Кузьмину»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON3VIazVyc0d5SkZnbE13a0tEblMtbkVJN0pDSm1YNVUtMTY0YjlaRExiLUViX3lhOXhEVzhUQVd6S2FaTk41YTJmbW9UdndIaVhmRXdsOWRkNDZLQi14bHVqMThJNE1aT3NjQmZuLXJydkZya2wyYkx0RjU1VE1DVXdJclVFbG11anhKYUJmUVZvMGM?oc=5",
+   "date": "2026-12-11T08:09:45.000Z",
    "transfer": false
   },
   {
@@ -757,31 +926,59 @@
    "transfer": false
   },
   {
-   "title": "Результат Рубин Казань vs СКА-Хабаровск (3-1) – Первая лига (ФНЛ): составы и статистика | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DV01RVVlDa3NXVzc5MWJnTXYyN0VWQTZOR0ZoT2d3UkpNZ3hzcEdSOFVhcHZOU0N3dkFhb3Z2a2tqT0FGeGpXQ1E0Skw4RDRhQ3RB?oc=5",
-   "date": "2026-12-11T01:19:24.000Z",
+   "title": "В «Рубине» ставят цель попасть в топ-3",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDM4ZGlMMXdjcnY0QzlVaUllSjJING9fNVM4UXJORlNOQ2w5UVZnWW9ZeUZrNzhxNVd4RGp3ejhoOUtyM3Q2d055dlNCbGMzYmZUOGxSaDhuVjJEV2ZsYVZpdndNU3loQzY2Q25DbUo2LUpKTFB2dlBWUTJUZ09NYXNvR3l0Vi1hQTdDQ2tXWQ?oc=5",
+   "date": "2026-12-11T07:12:59.000Z",
    "transfer": false
   },
   {
-   "title": "Результат СКА-Хабаровск vs Рубин Казань (1-2) – Первая лига (ФНЛ): составы и статистика | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIcXV2UExtZkRLd0d5MkYzTTV1X1hzUHVyd1NVNERtbUxNeFJqeUJOOGk3QWEyazQzU1NES2NlY2xkTmJMVXZkOE1mQ0V1cUxfU2pR?oc=5",
-   "date": "2026-12-11T01:14:00.000Z",
+   "title": "«Рубин» стал агрессивным при Кузьмине, Игдисамов ещё мальчик для ЦСКА, «Динамо» готово к «золоту». Разбор РПЛ от Ташуева",
+   "source": "БО Спорт",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Um9NSHVHZTg4U0dqaFk0YW9nUkNicm1tVTZUbG5ZNURqUkZLT3YyOTV2OFhFWjRxdGw4bm5EWnRSVlFVMExjMUk2WVBYYmZnVW05ai1nU2dxZEE?oc=5",
+   "date": "2026-12-11T05:24:00.000Z",
    "transfer": false
   },
   {
-   "title": "Статистика Aleksandar Jukic: голы, передачи и матчи по сезонам (6 дек) | All Football",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40ekFzNUkzQVF6THhHQVRacG1wY2Q0emlocFNRMXBUZmxyVHcwbjFTQ2ZwT1JIMm16ZUpLMUNkZk1uaFNfVVBLdXFzY1JvVDdnLURrLQ?oc=5",
-   "date": "2026-12-09T13:57:18.000Z",
+   "title": "\"Рубин Ялта\" расстался с тренерским штабом Алексея Грачева",
+   "source": "Крымский спорт",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GN3d3N3lqTGtDZE5wcWp3Z0hpV1YzYkVjeWJkUHE3VUlCVDRCS3RGUWt6OXVJSUZNbFFNUG80dXZLRDNBUTN2djlzVWs4dmw4?oc=5",
+   "date": "2026-12-11T00:33:21.000Z",
    "transfer": false
   },
   {
-   "title": "FC Dinamo Moscow vs Рубин Казань (3-1): Дубль Yaroslav Gladyshev",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySTZDeGNRUW5VV3NENkNzRnhDOEdiTm5FRFp5ZjZvNGJvcTlKdjZsdkx3aXctSDhSLV9ERE5Wb1UxdHQ0U09LMklvX0FEekJnaGtZ?oc=5",
-   "date": "2026-12-09T11:31:06.000Z",
+   "title": "Радимов: «При Кузьмине «Рубин» знает, что делать на поле»",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbURMQWlZd2pRTWsxQ3FQVl9pOXdBNjMzZ0x1YTlpQXJ4dnZscEFuWEJVU0tNTWlhQTU2TVQwM1RPdmpNbU40ckRmTmtfc1BwbnUwT3piQy10QldMUVlJQlRNcHo4ZzZKcjItQ21TcFJqVUxxU2lSNC0yUFBhVFBRaXNaV0EwajkzX0doa1BqUnd3aFJFQjg3bdIBngFBVV95cUxQclVta24zbG40TVo0bGI4dzNaUVBhT1JaRWpzVHNPMXpXSUJOMUVZUU1Wa1d2NTF0V25UcnNrLVEzZ0U3TzRoX1R6bTB0blBNeEpmMWJjVDA3WFlmV29pV2k1Y0taRFVxbkc5cEF0MFQ5NThMNkFqb1BkUHREeWxVdEJxTzI0d1ZSbVVDSnhjMFN1QlFENHVOTXhoOEg5UQ?oc=5",
+   "date": "2026-12-10T08:40:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«VAR вносит сумятицу»: по делу ли «Рубин» уступил «Динамо» на глазах у Минниханова?",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNC1uUk1NNmRUczRkWm5uRmFVWEpsaUg5ZWV4cVBCcjY4cFRuYV9obWFRWFJXVDZwZ1BqQ2dKTEFqT3dzVmFidVhkejZqM2QzazRaME5GMjdUU2dyRWVKbDltbXpMcFVDc0hPeXBjM002U1IyWHBCNVhObnpYMWg5NFY0WWdnOFZYVTZNNVcwLVBady1QZVJsYg?oc=5",
+   "date": "2026-12-09T22:15:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин»-2026: американские горки, которые закончились надеждой",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWZiWUdZel9IdlFmVjlXcVM3S0c0c2o4RWUxNnBMUC1heHM2eFdCbHE5bENya1lYVEFrMFBFQ2VQRDl2WGVOYlR5bXlMdllwV3QyZ3RHNS1fQVNzWUxKUEpBMTVNdFI4TmJFa2ctd2x6NHEzNnhBZGxKTy1XSFZwdm16YkVkbTM1LVZUUzY2M2N4dk1aYjNlREktMEo1Y0lfd1oxeDJBWdIBrAFBVV95cUxNTlBPREQwdFJOMTVoRENxanYteHhEOUpJRzNjRDFSTDZGM2s3RDRoZUhtdjh0UUt1ZkhUREtER3ZDYTUtdFRlRHotV0VycDBkNnJXaVVkR3o1N2g4Ym1LYWQwbTd5dXdxQW1MelozWHBUUDFlXzZIdXJWZHdVMU9XTHhYNEQzRDVacE1iOXl2ZjFsdEpXLV9tQVZFUnAwenE2SVBSWlRzS0VOUXUz?oc=5",
+   "date": "2026-12-09T12:37:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Секрет из раздевалки: почему Кузьмину доверили тренерский штаб «Рубина»",
+   "source": "Газета «Республика Татарстан",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWx5c28tU3ZRMEZyOVlZM1Z6djNNSUN3R09vRG5ENnJHSmt4UTNkdnFnUUppb29faC1MQnE1T0ZMa3hJVlpOcTFTRS1UNjgwRTJ6SEFpeUJEd1dEQmp5Z09pZDNTbm5NWUthQnZ2dHFiaXpHVG5sVE9BNFlQekZmUjV2dU9yd3hSZjhpbUgzN05qdVN3N0tHeUZqYzR3NGRyNWc?oc=5",
+   "date": "2026-12-09T07:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Арбитр Федотов оценил судейство в матче «Краснодар» — «Рубин»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOC1uYktCWVdRNXgwNTloWWV5S1dmVHZjbTl5cjJKUmVWLVREZTFEclQyaEZDSlRkeWlRY1pleUthYV9Bb0V4LTRlVWM4UEVncTlqdU9nVzVmUjJGUUpnZm9yY2VtaFlWUVJlajFNbnhscmtkS281azllT3RnSFNLNGt5d0Vid1A2REUzMmYtZEp5Sm1qRlpJRWJNejJBbElhVkU0Yl9RRzlfVTF6N3c?oc=5",
+   "date": "2026-12-07T18:30:05.000Z",
    "transfer": false
   },
   {
@@ -792,129 +989,115 @@
    "transfer": false
   },
   {
-   "title": "Футбол. Альфа-Банк Российская Премьер-Лига. Краснодар - Рубин (Казань). Прямая трансляция",
-   "source": "ТВ Mail",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JVVdDbEkzM3Q5a0l1VXlBYV9yOHZwS0Fsa19fQkIwcGEyZUZfU01OSDNoVFRCd3p1VHpQU252aVFWZTY4dWpRRmFGZjM2T1psNGc?oc=5",
-   "date": "2026-12-01T07:40:25.000Z",
+   "title": "Главная задача решена: с каким настроением «Рубин» Кузьмина отправился в отпуск?",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUU3SDNmNHhiRVpqamJiZVY2LUY2NVpIaDI4Q1o3Q2c5TV9hYWhzalQ4dVdMMGRZWlhlSkdvX1p0MkcwbmdDOXVwYUw4QUp2NWZURjV5MFhMbzhWOEkzV2FLc25WQjBVZzFEYzhzbkhReEhGY3hUUV9LT0ZNcEhoa1Zpc1g3TXVSU2JzLWJyV0ZaUUcyaTBaelVB?oc=5",
+   "date": "2026-12-07T11:30:00.000Z",
    "transfer": false
   },
   {
-   "title": "«Рубин» и «Акрон» назвали стартовые составы на матч 16-го тура РПЛ",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazg0RE1nVmhOLVRRZTNSbUU5MDJVU2NvVEs4eHlqeWJ0NTVTaXBTNmM0dGRXVnRWUEozcmVHQTNMVktDNjdDQTFQTW83VzlkdWRrdUJ3TU1tN1I2RFBaSnZTbm9TNUFxYzRvaTZabFI2QnNNYnE4OWdpUUhoV19SWEhCTHkwV0RIN1ROUHpyUmRLQXFSZG4zMUp1UjQxaUpVcHJVZE1Yd9IBrAFBVV95cUxQbUgtTFhBZFd2MkFlOWlMWEttWjdubkVhRm5yUGpSSVowZHBBX3FWWm85bGw5OHhQOGRzUWFBOERYN280aWN4QnA1Ry0xVy00VXp0NldXdmhfZExDazAxNlppRnI2VHQ3eXZiUThYTWMweDlGalkyLUtZNnFrVjdhbVRKUlcwaHVVaDN4SHdINXVZY0Y3akJ0cXlseFVVOWZwdmtxUjlSWERqaEhl?oc=5",
-   "date": "2026-11-28T09:56:29.000Z",
+   "title": "Кто и как играл в матче с «Рубином»",
+   "source": "Официальный сайт ФК «Краснодар»",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMXVTS2g5cFQ5M0hsWEwwYlcwd3BSQTBhX3Z5OGxwQUlCWlhEcFlZZUVmNVpYeUs4dk5uXzloRkVjckdYY1dUYVI4aFAwdlBJQ3VkZ2hjWmJ6WGtJU21zVS1zbDZHNXdE?oc=5",
+   "date": "2026-12-07T09:15:35.000Z",
    "transfer": false
   },
   {
-   "title": "«Рубин» не остановить! Команда Кузьмина снесла «Акрон» и подобралась к топ-5 РПЛ. Видео",
+   "title": "«Важная победа». Хавбек «Краснодара» Черников подвёл итоги матча с «Рубином»",
    "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbVZvOGRCcFdJMV8wLUhCTzBFcWhOa1lGR0gzdWp3TU92aTd5ZkhfakpSc0FFSmxLZ2VaTWNwUmRQV21SR0gwaGxUdk9aX09IVS1PY2d5VGppTEdsMi1WVkNSSWdNN1l1ckxVRHo5bEpobFNtU1V1UDhQUTdPVzhpQXBNT3FEeDNvRURqZ3hXV0Z1cl9CYkF3RGpCUDVsMVpJdHJKZ01qZXZYblBmdkw1VHkwVkZZZjduMEpZNGJqTUF6ZFRKUGpvSC1oMHNhZk5uSTJoZ2VkR3BfZzRwOHB1OFV1cGgxcElSTnBiTzNFWQ?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWW1YakpPbjBlc0FISVgzUnRVeC1pM3JqU256ak83cE5fVEY0dEJlUS14Rjk4ZXZqUGhoQnE4c3dmN0JIV3AteFhFekdkV2tIZWRKZndLS3Z4TVFidEEzUHNDTXVTUzVKUVp6bGExNFZ1MndHZEFJbWZKc08yQ0hGYjdoTl9GeGhWOHNsNE9ISEpWS0lnS3Qyd0kya3MzRHN3b3VMODRaSTM3TndmOVBlVktiUGI5Rks4d3JjVG15cEVrV0pFTkE?oc=5",
+   "date": "2026-12-07T08:31:34.000Z",
    "transfer": false
   },
   {
-   "title": "Прогнозы на матч Рубин - Акрон 28 ноября 2026",
-   "source": "Ставка ТВ",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Dc0c0VV9vel9wN0lIYVNoOWdicjVDOTd1ZnNMa2dZOEpla2M4MU5nMG1GdHctUUg4RHRpaXBrM3ByM0p6enZxd21XQ3BiYTRpOFVOanhRZktveGJGREd0TWZ0OGhySjllMmgtV3F5TzR4QlBPU21aeWxR?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
+   "title": "Краснодар — Рубин: прогноз и ставка Павла Яковлева 06.12.2026",
+   "source": "Рейтинг Букмекеров",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3V6TE14cXZ6VlFjTTMxX0tWWldoSE84U3MxU0d3MndpV0txRzc3aHBmOGx6TnZ6OWxwNTVuNXctRGdxamxKNWo4UDdlX05kWUVZOG9KX2FONDFUeUZSYmxVWU45ZXJVM0ZmMTllM1plb2xoVzJ0cE41alNsSDFRNXFoVEphY3ppZTVQTnd3?oc=5",
+   "date": "2026-12-07T08:29:46.000Z",
    "transfer": false
   },
   {
-   "title": "«Рубин» — «Акрон». Видеотрансляция матча РПЛ, смотреть бесплатно",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXAzNFRPTzRQMnByWF9FWXB3dFZoakx5QlFOWDNZLVZzLTUtODRFQy1BM1VsOUpRc2llbFRnM1kyX0lmZ0ZKSXhkcVZzZXdzRnFXdFNjTFdxMzFCNURKYTI1OEgtbGRzMW5RZk83UTZraEFOX3IyQVVRekozbWlGWWZrQXpmMDdqLUtneUNhZl9xVmRHVFczQXFZUk5hVVlG0gGmAUFVX3lxTFBRcUt5NnhTdnZwLUVzRzFxYXNYSDhlc0prTlRCUEpmeFNZXzlLVTlnZzBxSmpYNmYxT3BDcHFmNzNUM0xPWGFtWEhSMklfMExjZ2ZhakFOOGFjS05pMEFVNFdfY09PNGhLTHQ4RXJ3eGNIUHVKa2VPNmVVeXJiNG9MMUZHQ2lTM1F6UGhEZEhPZ0tERFVfMlBnY090eGlvQ1FYRHVTa3c?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
+   "title": "Футболист «Рубина» Сааведра о пенальти в матче с «Краснодаром»: «Это наша вина. Мы должны были сказать Арройо, что сзади соперник»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZnRRSlVnNno5SmUtbVhldjhkMU5keE9nMDdpU3ZiMU14U0F5aWdYNW5BU3NnSjN2MWpkLU9tS2dnLWM2UG1KTG1MNnBXaWdtLWJDbUEyLUZGdi1qaUdtc2tkQ21aay16dWNPaVhkQzc3anZqWS1pNnNGeFRHeDkzU3J2OU5QUU5hMEVJUVgxTHlvSHpVMEo3Ung5bEFNSkpmQXMtQVF3X1V3NUQyRXBxTlpWOXU2MWZkTTNnOHd4bGF6UXlJSEljZHV4ZGh0bWxnTVM5dkNOWUtuMjZ3Z0dhNWhLXzBuZG1QbTBiN1VlRl8tZ0t1cTRsSU1OYzlodDk0VGxr?oc=5",
+   "date": "2026-12-07T07:46:51.000Z",
    "transfer": false
   },
   {
-   "title": "«Рубин» — «Акрон». Прямой эфир, трансляция",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkRabWtiMWg1NUJybmhja0tLUkZGcGhNV0RlUXB5OTVLNTdYV09rVzVTd0x2RDlrX2wwdENLVUp1ZmlRTU5vRVpGWldNRmhOZ2J4OXBHWndBMW1XYUtIejFWRjBkb3NJckdDY0VDVjhRSTVkYnJLczJJdzNiNklDSGNaQnTSAYoBQVVfeXFMT2RhU2FBS1QweTJjWWx2c2o2TmFaRU5WV0hKRmJYd3VkQTBXbkFCb3FZM2NkYW1nMjUzLUtlZXhFaW5qbmprU2ZPcWc0UGxmTkd6LUZyXzk5UjZocE5Eb0taeHFCNHJ3bHlKMGV6YW9EWTRDVWhOX3ZibU5BcWc2SmtXRjdlN0lLTnFn?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
+   "title": "«Краснодар» нанес поражение казанскому «Рубину» в матче Российской премьер-лиги по футболу",
+   "source": "СБ. Беларусь сегодня",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFdTTmN4MGhJU2MtWHFwTVBGUVFhS05qanFIZXNmQlowTHQzUjh4U1NoYjVrWXRpYzAwUDMtbE03bnBlbDBVMVNnY1FwZ0FUZWJxUGRzcEZ3bXRPVFFpbmFTalhjS09iZ18xV0F0d2g3eDM1aVJPRDVoTUI0MFlWMkFpVGQtV3dnYUJMU29MT3BIQUJCMnhwbGZTRlF3SUxFNEJJZFFnNm9VaGRiZy1EQTFQc1c1LTEzUWJB0gHDAUFVX3lxTE1MV1dEQ3VuYVlyNUJPaTNhZGdtSzhLVDkxSENfUEVvVEZqS0xEbEdwOHZtZ25vVzlGWi1UVHAweVltUlJVbXdYZnVtN0FYQ0FsS3hEaC1fVWlkclN5Wm1ibHRBdl9EVTdBeHFNMEgyWWdyVFdiXzdLbGVDazZiejFsWVRTRWhWUno4aHpFcUVxR2c0bGtQY2FJbUhhQ0tuRnNBV21ObzdYeTBtSVhyNDlvbGZlTWdVLWhLOFcybGFwVUVBaw?oc=5",
+   "date": "2026-12-07T07:41:40.000Z",
    "transfer": false
   },
   {
-   "title": "«Рубин» разгромил «Акрон» и продлил победную серию в РПЛ до четырех побед",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2pUb3NkQVZHb1FGMXdmbUFmZHg0VHp5ajAwQXVLNjlkVl8zRFZNTTNvLWlEUWRrUWl2RXZNM0g4aUJlR3pQeFZKazd4QXhHUW1oYjczLVFhek44R1ZHU1BKNl9jOEVtVlhBSl9UaTNsOXhENkYycVYxT1JabzY0Nzh3UzdRN01YallmYjNBendVLUd4d3NWaUhjV1g4VXNqdTVxY3BGYklNb3gzR3NieU5pSQ?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
+   "title": "Игрок «Краснодара» высказался о победе над «Рубином»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcDc5aHpZMGYtLUxRbWRCckE0aHhUSjdoUHRrZkxLcFFHZS1NYk9ZUzk5R25NUmlMTHZ2ZzFrREhFZE9vekZUOU50X09YelRiQ3I5dUtrLTJtT2hnZkZBTWRpamE3SFNaZWkzVUx5VVhhUDdsYWdfTTlGWE5SX1ZUVUJGRVdiTGNaak9ZRnpxek1WTW1ncTFtaS01Q09XczNEMjVV?oc=5",
+   "date": "2026-12-07T06:15:22.000Z",
    "transfer": false
   },
   {
-   "title": "Кубок России. «Рубин» — «Родина». Прямая трансляция матча, смотреть онлайн",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGFaZ25hSGlwUWhsQVJFUmNvQ3Ffbnp1dnNyZHBWS0pzc1JxOW9lQllSckVTOEd6cjd5MTV4bFFKUS1BWG5wS3NNMmlZNllFandjdUlmakJTU2dPUTZuTk53ZE9uTmVqNHJQcFJXTWVmVnE4ZlJMeEdyc2hHVXNZNkdOako1SExmS1pOaTBXcDRzX2xvQ2s3WnFXTVI3dTlhbUppdXRXX3puTlFO0gGyAUFVX3lxTE93N19WUDNZV2J1dGJrRkVGWTZJQkpsbFNrbGhWUEhacTNqVG5EWXhiN0EtSUEtaTZhaFp0RjdLRzgtb1VOSm9lWTl0Mm9GeDlZZkFmUzJhczYweVJKU1p0ZHlNOG9EVXJzYWZSVG1GMDdraUFJS2pqRVVLSmlkMFVYTWQ2NE9EcGo5OTJ3cWdvMUFNZG56ZWotclpISWJOX09fYXRiU0RmaVFTalFDQVZQdmc?oc=5",
-   "date": "2026-11-25T08:00:00.000Z",
+   "title": "Аршавин призвал утвердить Кузьмина главным тренером «Рубина»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFAzN2hWRFJFVEFPUE43ZGpBSHozTUxjT0EtbnRsOXdSbldxa2lRZTBsandtZEFkRHl2V3FWWHBuZ18zSFoyYUl0cXZHZ1M3RzZNaURGRmRZUzlsbU1pRjlUQmtld0xvbHhRa0RodkRWWmhYUjhqcWFLQXhYU3FOeVJ6OGc2M3hsSWVoVUpZZW04Y3k1bFExMk45RHJCOGlRQ3NjQXVGRWRvYU9KSXE4?oc=5",
+   "date": "2026-12-06T21:30:05.000Z",
    "transfer": false
   },
   {
-   "title": "Рубин - Родина Москва 24 ноября 2026: прогнозы и ставки на матч",
-   "source": "Betonmobile.ru",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIN3A4Z3FRUGoxX2lTblllX3g3ZWZNVFlOakluekZUWWpwSFpkV3M3WFlTaUVONjVIaFU4Sm1CVVFUaG9KV3JwWklrNEd3OTZBQ2ExRkU3VnE5UHdURkpfSV9POFlIODJlemRF?oc=5",
-   "date": "2026-11-24T08:00:00.000Z",
+   "title": "«Играли против 13 человек»: «Рубин» Кузьмина впервые уступил в РПЛ",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUZ6aTBPeDR5MHBNODdHUGdNSkg2WHlDSzYtTy1mRmNlZ0Zpd0dQWEtHOG1Cek9UNFJkVlpUc2dfVUpoSlNhTUxmdU1DY3BBZXJuOGVyeU1kSGVGOHQtVE50dGxCVkhZelJESDRaOTdlMVUyVGRKeXk2VnFXMVQ1NlhMOU0xUG15OHFvTjc4ZmJQSlVGaUN1dW50OC1TeGlFUzFFOHRXMUFoQdIBrwFBVV95cUxPekwyTFV4LWU4V0VQNEFLVzFXZG5HRy1HZjU0Q0xJVFlzZDhSRFpVaVV5bDlnWmdEa2VnbDAtVjE2M3A5WjBhWWJidkJlNVdVMGJNMy0xLWkwaWdSY0xzdkVfSEpFVWJ1QU1rbWk2aENzVG1wMjVBT1dqTXh3OXBPV0R4OGQycDVDSTctbXI2cU9JVno4d3Z6RDE2d1lIVGlQOUREeXdoU0V6dXAwdXlJ?oc=5",
+   "date": "2026-12-06T21:21:15.000Z",
    "transfer": false
   },
   {
-   "title": "«Зенит» проиграл «Рубину» и прервал семиматчевую серию без поражений в РПЛ",
+   "title": "Футболист «Краснодара» Черников — о победе над «Рубином»: «Закончили год на хорошей ноте. Счастлив забить и помочь команде»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSU5xUlFwNXZMS0hPbWRuYVQ2UURmelhWZWEyOUZZV2hzUmVfXzlLQXA2c3JZa3d0RDlpSVNwdWpYU1VTY19mb0k0Vm1lMVVqMnE2cHpKUTJtMEw0VTBIdml0WHJRX3JrU0lwUm1CUi1IanFVaTczN04waHBJV1l6RWhGVXhTdXVKdnNWc1dsVk1vT0h3bWZfT2lmalpqbnB0NWRMemtINVlWanVwc1ViVi1FcEZWNVplaUl1MHh1Z1B3Y0dtRUNXY01Uekc3RzR0MUVwSk13NG5kaGI4VFZoemdLZDQyVGgyMHhveV85WTFPbk5ZRWtoc0RVdWE?oc=5",
+   "date": "2026-12-06T20:34:32.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Мы в гонке». Магомед Оздоев — после победы «Краснодара» над «Рубином»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2xoM2dnYkdNVnREUFhpQ2NqVDlXSUQwX1JOeEt4VDhMc0JQS3ZndnYyTEx0LVplQ1BGYUVQLXFuMnBwR0ozTnpMeEVGZ1VZRGQ0ekRqV3NkY2VWVXJwNGk1NGdsMHVhZ0FYLWljbG9CaDVidUhtaXFHTTVxNV9LcVVjMEdwZGJROEYtWjFlb3V5Y3dua2wtYUF5RXhsYkNG?oc=5",
+   "date": "2026-12-06T20:27:23.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Тренер «Краснодара» Мусаев прокомментировал победу над «Рубином» в 17-м туре РПЛ",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLUhndmhic1BLOHQwN3Vra2JYWkpWY0I4bHN0cEduNkNiNnQ4M3dobHdwOTRXakpZTmtlZXd2VzFjSk5wRVBKWDRBM183M01MdHNEc2ZPTEQwWG9PSzdiS1dLWDBWMDVYYTBOSm1nb095MWNqbDJEdHFhdkJOdFpOUGltallwN3hlM0xmeThnZmplUGtvNXJ3bi1CUExrdjI2UldjNVllSGtLbjc0aVBTeDl2dmd3Yl9IcUpGdlo0TUUxMlZ4X05MWg?oc=5",
+   "date": "2026-12-06T20:23:32.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Хороший матч, я горд за команду». Тренер «Рубина» Кузьмин — после игры с «Краснодаром»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWEZCM2hQNGc4bVJQTEYzUVg4d0s4b1VmQmcycnZOSzV2VXYwRDdYaU9Temg5dVJlX3FLUnI5d1BVbDhWLXZGYWNDS0FTOXBQc1A2WF9Hakh5UEp6cGtHalBBcWI5OTFva2RSbUJSN2hWaWs2WGNzeUw0Zy02MGNoanF6WFM0VVhKXzRnald6clB5ODhBNWk3bHFscDV3UVZpcWhYN0FDYkNMZ1dDYVFVM3FtV0ZUaE91TXF1ZTdOWU1JZ0xGQ0NKRXp4cDg?oc=5",
+   "date": "2026-12-06T19:59:09.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Горд за свою команду». Кузьмин – после поражения «Рубина» от «Краснодара»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm1Yb0Nqa0E1U01PRmUwYTBTbk91MndNOHljaE90TFc2OEc1MjVFNFcxcHFRLVNXMnVIOTBIMy1XN2ZpZFhOVFowUU12NDRuOGhtN1BYeDlMRTgxUG1JSndQMUZ0bUJVMU83VXk1a0ZaXzRfNzJ5bEJUaUFaam9yRlZuT1RGeDFtcHRqbW5JazV0OEZKeFVtb3RDSHZnamp3dlZOWTlKczY?oc=5",
+   "date": "2026-12-06T19:45:28.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Рахимов отметил перемены в игре «Рубина» после поражения от «Краснодара»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXN1ODEyT1ZuZXI0dVJBMzJ6SG13NFVYYzlhQ1VwWVQyTzJjcUM0TWFWUGx1NWxNZ1hMUUZuNDJTV3E1V2pJeklDdHVJSlhsR1h6bnV2YlZDYWRBZjBMZ1JzMVlHVFhSRURpNGROZWtVQTVydEU4Qkx0QjJTLW96dUxDWGhrRl9hYy1hTVFmd1dyYllJSnV5VVZfNFh3cHlwdEFrSm8zeXJhZ1NteWtaYXlHMGtIWGE4SFlKVEd5Ujg?oc=5",
+   "date": "2026-12-06T19:36:09.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Краснодар - Рубин. Интервью Мурада Мусаева после матча (видео). Альфа-Банк Российская Премьер-Лига. Футбол",
    "source": "Sportbox",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV0ZRdVc1UkVpTUlBR003QTM5RWxxMm1NRVB3OVY4VUw4MnhuVEJDQ3JWdmxjWG9qQmRUNEM1SmhrOGo1c19lbmktRzZJVjJVUnlGX2FfaHFXOEUtRXBHY0RZQkRpVG51alctRFpjN0hISFJQOTZxaFExc1pKNXpqWW53cEZ4NUFGUlpvVk96MmVPLWhoTnlhU2RCbUptcDg3R01iRWVHeXVEdjJUSEIxVlhFZ0JrX2NtZ3pDc19zVG1MdW9FcE5xaG9XUFlBOWh3bmdVbHRHWWxrVmszQ2QyaXNOTkowaGRZWU5Zb0tQdw?oc=5",
-   "date": "2026-11-21T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» — «Зенит». Прямая трансляция",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYnJqYUZXM2dUXzJJZ1c1dFJiNUJScVdUcjMtdWdFbzM3SVUyM3Y2R3pHYXhWMUdhQzVqRFpEdnlaZVZobXFyeGlySjlWWEI0U1UwbWx4Zmt6d3Y1WXpVWWJlMGlRWWVmSE5GTkVlMElQOHc5Qy13MVZqQ1k4STTSAYQBQVVfeXFMTTQwWjRwTEtJdjFja1BxZ2VLQ1EyRHpuMzFBMW9MREQ2ZDRMOEdMWnllNVpUWGh1azVUWC1KTnBmWTRCMExYTEdSMEctNzg1My1UaWtMMDgwNjVSRXhvRG5Ec2VKVmxtd054QXBuQWNNMlFsdnU0cV83RnpJdFR6UWM2ZUxD?oc=5",
-   "date": "2026-11-21T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» — «Зенит». Прямая трансляция матча: смотреть онлайн",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkVmeWdYVkU3ZTAycEh5a21WN2lCUHJCcFE5bXVHMVdLR2J5OGhLODBhRzF1T2hwUldRQnNMYjIwOXAxZDMwZEg5bG5IbVpHVGppWkYzd2drcHV0MVVKWEEyZE5rRFBocHhHcERIQjdORnBrQTMwS0RfbTdycTl3cHJLbE5EX1VPcF9ZcDE0V0RYbklBdDRYVjFUaHfSAaIBQVVfeXFMT1ZkQWlXT3o4SnJic2ZOV0Q3VkVtZEtrV2lxTkF2cXVmUFlqc1JCZXhPMkFpWGNMYk5rSHE4dHZpNjBhcnJ3VjV1TDZmWWpmY3pRV2hIRzFQaVhrNUpFcHM5UUZnTG9WRFdQbW44SkwwVGRsTkY0S0Y2aDZvN3owYjJNLWh5aTlNMHJWN1BlSVdzVENCRTI4a3l4ei1DVzE0VkZ3?oc=5",
-   "date": "2026-11-21T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» обыгрывает «Зенит» после первого тайма в матче 15-го тура РПЛ",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnV1Y2NKWGptS3E1UnVVR3ZaaUROVE84U2ZLQjNYNWJIYllNVlJwc0lCbDA3SHhtZjE1bDRVZFhjMVVnUkdDamRYSjBvYXIwWmhSRURrX1ZyWk55Y0w3OVpYTS00UjZrdGpuXzZpYVhuNHNOLUF0Um51ZEV6REw5WDA4aW16alZqVHVwRTlzY2h5ZHRmci1SVmpUQVVzWS0zcXNWWWR1R19TMTTSAbABQVVfeXFMUER6RWsxZE1CQkNUVjZNQkc4bnAwSWtORUYzQ2VCQUZMUm5adlhteDNfZ2dKak5fNXVmZE1pVUtPcTczbUF4NjlXSnM0TmRWbTRQMHktaDJ4SDZhdUFhVmRTR0xGd2w2b2lXNnZ3YUZWb0UtTVlWc2VOeDE0Q1lteFV5QXJRNmlsTHdIMklBVjh3VkthNFBtY1ZYMTUzM09kY1BPR3k3ZHBnX3VsMm1pLUU?oc=5",
-   "date": "2026-11-21T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» — «Зенит» — 3:1. Видеообзор матча 15-го тура РПЛ",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNei03WFpwWGVfVExta2loYl9Ganpua2tLSUI5d3V0T1ZZRUdGZUJ0WmVmZ1ZUcS1KdXZhQk5wcXlwZ0JwMWw2WGkzRmg5UWh5YlRGNklxaUcxWHY5M1Y4UXo2VzEtZW5ER3Vwa0F2ZFJYR1pFckFXOGI3cTZ3SDlHVXZhZnlJNUx4eENYdzVRdzLSAZYBQVVfeXFMUG92X0xxbE5KcjhZbjYxYzFIemh3cXdzNHJ1Z2h6bHVUUzVtemNRTUY5NWhTTzVWYzBYQnh6N3dmUENiOVU2Nk9HTjRWbWdSU08xYzRZZlhTcFFUNjdLZG1xZnV6ZGxwWU1tMl9oWE82cmVLeUZ5TXh2SUlDRUlycm1wVTBjUXFqc094ME0xbDNLWFJvcXln?oc=5",
-   "date": "2026-11-21T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Галактионов прощается, Кузьмин только начинает, а очки нужны обоим",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWo0TEZpdEhsbWhVR3RHNjVMXzdRUWFGV2JPenVpRW9tbUJCWHVnU1EtUEZWRk12UlAzTXdXWnFlQ2swY3Bwb3c1ZkNnTVB0MTZaV0w3a19aTzc3bThnaUVCdG0yNjItc2NJNDZlY0QxOHktcG84V3FGQXlxalZod1R6MS1nVGxlYWhub29iQU4ycXd1NEZGM2lzV3ByRjNiWkJRb0FLeDM1UkFqMXdmS3g3WTdjNTjSAbwBQVVfeXFMTlFPSFNtUXhWUHA2ZDRzNWJoam42Y0tvX2d0anczcnMweG85d0FmX3lKWnV3RHI4YUl2dFhnNjF1VzdLdEhiakcwS3U4Z1BSNDA4SDZCR1QzRjJILWdNa3pJY0lydmNNdU14ZzB5RWxuczh3SEZiajEtMlRsYlZuWWhnZS1iMVpfdG1aWEt6alRneFhDSlRHbTRPajc5WUpLV0RQbGE3NWt2aXBjS3dtNGQtcXJXZFZlTFZXYzE?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Татарстанский футбол в кризисе, и речь не только про «Рубин»",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2JuUXhfcjZPV1FzOTBSb054bnJLajhJSFVzdTRkdE9MT203MVZzRDYtWDNMQlQ2NHJvYnNvcUl4dmNnR0tnblhEaXc1QWw2OUhlcHpmMmtoRUdaMDIwZWphNVVnc0FJMG1Rc0NFSlRMakh3WWYtR01TZW9DN1VNVl9NTUlJXzE5eXkxdWRXTDU5MXZTWVZkMVpIMVZWamtraGx0NmdR0gGrAUFVX3lxTE1tZkVTc3dTNjZuNXd3R2pBOW84SXdyV1FZNjRBalotOHVveVBOcDJqY2ZRZHhpSjVGcnl1eXZtSzh3WFJaZnR0eG9HaTY4cjJPUnVVZDRjdWc2bUNqWVNoTlhRRWloM29YaHZzdHlrZ0tPaVJ2UWVfWVd2R3BXQWxWOHdwd2dqUHFOaFgzc2M2QWJxclpSWVFiMVFjVlluYWREMmJEWHlHazZrSQ?oc=5",
-   "date": "2026-11-02T08:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Судья не поставил пенальти в ворота «Спартака» в игре с «Рубином» после просмотра VAR",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYTdrQUI5VU9HdXQ3Rlo5SXMzS0Fwc1hqN0lBbHNIZ2RyVTdrUWRBNDA2dW1qR1RpT2RMSlpHOTlyZWJwMGtJN2U2MmEySXByMFdoNlZjQjZEcmx4ZmNiRnZRNHhDOHluVGhCS1d3czY1SnBx?oc=5",
-   "date": "2026-10-28T07:00:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Фотогалерея: 2026.10.28: ФК Спартак vs ФК Рубин (Казань)",
-   "source": "Fanat1k.ru",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPbUJlVXpHeFRXWDExYmw2eE5mdW1JMjBqb3ZiRG1vbDZvSWR6V0NGbUx0M25BaXNzVzRBNzBiZGNiNHliUUhvNTZodUJvR1p2TnVz?oc=5",
-   "date": "2026-10-28T07:00:00.000Z",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxONFBWd2czdHMzeUh5QWZoWXp3NzRqM2dMQlZQOTRPVHZYT1V0T09GdDlaTjlESTdjVXQyYmpGdlVxOWhnNndrVFNXZnAtTTMwZl83MVBXZURHcW5xZEZfcE5KY1BSSVdMTkU4UVQtVmQ4SHdITWlxRmZzaUVTb3JOR2k4Z3JHclVRQTBPTG94XzBtSFBRMmZHNkFjMkxrYU1CbXFscXBrUDF4NEJhUm5OS3pzVzU5Qm5hRHptY1dTdVZVZHd5ZE92cEJ3NEMtSC1rY0JzSVdqR2RlRXhUbTFtUi1ZamYxbmdWUmZDVS1iMUJJODRqaWhrUU1FYXZEWW9kaU1iTWk5RTVXOU5fNXBveDJiSGRhSG9wZ2ZmSlFR?oc=5",
+   "date": "2026-12-06T19:30:18.000Z",
    "transfer": false
   }
  ],
@@ -925,7 +1108,20 @@
   "W",
   "W"
  ],
- "next": null,
+ "next": {
+  "id": "401879783",
+  "date": "2027-02-28T16:45Z",
+  "comp": "РПЛ",
+  "home": "Динамо",
+  "away": "Рубин",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+  "score": "",
+  "res": "",
+  "done": false,
+  "status": "2/28 - 11:45 AM EST",
+  "venue": "VTB Arena"
+ },
  "team": {
   "id": "3851",
   "name": "Рубин"
@@ -934,5 +1130,5 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-12T08:57:00.286Z"
+ "updated": "2026-12-12T08:58:23.221Z"
 }
