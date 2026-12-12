@@ -9,7 +9,7 @@ const OUT = process.env.OUT || "data/data.json";
 const MOCK = process.env.MOCK_DIR;
 const ESPN = "https://site.api.espn.com/apis";
 const NEWS_FEEDS = (process.env.NEWS_FEEDS ||
-  "https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB&hl=ru&gl=RU&ceid=RU:ru"
+  "https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
 ).split(/\s+/).filter(Boolean);
 
 // Русские названия клубов (ESPN отдаёт латиницей). Ключ: фрагмент английского названия.
@@ -86,13 +86,8 @@ async function matches() {
   const errs = [];
   // Сыгранные матчи сезона
   try { add((await get(`${ESPN}/site/v2/sports/soccer/${LEAGUE}/teams/${TEAM_ID}/schedule`, "schedule")).events); } catch (e) { errs.push(e.message); }
-  // Будущие матчи: календарь лиги на полгода вперёд, фильтр по Рубину
-  try {
-    const d = new Date(), f = x => x.toISOString().slice(0, 10).replace(/-/g, "");
-    const to = new Date(d.getTime() + 200 * 864e5);
-    const sb = await get(`${ESPN}/site/v2/sports/soccer/${LEAGUE}/scoreboard?dates=${f(d)}-${f(to)}&limit=500`, "scoreboard");
-    add((sb.events || []).filter(ev => ev.competitions?.[0]?.competitors?.some(c => String(c.team?.id) === TEAM_ID)));
-  } catch (e) { errs.push(e.message); }
+  // Будущие матчи: тот же календарь команды с fixture=true
+  try { add((await get(`${ESPN}/site/v2/sports/soccer/${LEAGUE}/teams/${TEAM_ID}/schedule?fixture=true`, "fixtures")).events); } catch (e) { errs.push(e.message); }
   if (!all.size) throw new Error("matches: " + errs.join("; "));
   const list = [...all.values()].sort((a, b) => a.date.localeCompare(b.date));
   return {
@@ -130,8 +125,10 @@ async function news() {
       items.push({ title, source, link: tag(it, "link"), date, transfer: /трансфер|контракт|аренд|переход|подписал/i.test(title) });
     }
   }
-  const seen = new Set();
-  const out = items.filter(n => n.title && !seen.has(n.title.toLowerCase()) && seen.add(n.title.toLowerCase()))
+  const seen = new Set(), minDate = new Date(Date.now() - 30 * 864e5).toISOString();
+  const junk = /^(результат|статистика|прогноз|ставк)|букмекер|коэффициент/i;
+  const out = items.filter(n => n.title && /рубин/i.test(n.title) && !junk.test(n.title) && n.date > minDate
+      && !/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.source + n.title) && !seen.has(n.title.toLowerCase()) && seen.add(n.title.toLowerCase()))
     .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
   if (!out.length) throw new Error("news: пусто");
   return out;
