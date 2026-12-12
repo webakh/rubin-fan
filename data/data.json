@@ -1,0 +1,938 @@
+{
+ "errors": [],
+ "table": [
+  {
+   "rank": 1,
+   "id": "596",
+   "team": "Динамо",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+   "p": 17,
+   "w": 11,
+   "d": 3,
+   "l": 3,
+   "gf": 27,
+   "ga": 15,
+   "gd": 12,
+   "pts": 36,
+   "note": ""
+  },
+  {
+   "rank": 2,
+   "id": "2533",
+   "team": "Зенит",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
+   "p": 17,
+   "w": 11,
+   "d": 2,
+   "l": 4,
+   "gf": 38,
+   "ga": 20,
+   "gd": 18,
+   "pts": 35,
+   "note": ""
+  },
+  {
+   "rank": 3,
+   "id": "11336",
+   "team": "Краснодар",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
+   "p": 17,
+   "w": 8,
+   "d": 7,
+   "l": 2,
+   "gf": 28,
+   "ga": 20,
+   "gd": 8,
+   "pts": 31,
+   "note": ""
+  },
+  {
+   "rank": 4,
+   "id": "1941",
+   "team": "Спартак",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+   "p": 17,
+   "w": 9,
+   "d": 4,
+   "l": 4,
+   "gf": 29,
+   "ga": 15,
+   "gd": 14,
+   "pts": 31,
+   "note": ""
+  },
+  {
+   "rank": 5,
+   "id": "1963",
+   "team": "ЦСКА",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
+   "p": 17,
+   "w": 7,
+   "d": 5,
+   "l": 5,
+   "gf": 28,
+   "ga": 29,
+   "gd": -1,
+   "pts": 26,
+   "note": ""
+  },
+  {
+   "rank": 6,
+   "id": "3851",
+   "team": "Рубин",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+   "p": 17,
+   "w": 6,
+   "d": 6,
+   "l": 5,
+   "gf": 20,
+   "ga": 20,
+   "gd": 0,
+   "pts": 24,
+   "note": ""
+  },
+  {
+   "rank": 7,
+   "id": "21949",
+   "team": "Балтика",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
+   "p": 17,
+   "w": 6,
+   "d": 6,
+   "l": 5,
+   "gf": 21,
+   "ga": 16,
+   "gd": 5,
+   "pts": 24,
+   "note": ""
+  },
+  {
+   "rank": 8,
+   "id": "3852",
+   "team": "Ростов",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
+   "p": 17,
+   "w": 6,
+   "d": 6,
+   "l": 5,
+   "gf": 24,
+   "ga": 22,
+   "gd": 2,
+   "pts": 24,
+   "note": ""
+  },
+  {
+   "rank": 9,
+   "id": "3850",
+   "team": "Крылья Советов",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+   "p": 17,
+   "w": 5,
+   "d": 7,
+   "l": 5,
+   "gf": 21,
+   "ga": 24,
+   "gd": -3,
+   "pts": 22,
+   "note": ""
+  },
+  {
+   "rank": 10,
+   "id": "442",
+   "team": "Локомотив",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
+   "p": 17,
+   "w": 4,
+   "d": 6,
+   "l": 7,
+   "gf": 21,
+   "ga": 24,
+   "gd": -3,
+   "pts": 18,
+   "note": ""
+  },
+  {
+   "rank": 11,
+   "id": "18285",
+   "team": "Оренбург",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+   "p": 17,
+   "w": 3,
+   "d": 9,
+   "l": 5,
+   "gf": 16,
+   "ga": 19,
+   "gd": -3,
+   "pts": 18,
+   "note": ""
+  },
+  {
+   "rank": 12,
+   "id": "2991",
+   "team": "Ахмат",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
+   "p": 17,
+   "w": 4,
+   "d": 6,
+   "l": 7,
+   "gf": 20,
+   "ga": 23,
+   "gd": -3,
+   "pts": 18,
+   "note": "Relegation playoffs"
+  },
+  {
+   "rank": 13,
+   "id": "21927",
+   "team": "Родина",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+   "p": 17,
+   "w": 5,
+   "d": 3,
+   "l": 9,
+   "gf": 24,
+   "ga": 34,
+   "gd": -10,
+   "pts": 18,
+   "note": "Relegation playoffs"
+  },
+  {
+   "rank": 14,
+   "id": "22300",
+   "team": "Динамо Мх",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
+   "p": 17,
+   "w": 5,
+   "d": 2,
+   "l": 10,
+   "gf": 20,
+   "ga": 31,
+   "gd": -11,
+   "pts": 17,
+   "note": ""
+  },
+  {
+   "rank": 15,
+   "id": "22271",
+   "team": "Акрон",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
+   "p": 17,
+   "w": 2,
+   "d": 7,
+   "l": 8,
+   "gf": 18,
+   "ga": 31,
+   "gd": -13,
+   "pts": 13,
+   "note": "Relegation"
+  },
+  {
+   "rank": 16,
+   "id": "21539",
+   "team": "Факел",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
+   "p": 17,
+   "w": 2,
+   "d": 5,
+   "l": 10,
+   "gf": 13,
+   "ga": 25,
+   "gd": -12,
+   "pts": 11,
+   "note": "Relegation"
+  }
+ ],
+ "season": "2026-27 Russian Premier League",
+ "matches": {
+  "results": [
+   {
+    "id": "401879789",
+    "date": "2026-12-06T16:30Z",
+    "comp": "РПЛ",
+    "home": "Краснодар",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:0",
+    "res": "L",
+    "done": true,
+    "status": "FT",
+    "venue": "Krasnodar Stadium"
+   },
+   {
+    "id": "401879793",
+    "date": "2026-11-28T11:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Акрон",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
+    "score": "3:0",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879801",
+    "date": "2026-11-21T14:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Зенит",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
+    "score": "3:1",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879812",
+    "date": "2026-11-06T16:30Z",
+    "comp": "РПЛ",
+    "home": "Локомотив",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "0:1",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "RZD Arena"
+   },
+   {
+    "id": "401879816",
+    "date": "2026-10-31T12:15Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Факел",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
+    "score": "1:0",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879827",
+    "date": "2026-10-24T14:15Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Крылья Советов",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+    "score": "0:2",
+    "res": "L",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879838",
+    "date": "2026-10-18T15:45Z",
+    "comp": "РПЛ",
+    "home": "Спартак",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "4:0",
+    "res": "L",
+    "done": true,
+    "status": "FT",
+    "venue": "Lukoil Arena"
+   },
+   {
+    "id": "401879841",
+    "date": "2026-10-11T16:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Динамо",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+    "score": "0:1",
+    "res": "L",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879849",
+    "date": "2026-09-16T15:30Z",
+    "comp": "РПЛ",
+    "home": "Родина",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "Arena Khimki"
+   },
+   {
+    "id": "401879858",
+    "date": "2026-09-12T17:45Z",
+    "comp": "РПЛ",
+    "home": "ЦСКА",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "VEB Arena"
+   },
+   {
+    "id": "401879865",
+    "date": "2026-09-07T16:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Ахмат",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879874",
+    "date": "2026-08-30T17:00Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Динамо Мх",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
+    "score": "3:1",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879882",
+    "date": "2026-08-24T17:30Z",
+    "comp": "РПЛ",
+    "home": "Балтика",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "Kaliningrad Stadium"
+   },
+   {
+    "id": "401879894",
+    "date": "2026-08-15T15:30Z",
+    "comp": "РПЛ",
+    "home": "Ростов",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "Rostov Arena"
+   },
+   {
+    "id": "401879898",
+    "date": "2026-08-09T17:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Оренбург",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+    "score": "1:1",
+    "res": "D",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   },
+   {
+    "id": "401879904",
+    "date": "2026-08-01T11:00Z",
+    "comp": "РПЛ",
+    "home": "Акрон",
+    "away": "Рубин",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "score": "1:2",
+    "res": "W",
+    "done": true,
+    "status": "FT",
+    "venue": "Samara Arena"
+   },
+   {
+    "id": "401879914",
+    "date": "2026-07-26T16:30Z",
+    "comp": "РПЛ",
+    "home": "Рубин",
+    "away": "Краснодар",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
+    "score": "1:3",
+    "res": "L",
+    "done": true,
+    "status": "FT",
+    "venue": "Kazan Arena"
+   }
+  ],
+  "upcoming": []
+ },
+ "squad": {
+  "gk": [
+   {
+    "name": "Artur Nigmatullin",
+    "num": "25",
+    "age": 35,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Evgeni Staver",
+    "num": "38",
+    "age": 28,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Ilya Ezhov",
+    "num": "39",
+    "age": 20,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Nikita Korets",
+    "num": "86",
+    "age": 21,
+    "country": "Russia",
+    "photo": ""
+   }
+  ],
+  "df": [
+   {
+    "name": "Egor Teslenko",
+    "num": "2",
+    "age": 25,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Denil Maldonado",
+    "num": "3",
+    "age": 28,
+    "country": "Honduras",
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/228380.png"
+   },
+   {
+    "name": "Konstantin Nizhegorodov",
+    "num": "4",
+    "age": 24,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Igor Vujacic",
+    "num": "5",
+    "age": 32,
+    "country": "Montenegro",
+    "photo": ""
+   },
+   {
+    "name": "Anderson Arroyo",
+    "num": "12",
+    "age": 27,
+    "country": "Colombia",
+    "photo": ""
+   },
+   {
+    "name": "Jakhongir Urozov",
+    "num": "13",
+    "age": 22,
+    "country": "Uzbekistan",
+    "photo": ""
+   },
+   {
+    "name": "Maksim Ignatyev",
+    "num": "18",
+    "age": "",
+    "country": "",
+    "photo": ""
+   },
+   {
+    "name": "Ruslan Bezrukov",
+    "num": "23",
+    "age": 24,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Aleksey Gritsaenko",
+    "num": "27",
+    "age": 31,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Ilya Rozhkov",
+    "num": "51",
+    "age": 21,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Dmitri Kabutov",
+    "num": "70",
+    "age": 34,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Ilya Samoshnikov",
+    "num": "71",
+    "age": 29,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Nikita Lobov",
+    "num": "98",
+    "age": 21,
+    "country": "Russia",
+    "photo": ""
+   }
+  ],
+  "mf": [
+   {
+    "name": "Uguchukwu Iwu",
+    "num": "6",
+    "age": 27,
+    "country": "Armenia",
+    "photo": ""
+   },
+   {
+    "name": "Bogdan Jocic",
+    "num": "8",
+    "age": 25,
+    "country": "Serbia",
+    "photo": ""
+   },
+   {
+    "name": "Nazmi Gripshi",
+    "num": "11",
+    "age": 29,
+    "country": "Albania",
+    "photo": ""
+   },
+   {
+    "name": "Ignacio Saavedra",
+    "num": "14",
+    "age": 27,
+    "country": "Chile",
+    "photo": ""
+   },
+   {
+    "name": "Veldin Hodza",
+    "num": "22",
+    "age": 24,
+    "country": "Kosovo",
+    "photo": ""
+   },
+   {
+    "name": "Daniil Kuznetsov",
+    "num": "44",
+    "age": 23,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Aleksandar Jukic",
+    "num": "77",
+    "age": 26,
+    "country": "Austria",
+    "photo": ""
+   },
+   {
+    "name": "Matvey Ivanov",
+    "num": "89",
+    "age": "",
+    "country": "",
+    "photo": ""
+   }
+  ],
+  "fw": [
+   {
+    "name": "Ulvi Babaev",
+    "num": "7",
+    "age": 22,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Eddie Salcedo",
+    "num": "10",
+    "age": 25,
+    "country": "Italy",
+    "photo": ""
+   },
+   {
+    "name": "Jacques Siwe",
+    "num": "43",
+    "age": 25,
+    "country": "France",
+    "photo": ""
+   },
+   {
+    "name": "Daniil Motorin",
+    "num": "59",
+    "age": 22,
+    "country": "Russia",
+    "photo": ""
+   },
+   {
+    "name": "Dardan Shabanhaxhaj",
+    "num": "99",
+    "age": 25,
+    "country": "Austria",
+    "photo": ""
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Результат Ростов vs Рубин Казань (1-2) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VT0E0dEx5NWNNNHplSmYtdWFDYlVzRi1iVHZKMDJEaFdqcG12WDlKaUpsb2lWbGl4T3RTVTVoemJnZ0ctcFdwS2oyR1d3RW5kWlJz?oc=5",
+   "date": "2026-12-12T01:21:47.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Результат Anzhi vs Рубин Казань (1-1) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tRWFJV2M4Y0NqUzNkY0lYRlJQYzVIaVE3elNOVndrV1N5VUJ2cl9ZdnU4QWhYeU1Wb1V1NDAyTjI2c0pKQ2VNb3VnSVdwUEtfTDdj?oc=5",
+   "date": "2026-12-11T22:58:33.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Результат Зенит vs Рубин Казань (1-2) – РПЛ (Российская Премьер-Лига): составы и статистика | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxdWw2UWU5VEpzVXhncVJOWjVST0hmaGhvSDFIcWN0bmdaTUg3VDVzenZjMHBhSlNhOVFzaEROclZ1cDlZZ0dxMGRuOWJ5TUkzQXcw?oc=5",
+   "date": "2026-12-11T21:50:36.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Статистика голов Рубин Казань 2023/24: ТБ 2,5, обе забьют и сухие матчи",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HR0FFS2FkT19aM29VSmh2OHQ4aW1rU0NCN2s2ajFIcEFHUF9zU0JhV2g3X1FoTXR5dm9RZTFxek00MU1YMVhkMEtrTFNycXZPYTBjeGRWMVhacWhnbjRFMkd6MA?oc=5",
+   "date": "2026-12-11T14:49:35.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Статистика голов Рубин Казань 2024/25 (Кубок России): ТБ 2,5, обе забьют и сухие матчи | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4weGNjLVJ4ZkdLQjc2TFZ1eDdldHY0aE1YQTRtS0VSblFudkdpLW10YnFxVDQ2ZmUxNWpNbElaaFJoemZ4QlJyb2w1dWhVbGhqN1FqSURfcm9IcXlQWm9NVEZhNA?oc=5",
+   "date": "2026-12-11T11:48:56.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Статистика голов Рубин Казань 2012/13: ТБ 2,5, обе забьют и сухие матчи",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82WWlybVhSN2Z4LXoyeFh1anRueVRLUFhFZGZMUFRqNWZKaW5TdmpJanJ4T2tnZ2ZyZmZfLVlsbFJXMVFvRzduY1pBU2JUT05fVzVha3lFWDFNVnlzTHNLd2V3?oc=5",
+   "date": "2026-12-11T09:36:27.000Z",
+   "transfer": false
+  },
+  {
+   "title": "У. Бабаев — о целях «Рубина» на сезон: «Очевидно, что это точно топ-5, топ-3»",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWksyUWllVUM2SmtvYmZzMGo0UnhUbFUzUEltRkh6MG1WRF9NRmxEQ0dFd0pGUnZrUE9RQlpMeGluT2FBTEpJOU1WelNyN05GdTBtcnEtanpKaC1uNksybU5yaFhZdi1QMlMwdnJMWTMzdGpOeGJsYnJRa0dtTlpmSTRRTERjWnlkdS0wcmRpQlEybmVqdmFGdlVQWkUyZllrOWllOEtvblpNYm84aUNla2JQTkPSAboBQVVfeXFMT2dsOU5wZURLWHZtQmFLU01VRjhwVzVmNl94UFpKMEJkelE4Ml82cDVwaEdLTmRib3JsanNJQU1uamgwYkRqV3lSLTFua0pDbzJXUkM3am5BMjlwd0VMTGxseUE5VndNOEJQS2dfVHdkczVUTjFCeXc0OTVIR1FqLVl6SXBTanNqSGRtUDBtaTFRMU4tQ09VNG5JM2lVYUVVd1lMXzE1N1dxOXZrUl9zTlNtVG1ZTHF3QmdB?oc=5",
+   "date": "2026-12-11T08:00:12.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Результат Рубин Казань vs СКА-Хабаровск (3-1) – Первая лига (ФНЛ): составы и статистика | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DV01RVVlDa3NXVzc5MWJnTXYyN0VWQTZOR0ZoT2d3UkpNZ3hzcEdSOFVhcHZOU0N3dkFhb3Z2a2tqT0FGeGpXQ1E0Skw4RDRhQ3RB?oc=5",
+   "date": "2026-12-11T01:19:24.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Результат СКА-Хабаровск vs Рубин Казань (1-2) – Первая лига (ФНЛ): составы и статистика | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIcXV2UExtZkRLd0d5MkYzTTV1X1hzUHVyd1NVNERtbUxNeFJqeUJOOGk3QWEyazQzU1NES2NlY2xkTmJMVXZkOE1mQ0V1cUxfU2pR?oc=5",
+   "date": "2026-12-11T01:14:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Статистика Aleksandar Jukic: голы, передачи и матчи по сезонам (6 дек) | All Football",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40ekFzNUkzQVF6THhHQVRacG1wY2Q0emlocFNRMXBUZmxyVHcwbjFTQ2ZwT1JIMm16ZUpLMUNkZk1uaFNfVVBLdXFzY1JvVDdnLURrLQ?oc=5",
+   "date": "2026-12-09T13:57:18.000Z",
+   "transfer": false
+  },
+  {
+   "title": "FC Dinamo Moscow vs Рубин Казань (3-1): Дубль Yaroslav Gladyshev",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySTZDeGNRUW5VV3NENkNzRnhDOEdiTm5FRFp5ZjZvNGJvcTlKdjZsdkx3aXctSDhSLV9ERE5Wb1UxdHQ0U09LMklvX0FEekJnaGtZ?oc=5",
+   "date": "2026-12-09T11:31:06.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Дядюн: «Футболисты «Рубина» объединились вокруг Кузьмина и бились за него»",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnRWZ0F3RUxCb0xWQVpfeU1TTGdRemNUckh1eVB6aHFCM1RrekpNcjRWZ1NKdkthTEVGX3N6T1lCRDhhb0V1NWNsbkhCUnFxTEU4UHNZXzZXUUhMd0M3ZTJxR0JNRUhyRzlSdWpScG1xU2FHSVBxMVdoWFJoYlhnMGpMMUNCcmhma0VYc3FkYUZicUc0cUw4SmcxenJzczl5NXhCWWNPbzU4N2lwdlp30gG0AUFVX3lxTE9UUXd4RmxWVmVfcUE0UDYwb3c4QkZyLV9PTl9GQ01wZURWYjhyeTEwdkNSbHpHbzNiZmxNMHpyVmN3b3JwVlFkQ0Q5LW9uRlV5OVRLS3Zfd2VXUHI5T0dKWC1vWjR3VW1YWTA0TzFXYlphUnk5cmZMZzBEellOcnFIZUE5dnlsSTJXRGprRVMxMVlaT0FSVGNuX0NXMWYySUtYMkFjS2M0NGtNenlzZHM2bUhQag?oc=5",
+   "date": "2026-12-07T12:07:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Футбол. Альфа-Банк Российская Премьер-Лига. Краснодар - Рубин (Казань). Прямая трансляция",
+   "source": "ТВ Mail",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JVVdDbEkzM3Q5a0l1VXlBYV9yOHZwS0Fsa19fQkIwcGEyZUZfU01OSDNoVFRCd3p1VHpQU252aVFWZTY4dWpRRmFGZjM2T1psNGc?oc=5",
+   "date": "2026-12-01T07:40:25.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» и «Акрон» назвали стартовые составы на матч 16-го тура РПЛ",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazg0RE1nVmhOLVRRZTNSbUU5MDJVU2NvVEs4eHlqeWJ0NTVTaXBTNmM0dGRXVnRWUEozcmVHQTNMVktDNjdDQTFQTW83VzlkdWRrdUJ3TU1tN1I2RFBaSnZTbm9TNUFxYzRvaTZabFI2QnNNYnE4OWdpUUhoV19SWEhCTHkwV0RIN1ROUHpyUmRLQXFSZG4zMUp1UjQxaUpVcHJVZE1Yd9IBrAFBVV95cUxQbUgtTFhBZFd2MkFlOWlMWEttWjdubkVhRm5yUGpSSVowZHBBX3FWWm85bGw5OHhQOGRzUWFBOERYN280aWN4QnA1Ry0xVy00VXp0NldXdmhfZExDazAxNlppRnI2VHQ3eXZiUThYTWMweDlGalkyLUtZNnFrVjdhbVRKUlcwaHVVaDN4SHdINXVZY0Y3akJ0cXlseFVVOWZwdmtxUjlSWERqaEhl?oc=5",
+   "date": "2026-11-28T09:56:29.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» не остановить! Команда Кузьмина снесла «Акрон» и подобралась к топ-5 РПЛ. Видео",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbVZvOGRCcFdJMV8wLUhCTzBFcWhOa1lGR0gzdWp3TU92aTd5ZkhfakpSc0FFSmxLZ2VaTWNwUmRQV21SR0gwaGxUdk9aX09IVS1PY2d5VGppTEdsMi1WVkNSSWdNN1l1ckxVRHo5bEpobFNtU1V1UDhQUTdPVzhpQXBNT3FEeDNvRURqZ3hXV0Z1cl9CYkF3RGpCUDVsMVpJdHJKZ01qZXZYblBmdkw1VHkwVkZZZjduMEpZNGJqTUF6ZFRKUGpvSC1oMHNhZk5uSTJoZ2VkR3BfZzRwOHB1OFV1cGgxcElSTnBiTzNFWQ?oc=5",
+   "date": "2026-11-28T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Прогнозы на матч Рубин - Акрон 28 ноября 2026",
+   "source": "Ставка ТВ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Dc0c0VV9vel9wN0lIYVNoOWdicjVDOTd1ZnNMa2dZOEpla2M4MU5nMG1GdHctUUg4RHRpaXBrM3ByM0p6enZxd21XQ3BiYTRpOFVOanhRZktveGJGREd0TWZ0OGhySjllMmgtV3F5TzR4QlBPU21aeWxR?oc=5",
+   "date": "2026-11-28T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» — «Акрон». Видеотрансляция матча РПЛ, смотреть бесплатно",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXAzNFRPTzRQMnByWF9FWXB3dFZoakx5QlFOWDNZLVZzLTUtODRFQy1BM1VsOUpRc2llbFRnM1kyX0lmZ0ZKSXhkcVZzZXdzRnFXdFNjTFdxMzFCNURKYTI1OEgtbGRzMW5RZk83UTZraEFOX3IyQVVRekozbWlGWWZrQXpmMDdqLUtneUNhZl9xVmRHVFczQXFZUk5hVVlG0gGmAUFVX3lxTFBRcUt5NnhTdnZwLUVzRzFxYXNYSDhlc0prTlRCUEpmeFNZXzlLVTlnZzBxSmpYNmYxT3BDcHFmNzNUM0xPWGFtWEhSMklfMExjZ2ZhakFOOGFjS05pMEFVNFdfY09PNGhLTHQ4RXJ3eGNIUHVKa2VPNmVVeXJiNG9MMUZHQ2lTM1F6UGhEZEhPZ0tERFVfMlBnY090eGlvQ1FYRHVTa3c?oc=5",
+   "date": "2026-11-28T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» — «Акрон». Прямой эфир, трансляция",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkRabWtiMWg1NUJybmhja0tLUkZGcGhNV0RlUXB5OTVLNTdYV09rVzVTd0x2RDlrX2wwdENLVUp1ZmlRTU5vRVpGWldNRmhOZ2J4OXBHWndBMW1XYUtIejFWRjBkb3NJckdDY0VDVjhRSTVkYnJLczJJdzNiNklDSGNaQnTSAYoBQVVfeXFMT2RhU2FBS1QweTJjWWx2c2o2TmFaRU5WV0hKRmJYd3VkQTBXbkFCb3FZM2NkYW1nMjUzLUtlZXhFaW5qbmprU2ZPcWc0UGxmTkd6LUZyXzk5UjZocE5Eb0taeHFCNHJ3bHlKMGV6YW9EWTRDVWhOX3ZibU5BcWc2SmtXRjdlN0lLTnFn?oc=5",
+   "date": "2026-11-28T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» разгромил «Акрон» и продлил победную серию в РПЛ до четырех побед",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2pUb3NkQVZHb1FGMXdmbUFmZHg0VHp5ajAwQXVLNjlkVl8zRFZNTTNvLWlEUWRrUWl2RXZNM0g4aUJlR3pQeFZKazd4QXhHUW1oYjczLVFhek44R1ZHU1BKNl9jOEVtVlhBSl9UaTNsOXhENkYycVYxT1JabzY0Nzh3UzdRN01YallmYjNBendVLUd4d3NWaUhjV1g4VXNqdTVxY3BGYklNb3gzR3NieU5pSQ?oc=5",
+   "date": "2026-11-28T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Кубок России. «Рубин» — «Родина». Прямая трансляция матча, смотреть онлайн",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGFaZ25hSGlwUWhsQVJFUmNvQ3Ffbnp1dnNyZHBWS0pzc1JxOW9lQllSckVTOEd6cjd5MTV4bFFKUS1BWG5wS3NNMmlZNllFandjdUlmakJTU2dPUTZuTk53ZE9uTmVqNHJQcFJXTWVmVnE4ZlJMeEdyc2hHVXNZNkdOako1SExmS1pOaTBXcDRzX2xvQ2s3WnFXTVI3dTlhbUppdXRXX3puTlFO0gGyAUFVX3lxTE93N19WUDNZV2J1dGJrRkVGWTZJQkpsbFNrbGhWUEhacTNqVG5EWXhiN0EtSUEtaTZhaFp0RjdLRzgtb1VOSm9lWTl0Mm9GeDlZZkFmUzJhczYweVJKU1p0ZHlNOG9EVXJzYWZSVG1GMDdraUFJS2pqRVVLSmlkMFVYTWQ2NE9EcGo5OTJ3cWdvMUFNZG56ZWotclpISWJOX09fYXRiU0RmaVFTalFDQVZQdmc?oc=5",
+   "date": "2026-11-25T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Рубин - Родина Москва 24 ноября 2026: прогнозы и ставки на матч",
+   "source": "Betonmobile.ru",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIN3A4Z3FRUGoxX2lTblllX3g3ZWZNVFlOakluekZUWWpwSFpkV3M3WFlTaUVONjVIaFU4Sm1CVVFUaG9KV3JwWklrNEd3OTZBQ2ExRkU3VnE5UHdURkpfSV9POFlIODJlemRF?oc=5",
+   "date": "2026-11-24T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Зенит» проиграл «Рубину» и прервал семиматчевую серию без поражений в РПЛ",
+   "source": "Sportbox",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV0ZRdVc1UkVpTUlBR003QTM5RWxxMm1NRVB3OVY4VUw4MnhuVEJDQ3JWdmxjWG9qQmRUNEM1SmhrOGo1c19lbmktRzZJVjJVUnlGX2FfaHFXOEUtRXBHY0RZQkRpVG51alctRFpjN0hISFJQOTZxaFExc1pKNXpqWW53cEZ4NUFGUlpvVk96MmVPLWhoTnlhU2RCbUptcDg3R01iRWVHeXVEdjJUSEIxVlhFZ0JrX2NtZ3pDc19zVG1MdW9FcE5xaG9XUFlBOWh3bmdVbHRHWWxrVmszQ2QyaXNOTkowaGRZWU5Zb0tQdw?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» — «Зенит». Прямая трансляция",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYnJqYUZXM2dUXzJJZ1c1dFJiNUJScVdUcjMtdWdFbzM3SVUyM3Y2R3pHYXhWMUdhQzVqRFpEdnlaZVZobXFyeGlySjlWWEI0U1UwbWx4Zmt6d3Y1WXpVWWJlMGlRWWVmSE5GTkVlMElQOHc5Qy13MVZqQ1k4STTSAYQBQVVfeXFMTTQwWjRwTEtJdjFja1BxZ2VLQ1EyRHpuMzFBMW9MREQ2ZDRMOEdMWnllNVpUWGh1azVUWC1KTnBmWTRCMExYTEdSMEctNzg1My1UaWtMMDgwNjVSRXhvRG5Ec2VKVmxtd054QXBuQWNNMlFsdnU0cV83RnpJdFR6UWM2ZUxD?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» — «Зенит». Прямая трансляция матча: смотреть онлайн",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkVmeWdYVkU3ZTAycEh5a21WN2lCUHJCcFE5bXVHMVdLR2J5OGhLODBhRzF1T2hwUldRQnNMYjIwOXAxZDMwZEg5bG5IbVpHVGppWkYzd2drcHV0MVVKWEEyZE5rRFBocHhHcERIQjdORnBrQTMwS0RfbTdycTl3cHJLbE5EX1VPcF9ZcDE0V0RYbklBdDRYVjFUaHfSAaIBQVVfeXFMT1ZkQWlXT3o4SnJic2ZOV0Q3VkVtZEtrV2lxTkF2cXVmUFlqc1JCZXhPMkFpWGNMYk5rSHE4dHZpNjBhcnJ3VjV1TDZmWWpmY3pRV2hIRzFQaVhrNUpFcHM5UUZnTG9WRFdQbW44SkwwVGRsTkY0S0Y2aDZvN3owYjJNLWh5aTlNMHJWN1BlSVdzVENCRTI4a3l4ei1DVzE0VkZ3?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» обыгрывает «Зенит» после первого тайма в матче 15-го тура РПЛ",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnV1Y2NKWGptS3E1UnVVR3ZaaUROVE84U2ZLQjNYNWJIYllNVlJwc0lCbDA3SHhtZjE1bDRVZFhjMVVnUkdDamRYSjBvYXIwWmhSRURrX1ZyWk55Y0w3OVpYTS00UjZrdGpuXzZpYVhuNHNOLUF0Um51ZEV6REw5WDA4aW16alZqVHVwRTlzY2h5ZHRmci1SVmpUQVVzWS0zcXNWWWR1R19TMTTSAbABQVVfeXFMUER6RWsxZE1CQkNUVjZNQkc4bnAwSWtORUYzQ2VCQUZMUm5adlhteDNfZ2dKak5fNXVmZE1pVUtPcTczbUF4NjlXSnM0TmRWbTRQMHktaDJ4SDZhdUFhVmRTR0xGd2w2b2lXNnZ3YUZWb0UtTVlWc2VOeDE0Q1lteFV5QXJRNmlsTHdIMklBVjh3VkthNFBtY1ZYMTUzM09kY1BPR3k3ZHBnX3VsMm1pLUU?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» — «Зенит» — 3:1. Видеообзор матча 15-го тура РПЛ",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNei03WFpwWGVfVExta2loYl9Ganpua2tLSUI5d3V0T1ZZRUdGZUJ0WmVmZ1ZUcS1KdXZhQk5wcXlwZ0JwMWw2WGkzRmg5UWh5YlRGNklxaUcxWHY5M1Y4UXo2VzEtZW5ER3Vwa0F2ZFJYR1pFckFXOGI3cTZ3SDlHVXZhZnlJNUx4eENYdzVRdzLSAZYBQVVfeXFMUG92X0xxbE5KcjhZbjYxYzFIemh3cXdzNHJ1Z2h6bHVUUzVtemNRTUY5NWhTTzVWYzBYQnh6N3dmUENiOVU2Nk9HTjRWbWdSU08xYzRZZlhTcFFUNjdLZG1xZnV6ZGxwWU1tMl9oWE82cmVLeUZ5TXh2SUlDRUlycm1wVTBjUXFqc094ME0xbDNLWFJvcXln?oc=5",
+   "date": "2026-11-21T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Галактионов прощается, Кузьмин только начинает, а очки нужны обоим",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWo0TEZpdEhsbWhVR3RHNjVMXzdRUWFGV2JPenVpRW9tbUJCWHVnU1EtUEZWRk12UlAzTXdXWnFlQ2swY3Bwb3c1ZkNnTVB0MTZaV0w3a19aTzc3bThnaUVCdG0yNjItc2NJNDZlY0QxOHktcG84V3FGQXlxalZod1R6MS1nVGxlYWhub29iQU4ycXd1NEZGM2lzV3ByRjNiWkJRb0FLeDM1UkFqMXdmS3g3WTdjNTjSAbwBQVVfeXFMTlFPSFNtUXhWUHA2ZDRzNWJoam42Y0tvX2d0anczcnMweG85d0FmX3lKWnV3RHI4YUl2dFhnNjF1VzdLdEhiakcwS3U4Z1BSNDA4SDZCR1QzRjJILWdNa3pJY0lydmNNdU14ZzB5RWxuczh3SEZiajEtMlRsYlZuWWhnZS1iMVpfdG1aWEt6alRneFhDSlRHbTRPajc5WUpLV0RQbGE3NWt2aXBjS3dtNGQtcXJXZFZlTFZXYzE?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Татарстанский футбол в кризисе, и речь не только про «Рубин»",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2JuUXhfcjZPV1FzOTBSb054bnJLajhJSFVzdTRkdE9MT203MVZzRDYtWDNMQlQ2NHJvYnNvcUl4dmNnR0tnblhEaXc1QWw2OUhlcHpmMmtoRUdaMDIwZWphNVVnc0FJMG1Rc0NFSlRMakh3WWYtR01TZW9DN1VNVl9NTUlJXzE5eXkxdWRXTDU5MXZTWVZkMVpIMVZWamtraGx0NmdR0gGrAUFVX3lxTE1tZkVTc3dTNjZuNXd3R2pBOW84SXdyV1FZNjRBalotOHVveVBOcDJqY2ZRZHhpSjVGcnl1eXZtSzh3WFJaZnR0eG9HaTY4cjJPUnVVZDRjdWc2bUNqWVNoTlhRRWloM29YaHZzdHlrZ0tPaVJ2UWVfWVd2R3BXQWxWOHdwd2dqUHFOaFgzc2M2QWJxclpSWVFiMVFjVlluYWREMmJEWHlHazZrSQ?oc=5",
+   "date": "2026-11-02T08:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Судья не поставил пенальти в ворота «Спартака» в игре с «Рубином» после просмотра VAR",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYTdrQUI5VU9HdXQ3Rlo5SXMzS0Fwc1hqN0lBbHNIZ2RyVTdrUWRBNDA2dW1qR1RpT2RMSlpHOTlyZWJwMGtJN2U2MmEySXByMFdoNlZjQjZEcmx4ZmNiRnZRNHhDOHluVGhCS1d3czY1SnBx?oc=5",
+   "date": "2026-10-28T07:00:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Фотогалерея: 2026.10.28: ФК Спартак vs ФК Рубин (Казань)",
+   "source": "Fanat1k.ru",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPbUJlVXpHeFRXWDExYmw2eE5mdW1JMjBqb3ZiRG1vbDZvSWR6V0NGbUx0M25BaXNzVzRBNzBiZGNiNHliUUhvNTZodUJvR1p2TnVz?oc=5",
+   "date": "2026-10-28T07:00:00.000Z",
+   "transfer": false
+  }
+ ],
+ "form": [
+  "L",
+  "W",
+  "W",
+  "W",
+  "W"
+ ],
+ "next": null,
+ "team": {
+  "id": "3851",
+  "name": "Рубин"
+ },
+ "sources": {
+  "stats": "ESPN",
+  "news": "RSS"
+ },
+ "updated": "2026-12-12T08:57:00.286Z"
+}
