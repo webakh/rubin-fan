@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Рубин • Независимый фан-сайт</title>
+<meta name="description" content="Независимый фан-сайт ФК «Рубин»: матчи, таблица РПЛ, состав и новости с автообновлением.">
+<style>
+:root{--bg:#f6f3f3;--card:#fff;--ink:#17090c;--mut:#6d5a5e;--line:#e6dcde;--red:#9b1b30;--red2:#c8283f;--nav:#fffffff2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0709;--card:#1a0e11;--ink:#f5eced;--mut:#a89196;--line:#32202a;--nav:#0f0709ee}}
+:root[data-theme="dark"]{--bg:#0f0709;--card:#1a0e11;--ink:#f5eced;--mut:#a89196;--line:#32202a;--nav:#0f0709ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.disc{background:#111;color:#ddd;text-align:center;font-size:12px;padding:6px 10px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+nav{display:flex;align-items:center;gap:6px;height:60px}
+.logo{font-weight:800;letter-spacing:.5px;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--red2));display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px;transition:.2s}
+nav a:hover{background:var(--line)}
+.tb{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 10px;cursor:pointer}
+@media(max-width:760px){nav a{display:none}}
+.hero{background:linear-gradient(135deg,#5c0f1d,#9b1b30 55%,#c8283f);color:#fff;padding:54px 0 44px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:380px;height:380px;border-radius:50%;background:#ffffff14}
+.tag{display:inline-block;font-size:12px;letter-spacing:1px;text-transform:uppercase;background:#ffffff26;padding:4px 10px;border-radius:99px}
+.hero h1{font-size:clamp(30px,6vw,54px);margin:14px 0 6px;line-height:1.05}
+.vs{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.cd{display:flex;gap:10px}.cd div{background:#00000038;border-radius:12px;padding:10px 14px;text-align:center;min-width:64px}
+.cd b{font-size:26px;display:block;font-variant-numeric:tabular-nums}.cd span{font-size:11px;opacity:.8}
+section{padding:46px 0}h2{font-size:26px;margin:0 0 18px}h2:after{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--red);margin-top:8px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #9b1b3022}
+.m{display:flex;justify-content:space-between;align-items:center;gap:8px}.sc{font-weight:800;font-size:20px;color:var(--red)}
+.mut{color:var(--mut);font-size:13px}
+.pill{font-size:11px;padding:2px 8px;border-radius:99px;background:var(--line)}.W{background:#1c8a4a;color:#fff}.D{background:#8a8a8a;color:#fff}.L{background:#b3261e;color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer;transition:.2s}
+.tabs button.on{background:var(--red);color:#fff;border-color:var(--red)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:10px 12px;text-align:center;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:12px}td:nth-child(2),th:nth-child(2){text-align:left}
+tr.me td{background:#9b1b3018;font-weight:700}.sx{overflow-x:auto}
+.ph{aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,var(--line),transparent);display:grid;place-items:center;font-size:34px;margin-bottom:10px}
+.btn{background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:600;transition:.2s}.btn:hover{background:var(--red2);transform:translateY(-1px)}
+input[type=number]{width:60px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:center;font-size:18px}
+.note{border:1px dashed var(--red);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--mut);margin-bottom:18px}
+footer{background:#111;color:#bbb;padding:28px 0;font-size:13px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.upd{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px;margin-top:-8px;margin-bottom:14px}
+.upd i{width:8px;height:8px;border-radius:50%;background:#1c8a4a;display:inline-block}.upd i.old{background:#c98a00}.upd i.err{background:#b3261e}
+.tm{display:flex;align-items:center;gap:8px;min-width:0}.tm img,.lg{width:22px;height:22px;object-fit:contain;flex:none}
+.tm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.m .tm:last-child{justify-content:flex-end;text-align:right}
+.hvs{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700}.hvs img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
+.form{display:flex;gap:4px}.form .pill{min-width:22px;text-align:center}
+td .tm{justify-content:flex-start}td.z{font-size:11px;color:var(--mut);text-align:left}
+tr.zt td:first-child{box-shadow:inset 3px 0 #1c8a4a}tr.zr td:first-child{box-shadow:inset 3px 0 #b3261e}tr.zp td:first-child{box-shadow:inset 3px 0 #c98a00}
+a.card{color:inherit;text-decoration:none;display:block}
+.num{position:absolute;top:10px;right:12px;font-weight:800;color:var(--red);font-size:18px}.card.pl{position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.vote button{display:block;width:100%;text-align:left;margin:4px 0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer}
+.vote button.on{border-color:var(--red);background:#9b1b3018;font-weight:700}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+@media(max-width:560px){th,td{padding:8px 5px}#tbl tr>*:nth-child(4),#tbl tr>*:nth-child(5),#tbl tr>*:nth-child(6){display:none}#sl{grid-template-columns:1fr 1fr}#sl .ph{font-size:26px}}
+.empty{color:var(--mut);padding:20px;text-align:center;grid-column:1/-1}
+</style>
+</head>
+<body>
+<div class="disc">Независимый фан-сайт. Не связан с ФК «Рубин» и не является официальным ресурсом клуба.</div>
+<header><div class="w"><nav>
+<div class="logo"><i>Р</i>РУБИН • ФАНАТЫ</div>
+<a href="#matches">Матчи</a><a href="#tables">Таблица</a><a href="#news">Новости</a><a href="#squad">Состав</a><a href="#fans">Фан-зона</a>
+<button class="tb" id="theme" aria-label="Сменить тему">◐</button>
+</nav></div></header>
+
+<div class="hero"><div class="w">
+<span class="tag" id="htag">РПЛ • Ак Барс Банк Арена</span>
+<h1>Рубин. Казань.<br>Всегда с командой.</h1>
+<div style="opacity:.85" id="hlabel">Ближайший матч</div>
+<div class="vs"><div class="hvs" id="hvs">—</div><div class="cd" id="cd"></div></div>
+<div style="margin-top:14px;opacity:.85;font-size:14px" id="hmeta"></div>
+</div></div>
+
+<main class="w">
+<section id="matches"><h2 class="rv">Матчи</h2>
+<div class="upd" id="upd"></div>
+<div class="tabs rv" id="mt"></div><div class="grid rv" id="ml"></div></section>
+
+<section id="tables"><h2 class="rv">Турнирная таблица</h2>
+<div class="sx rv"><table id="tbl"></table></div>
+<div class="legend"><span><b style="background:#1c8a4a"></b>еврокубки/верх</span><span><b style="background:#c98a00"></b>стыки</span><span><b style="background:#b3261e"></b>вылет</span></div></section>
+
+<section id="news"><h2 class="rv">Новости и трансферы</h2>
+<div class="tabs rv" id="nt"></div><div class="grid rv" id="nl"></div></section>
+
+<section id="squad"><h2 class="rv">Состав</h2>
+<div class="tabs rv" id="st"></div><div class="grid rv" id="sl"></div></section>
+
+<section id="fans"><h2 class="rv">Фан-зона</h2>
+<div class="grid rv">
+<div class="card"><b>Прогноз на матч</b><p class="mut" id="pt">—</p>
+<input type="number" id="p1" min="0" max="20" value="1" aria-label="Голы хозяев"> : <input type="number" id="p2" min="0" max="20" value="0" aria-label="Голы гостей">
+<p><button class="btn" id="pb">Сохранить прогноз</button></p><div class="mut" id="pm"></div></div>
+<div class="card"><b>Лучший игрок матча</b><p class="mut" id="vt">—</p><div class="vote" id="vote"></div></div>
+<div class="card"><b>Календарь матчей</b><p class="mut">Все ближайшие матчи Рубина одним файлом .ics для Google, Apple и Outlook.</p><button class="btn" id="ics">Скачать календарь</button></div>
+</div>
+<p class="mut" style="margin-top:12px">Прогнозы и голоса пока сохраняются только в вашем браузере.</p></section>
+</main>
+
+<footer><div class="w">Рубин • Независимый фан-сайт. Статистика: ESPN, новости: заголовки из RSS со ссылкой на источник. Данные обновляются автоматически. Названия и торговые марки принадлежат их владельцам.</div></footer>
+
+<script>
+/*__SEED__*/
+var DATA=null,$=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function url(u){return /^https?:\/\//.test(u||"")?esc(u):""}
+function img(u,c){return u?'<img'+(c?' class="'+c+'"':'')+' src="'+url(u)+'" alt="" loading="lazy" onerror="this.remove()">':""}
+var MON=["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
+function fdate(s,t){var d=new Date(s);if(isNaN(d))return"";var r=d.getDate()+" "+MON[d.getMonth()];if(d.getFullYear()!==new Date().getFullYear())r+=" "+d.getFullYear();if(t)r+=", "+d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});return r}
+function ago(s){var m=Math.round((Date.now()-new Date(s))/6e4);if(m<1)return"только что";if(m<60)return m+" мин назад";var h=Math.round(m/60);if(h<24)return h+" ч назад";return fdate(s)}
+var RES={W:"Победа",D:"Ничья",L:"Поражение"};
+function tabs(id,keys,cb){var el=$(id),cur=el.dataset.cur;el.innerHTML="";if(keys.indexOf(cur)<0)cur=keys[0];keys.forEach(function(k){var b=document.createElement("button");b.textContent=k;b.onclick=function(){[].forEach.call(el.children,function(c){c.classList.remove("on")});b.classList.add("on");el.dataset.cur=k;cb(k)};if(k===cur){b.classList.add("on");cb(k)}el.appendChild(b)})}
+function team(n,l){return'<span class="tm">'+img(l)+'<span>'+esc(n)+'</span></span>'}
+function matchCard(m){return'<div class="card"><div class="mut">'+esc(m.comp)+" • "+fdate(m.date,!m.done)+'</div><div class="m" style="margin:8px 0">'+team(m.home,m.homeLogo)+'<span class="sc">'+(m.done?esc(m.score):"—")+'</span>'+team(m.away,m.awayLogo).replace('class="tm"','class="tm" style="flex-direction:row-reverse"')+'</div>'+(m.done?'<span class="pill '+m.res+'">'+RES[m.res]+'</span>':'<span class="mut">'+esc(m.venue||"")+'</span>')+'</div>'}
+
+function render(){
+ var D=DATA,mt=D.matches||{results:[],upcoming:[]};
+ // hero
+ var n=D.next;
+ if(n){$("hvs").innerHTML=img(n.homeLogo)+esc(n.home)+" — "+esc(n.away)+img(n.awayLogo);$("hmeta").textContent=fdate(n.date,1)+(n.venue?" • "+n.venue:"");$("hlabel").textContent="Ближайший матч"}
+ else{$("hvs").textContent="Матчей в календаре пока нет";$("hmeta").textContent="";$("cd").innerHTML=""}
+ if(D.season)$("htag").textContent=D.season.replace("Russian Premier League","РПЛ");
+ // статус обновления
+ var age=D.updated?(Date.now()-new Date(D.updated))/36e5:1e9,cls=D.demo?"err":age>6?"old":"";
+ $("upd").innerHTML='<i class="'+cls+'"></i>'+(D.demo?"Демо-данные: файл data.json ещё не сформирован":"Обновлено "+ago(D.updated)+((D.errors||[]).length?" • часть источников недоступна, показаны прошлые данные":""));
+ // матчи
+ var mk={};if(mt.upcoming&&mt.upcoming.length)mk["Ближайшие"]=mt.upcoming;mk["Результаты"]=mt.results||[];
+ tabs("mt",Object.keys(mk),function(k){var a=mk[k];$("ml").innerHTML=(k==="Результаты"&&D.form&&D.form.length?'<div class="card" style="grid-column:1/-1;display:flex;gap:12px;align-items:center"><b>Форма</b><span class="form">'+D.form.map(function(r){return'<span class="pill '+r+'">'+r.replace("W","В").replace("D","Н").replace("L","П")+'</span>'}).join("")+'</span><span class="mut">последние 5 матчей</span></div>':"")+(a.length?a.slice(0,12).map(matchCard).join(""):'<div class="empty">Нет матчей</div>')});
+ // таблица
+ var T=D.table||[],N=T.length;
+ $("tbl").innerHTML="<tr><th>#</th><th>Команда</th><th>И</th><th>В</th><th>Н</th><th>П</th><th>Мячи</th><th>О</th></tr>"+T.map(function(r){var z=/relegation playoff|стык/i.test(r.note)?"zp":/relegat|вылет/i.test(r.note)?"zr":/champions|europa|conference|лига/i.test(r.note)||r.rank<=3?"zt":(r.rank>N-2&&N>8?"zr":r.rank>N-4&&N>8?"zp":"");return'<tr class="'+(r.id===String((D.team||{}).id)||/Рубин/.test(r.team)?"me ":"")+z+'"><td>'+r.rank+"</td><td>"+team(r.team,r.logo)+"</td><td>"+r.p+"</td><td>"+r.w+"</td><td>"+r.d+"</td><td>"+r.l+"</td><td>"+r.gf+"–"+r.ga+"</td><td><b>"+r.pts+"</b></td></tr>"}).join("");
+ // новости
+ var NW=D.news||[],nk={"Все":NW,"Трансферы":NW.filter(function(x){return x.transfer})};
+ tabs("nt",Object.keys(nk),function(k){var a=nk[k];$("nl").innerHTML=a.length?a.slice(0,12).map(function(x){var h=url(x.link);return(h?'<a class="card" href="'+h+'" target="_blank" rel="noopener nofollow">':'<div class="card">')+'<b>'+esc(x.title)+'</b><div class="mut" style="margin-top:8px">'+esc(x.source)+" • "+ago(x.date)+'</div>'+(h?"</a>":"</div>")}).join(""):'<div class="empty">Свежих новостей нет</div>'});
+ // состав
+ var S=D.squad||{},sk={"Вратари":"gk","Защитники":"df","Полузащитники":"mf","Нападающие":"fw"},keys=Object.keys(sk).filter(function(k){return(S[sk[k]]||[]).length});
+ tabs("st",keys.length?keys:["Вратари"],function(k){var a=S[sk[k]]||[];$("sl").innerHTML=a.length?a.map(function(p){return'<div class="card pl">'+(p.num?'<span class="num">'+esc(p.num)+'</span>':"")+'<div class="ph">'+(p.photo?img(p.photo):"👤")+'</div><b>'+esc(p.name)+'</b><div class="mut">'+[p.age?p.age+" лет":"",p.country].filter(Boolean).map(esc).join(" • ")+'</div></div>'}).join(""):'<div class="empty">Состав появится после первого обновления</div>'});
+ fans();tick();
+}
+
+// фан-зона
+function fans(){
+ var n=DATA.next,l=(DATA.matches&&DATA.matches.results||[])[0];
+ $("pt").textContent=n?n.home+" — "+n.away+", "+fdate(n.date,1):"Ближайший матч ещё не назначен";
+ $("pb").disabled=!n;var key="pred:"+(n?n.id:"");
+ try{var sv=localStorage.getItem(key);$("pm").textContent=sv?"Ваш прогноз: "+sv:""}catch(e){}
+ $("pb").onclick=function(){var t=$("p1").value+":"+$("p2").value;try{localStorage.setItem(key,t)}catch(e){}$("pm").textContent="Ваш прогноз: "+t};
+ var all=[].concat.apply([],["gk","df","mf","fw"].map(function(g){return(DATA.squad||{})[g]||[]}));
+ if(!l||!all.length){$("vt").textContent="Голосование появится после первого матча и загрузки состава.";$("vote").innerHTML="";return}
+ $("vt").textContent=l.home+" "+l.score+" "+l.away;
+ var vk="mvp:"+l.id,cur;try{cur=localStorage.getItem(vk)}catch(e){}
+ var pool=[].concat((DATA.squad.fw||[]),(DATA.squad.mf||[]),(DATA.squad.df||[]),(DATA.squad.gk||[])).slice(0,10);
+ $("vote").innerHTML=pool.map(function(p){return'<button data-n="'+esc(p.name)+'" class="'+(cur===p.name?"on":"")+'">'+(p.num?esc(p.num)+". ":"")+esc(p.name)+"</button>"}).join("");
+ [].forEach.call($("vote").children,function(b){b.onclick=function(){try{localStorage.setItem(vk,b.dataset.n)}catch(e){}fans()}});
+}
+
+// календарь .ics
+$("ics").onclick=function(){
+ var up=(DATA.matches||{}).upcoming||[];if(!up.length){$("ics").textContent="Будущих матчей пока нет";return}
+ var f=function(d){return new Date(d).toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"")};
+ var L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//rubin-fan//RU","CALSCALE:GREGORIAN","X-WR-CALNAME:Матчи Рубина"];
+ up.forEach(function(m){var s=new Date(m.date);L.push("BEGIN:VEVENT","UID:"+m.id+"@rubin-fan","DTSTAMP:"+f(Date.now()),"DTSTART:"+f(s),"DTEND:"+f(s.getTime()+2*36e5),"SUMMARY:"+m.home+" — "+m.away+" ("+m.comp+")","LOCATION:"+(m.venue||"").replace(/[,;]/g,"\\$&"),"END:VEVENT")});
+ L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="rubin.ics";a.click();
+};
+
+function tick(){var n=DATA&&DATA.next;if(!n)return;var d=Math.max(0,new Date(n.date)-Date.now()),s=Math.floor(d/1e3),v=[[Math.floor(s/86400),"дней"],[Math.floor(s%86400/3600),"часов"],[Math.floor(s%3600/60),"минут"],[s%60,"секунд"]];$("cd").innerHTML=v.map(function(x){return"<div><b>"+String(x[0]).padStart(2,"0")+"</b><span>"+x[1]+"</span></div>"}).join("")}
+setInterval(tick,1000);
+
+// загрузка данных: data.json → сохранённая копия → демо; переопрос каждые 10 минут
+function load(){
+ fetch("data/data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  if(!DATA||d.updated!==DATA.updated){DATA=d;render()}
+ }).catch(function(){if(!DATA){DATA=window.SEED||DEMO;render()}});
+}
+var DEMO={demo:1,matches:{upcoming:[{id:"d1",date:new Date(Date.now()+3*864e5).toISOString(),comp:"РПЛ",home:"Рубин",away:"Соперник",venue:"Ак Барс Банк Арена"}],results:[{id:"d0",date:new Date(Date.now()-4*864e5).toISOString(),comp:"РПЛ",home:"Рубин",away:"Соперник",score:"2:1",res:"W",done:1}]},table:[],news:[],squad:{},form:["W"]};
+DEMO.next=DEMO.matches.upcoming[0];
+load();setInterval(load,6e5);
+document.addEventListener("visibilitychange",function(){if(!document.hidden)load()});
+
+$("theme").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");r.setAttribute("data-theme",d==="dark"?"light":"dark");try{localStorage.setItem("theme",r.getAttribute("data-theme"))}catch(e){}};
+try{var th=localStorage.getItem("theme");if(th)document.documentElement.setAttribute("data-theme",th)}catch(e){}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
