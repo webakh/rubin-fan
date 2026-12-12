@@ -1143,6 +1143,13 @@
    "transfer": false
   },
   {
+   "title": "Футболистки «Зенита» разгромили «Рубин» в матче Суперлиги",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU9Rc1hJZ2ZQYnJRVmpobGVDU2g4UWh6SFpSZGNRRExEV1ctSFlsR1lEWlJOSEowSjl6SVVWaTRaZmdjeW9sU1lqbHNYd0VkcjJNbkNyQjVBSHhiNDZJY1lyM0JEcTJKdG1fUy1PWmhEeTFpTE0xUUtMRFJGYWV6b2lPM2RXdkV0OS1vaEloTGJBOTRJUjlBX3NyYmpfSnJUUkczQV9ndXBXOERickwwWg?oc=5",
+   "date": "2026-12-11T16:59:18.000Z",
+   "transfer": false
+  },
+  {
    "title": "Рахимов отказался выделять футболиста «Рубина», которого забрал бы в другой клуб",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamlfd3JoeDhHeTJILW5YQjh4LVJ3MHVGQ2lPNC05T0ZkQm9rMTFZNWI0S2p1YWYtUlhXUFlDM0F5a0szc2psQ1NhRUpiUGQ0X3doc3lwSWFMekEzeFZ2UUowSHptT1RMMFRfUTlya1dpMjEycml1RmNFeVJkUHZIcURkZ01WMl93amJPVGViNjhaLTZ2TWlqQkZGN21taGJGd28yVDBZcnAwb0l2OEZGMWdBQ0doVUVpNWhF0gHAAUFVX3lxTE5BX2NRdU1MYmM4X1FMZl8xRGs4OU9kTGpxZC1ycGU1OTFYU3AtY0NaTGVhZXYtSXJJZjJ1TGVvQlYyMVplaEp2bGF2aDV2T2pGQkhjeGZQNGVLV3o4eVFNaFNhVUVtLUxIT0VjVEc3cHljZjFRTUdxSDMteHBydkNSQmM4bFdsa2VBYTc0c3RXX2pocjd3MzdxWEZ6Ui11azdqXzBwZElQeEV1OWNpQ3d2TXV0THhpRzZIM0h5SThCMg?oc=5",
@@ -1196,13 +1203,6 @@
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXY4ZGNzSjVnSWY4LVR5Rk5nR2plU01YMGN2Y0lDT3FsYnUtNDRlemdmVnJZXzJzVzJSZzBVS2Q5aVlBa2xoaVA4V2c3RkIxc1R1VGxwU3pIdllLUk44ZVIxQzNmaHgwbURfWHZXaHFGMlRTaHVKeGdiRFh3TVlNc3I0RFBIM2xFUXFPNnNtY0RHOThxUU5BSFp0Zk5jbDN6SEg2NGRoMmVfdU5sRVNV0gG0AUFVX3lxTE9pdVZZdjhtTjlYeDcxUjFIU0x0U095bXQ4Tnl3ai1XX0FoR2YtaDRiWkl6dlh4aXQxMko4Ym9VcTlteHRNNi0xQlhiSEx0UF8tNDFpVjNHMTc3ckRFTHprWEk1NG90bE51eGVxZG82Y2dOT1o2dUYyOEliRG14Ti1DcE5RRHltbU5INXNzNTNsSGs0dm9mQU5UdHVmUGRIa1FPOE9sTVJGRTgtRjViTkJ5aFdTaQ?oc=5",
    "date": "2026-12-10T08:18:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Футболистки «Зенита» разгромили «Рубин» в матче Суперлиги",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU9Rc1hJZ2ZQYnJRVmpobGVDU2g4UWh6SFpSZGNRRExEV1ctSFlsR1lEWlJOSEowSjl6SVVWaTRaZmdjeW9sU1lqbHNYd0VkcjJNbkNyQjVBSHhiNDZJY1lyM0JEcTJKdG1fUy1PWmhEeTFpTE0xUUtMRFJGYWV6b2lPM2RXdkV0OS1vaEloTGJBOTRJUjlBX3NyYmpfSnJUUkczQV9ndXBXOERickwwWg?oc=5",
-   "date": "2026-12-09T19:56:19.000Z",
    "transfer": false
   },
   {
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-12T17:54:24.910Z",
+ "updated": "2026-12-12T18:52:14.662Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
