@@ -34,7 +34,7 @@ async function get(url, key, type = "json") {
     return type === "json" ? JSON.parse(txt) : txt;
   }
   const r = await fetch(url, {
-    headers: { "user-agent": "Mozilla/5.0 (fan-site data updater)", accept: type === "json" ? "application/json" : "application/rss+xml, text/xml" },
+    headers: { "user-agent": "rubin-fan-site-bot/1.0 (static fan site updater)", accept: type === "json" ? "application/json" : "application/rss+xml, text/xml" },
     signal: AbortSignal.timeout(20000),
   });
   if (!r.ok) throw new Error(`${r.status} ${url}`);
@@ -134,6 +134,70 @@ async function news() {
   return out;
 }
 
+
+// ---------- Википедия: Кубок России и фото/русские имена игроков ----------
+const WIKI = "https://ru.wikipedia.org/w/api.php";
+const CUP_PAGE = process.env.CUP_PAGE || cupPageName();
+function cupPageName() { const d = new Date(), y = d.getUTCMonth() >= 6 ? d.getUTCFullYear() : d.getUTCFullYear() - 1; return `Кубок России по футболу ${y}/${y + 1}`; }
+const wikitext = async (page, key) => (await get(`${WIKI}?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&formatversion=2&redirects=1`, key)).parse.wikitext;
+const unlink = s => (s || "").replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1").replace(/\{\{[^}]*\}\}/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const MONTHS = ["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+const RU_CUP = { "Динамо (Москва)": "Динамо", "Динамо (Махачкала)": "Динамо Мх", "Крылья Советов (Самара)": "Крылья Советов" };
+const cupTeam = t => { const n = unlink(t); return RU_CUP[n] || n.replace(/\s*\(.*\)$/, ""); };
+
+async function cup() {
+  const w = await wikitext(CUP_PAGE, "cup");
+  const out = [];
+  let section = "";
+  for (const t of w.matchAll(/^=+\s*([^=\n]+?)\s*=+\s*$|\{\{Footballbox collapsible/gm)) {
+    if (t[1]) { if (!/Путь|Календарь|Жеребь|Представ|Примеч|Ссылки/i.test(t[1])) section = t[1]; continue; }
+    const box = w.slice(t.index, w.indexOf("\n}}", t.index) + 3), f = k => { const m = box.match(new RegExp(`\\|\\s*${k}\\s*=([^\\n]*)`)); return m ? m[1].trim() : ""; };
+    const t1 = cupTeam(f("команда1")), t2 = cupTeam(f("команда2"));
+    if (![t1, t2].includes("Рубин")) continue;
+    const dm = unlink(f("дата")).match(/(\d{1,2})\s+([а-я]+)\s+(\d{4})/i); if (!dm) continue;
+    const tm = (f("время").match(/(\d{1,2}):(\d{2})/) || [0, "12", "00"]);
+    const mon = MONTHS.indexOf(dm[2].toLowerCase()) + 1; if (!mon) continue;
+    const date = new Date(`${dm[3]}-${String(mon).padStart(2, "0")}-${dm[1].padStart(2, "0")}T${tm[1].padStart(2, "0")}:${tm[2]}:00+03:00`).toISOString();
+    const raw = unlink(f("счёт")), sm = raw.match(/^(\d+)\s*[:–-]\s*(\d+)/), pen = raw.match(/пен[^\d]*(\d+)\s*[:–-]\s*(\d+)/i);
+    const done = !!sm && new Date(date) < Date.now();
+    let res = "";
+    if (done) {
+      let a = +sm[1], b = +sm[2]; if (a === b && pen) { a = +pen[1]; b = +pen[2]; }
+      const me = t1 === "Рубин" ? a - b : b - a; res = me > 0 ? "W" : me < 0 ? "L" : "D";
+    }
+    out.push({ id: "cup-" + (unlink(f("id")) || date), date, comp: "Кубок", round: [section, unlink(f("раунд"))].filter(Boolean).join(", "),
+      home: t1, away: t2, homeLogo: "", awayLogo: "", score: done ? `${sm[1]}:${sm[2]}${pen ? ` (пен. ${pen[1]}:${pen[2]})` : ""}` : "",
+      res, done, status: "", venue: unlink(f("стадион")) });
+  }
+  if (!out.length) throw new Error("cup: матчей Рубина не найдено на странице " + CUP_PAGE);
+  return out;
+}
+
+async function wikiSquad() {
+  const w = await wikitext("Рубин (футбольный клуб)", "wikisquad");
+  const a = w.indexOf("=== Основной состав"); if (a < 0) throw new Error("wikisquad: нет раздела");
+  const e = w.indexOf("\n==", a + 25), sec = w.slice(a, e > 0 ? e : a + 10000);
+  const pl = [...sec.matchAll(/\{\{игрок\|(\d+)\|[^|]*\|[^|]+\|\[\[([^|\]]+)\|?([^\]]*)\]\]/g)].map(m => ({ num: m[1], title: m[2], name: m[3] || m[2] }));
+  if (!pl.length) throw new Error("wikisquad: пусто");
+  const byTitle = {};
+  for (let i = 0; i < pl.length; i += 40) {
+    const q = await get(`${WIKI}?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=320&pilicense=free&redirects=1&format=json&formatversion=2&titles=${encodeURIComponent(pl.slice(i, i + 40).map(p => p.title).join("|"))}`, "wikiimages");
+    const redir = Object.fromEntries((q.query.redirects || []).map(r => [r.to, r.from]));
+    for (const pg of q.query.pages || []) if (pg.thumbnail) byTitle[redir[pg.title] || pg.title] = { src: pg.thumbnail.source, file: pg.pageimage };
+  }
+  // автор и лицензия фото с Wikimedia Commons (для подписи)
+  const files = Object.values(byTitle).map(x => "File:" + x.file);
+  const meta = {};
+  for (let i = 0; i < files.length; i += 40) {
+    try {
+      const q = await get(`https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata&format=json&formatversion=2&titles=${encodeURIComponent(files.slice(i, i + 40).join("|"))}`, "commonsmeta");
+      for (const pg of q.query.pages || []) { const m = pg.imageinfo?.[0]?.extmetadata || {}; meta[pg.title.replace(/^File:/, "").replace(/ /g, "_")] = { author: decode(m.Artist?.value || "").slice(0, 80), license: m.LicenseShortName?.value || "" }; }
+    } catch {}
+  }
+  return pl.map(p => { const im = byTitle[p.title]; const m = im ? meta[im.file] || {} : {};
+    return { num: p.num, ru: p.name, photo: im?.src || "", credit: im ? { file: im.file, author: m.author || "", license: m.license || "" } : null }; });
+}
+
 // --- сборка: если источник упал, оставляем прошлые данные этого раздела
 let prev = {};
 try { prev = JSON.parse(await readFile(OUT, "utf8")); } catch {}
@@ -145,6 +209,22 @@ await run("table", table, t => { data.table = t.rows; data.season = t.season; })
 await run("matches", matches, m => { data.matches = m; });
 await run("squad", squad, s => { data.squad = s; });
 await run("news", news, n => { data.news = n; });
+await run("cup", cup, c => { data.cup = c; });
+await run("wikisquad", wikiSquad, ws => {
+  const byNum = Object.fromEntries(ws.map(p => [p.num, p]));
+  for (const g of Object.values(data.squad || {})) for (const p of g) {
+    const w = byNum[p.num]; if (!w) continue;
+    p.ru = w.ru; if (w.photo) { p.photo = w.photo; p.credit = w.credit; }
+  }
+});
+// Кубок вливаем в общий список матчей; эмблемы берём из таблицы РПЛ по названию
+if (data.matches && data.cup) {
+  const logoBy = Object.fromEntries((data.table || []).map(r => [r.team, r.logo]));
+  const cupM = data.cup.map(m => ({ ...m, homeLogo: logoBy[m.home] || "", awayLogo: logoBy[m.away] || "" }));
+  const noCup = l => (l || []).filter(m => m.comp !== "Кубок");
+  data.matches.results = [...noCup(data.matches.results), ...cupM.filter(m => m.done)].sort((a, b) => b.date.localeCompare(a.date));
+  data.matches.upcoming = [...noCup(data.matches.upcoming), ...cupM.filter(m => !m.done && new Date(m.date) > Date.now() - 3 * 36e5)].sort((a, b) => a.date.localeCompare(b.date));
+}
 
 const res = data.matches?.results || [];
 data.form = res.slice(0, 5).map(m => m.res);
@@ -159,4 +239,4 @@ await mkdir(OUT.replace(/\/[^/]+$/, ""), { recursive: true });
 await writeFile(OUT, JSON.stringify(data, null, 1));
 console.log(`OK: таблица ${data.table?.length ?? 0}, матчей ${res.length}+${data.matches?.upcoming?.length ?? 0}, игроков ${Object.values(data.squad || {}).flat().length}, новостей ${data.news?.length ?? 0}, ошибок ${data.errors.length}`);
 // Падаем только если не получилось вообще ничего
-if (data.errors.length === 4) process.exit(1);
+if (data.errors.length >= 4 && !data.table) process.exit(1);

@@ -63,6 +63,11 @@ a.card{color:inherit;text-decoration:none;display:block}
 .vote button.on{border-color:var(--red);background:#9b1b3018;font-weight:700}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 @media(max-width:560px){th,td{padding:8px 5px}#tbl tr>*:nth-child(4),#tbl tr>*:nth-child(5),#tbl tr>*:nth-child(6){display:none}#sl{grid-template-columns:1fr 1fr}#sl .ph{font-size:26px}}
+.live{display:inline-flex;align-items:center;gap:6px;background:#00000038;border-radius:12px;padding:10px 16px;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.live small{font-size:12px;font-weight:700;background:#fff;color:var(--red);border-radius:6px;padding:2px 6px;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.45}}
+.goals{margin-top:10px;font-size:14px;opacity:.9}
+.cr{font-size:10px;color:var(--mut);margin-top:6px;line-height:1.3}.cr a{color:inherit}
 .empty{color:var(--mut);padding:20px;text-align:center;grid-column:1/-1}
 </style>
 </head>
@@ -108,7 +113,7 @@ a.card{color:inherit;text-decoration:none;display:block}
 <p class="mut" style="margin-top:12px">Прогнозы и голоса пока сохраняются только в вашем браузере.</p></section>
 </main>
 
-<footer><div class="w">Рубин • Независимый фан-сайт. Статистика: ESPN, новости: заголовки из RSS со ссылкой на источник. Данные обновляются автоматически. Названия и торговые марки принадлежат их владельцам.</div></footer>
+<footer><div class="w">Рубин • Независимый фан-сайт. Статистика: ESPN, Кубок России и фото игроков: Википедия и Wikimedia Commons (автор и лицензия указаны под фото), новости: заголовки из RSS со ссылкой на источник. Данные обновляются автоматически. Названия и торговые марки принадлежат их владельцам.</div></footer>
 
 <script>
 /*__SEED__*/
@@ -122,7 +127,7 @@ function ago(s){var m=Math.round((Date.now()-new Date(s))/6e4);if(m<1)return"т�
 var RES={W:"Победа",D:"Ничья",L:"Поражение"};
 function tabs(id,keys,cb){var el=$(id),cur=el.dataset.cur;el.innerHTML="";if(keys.indexOf(cur)<0)cur=keys[0];keys.forEach(function(k){var b=document.createElement("button");b.textContent=k;b.onclick=function(){[].forEach.call(el.children,function(c){c.classList.remove("on")});b.classList.add("on");el.dataset.cur=k;cb(k)};if(k===cur){b.classList.add("on");cb(k)}el.appendChild(b)})}
 function team(n,l){return'<span class="tm">'+img(l)+'<span>'+esc(n)+'</span></span>'}
-function matchCard(m){return'<div class="card"><div class="mut">'+esc(m.comp)+" • "+fdate(m.date,!m.done)+'</div><div class="m" style="margin:8px 0">'+team(m.home,m.homeLogo)+'<span class="sc">'+(m.done?esc(m.score):"—")+'</span>'+team(m.away,m.awayLogo).replace('class="tm"','class="tm" style="flex-direction:row-reverse"')+'</div>'+(m.done?'<span class="pill '+m.res+'">'+RES[m.res]+'</span>':'<span class="mut">'+esc(m.venue||"")+'</span>')+'</div>'}
+function matchCard(m){return'<div class="card"><div class="mut">'+esc(m.comp)+(m.round?" • "+esc(m.round):"")+" • "+fdate(m.date,!m.done)+'</div><div class="m" style="margin:8px 0">'+team(m.home,m.homeLogo)+'<span class="sc">'+(m.done?esc(m.score):"—")+'</span>'+team(m.away,m.awayLogo).replace('class="tm"','class="tm" style="flex-direction:row-reverse"')+'</div>'+(m.done?'<span class="pill '+m.res+'">'+RES[m.res]+'</span>':'<span class="mut">'+esc(m.venue||"")+'</span>')+'</div>'}
 
 function render(){
  var D=DATA,mt=D.matches||{results:[],upcoming:[]};
@@ -136,6 +141,7 @@ function render(){
  $("upd").innerHTML='<i class="'+cls+'"></i>'+(D.demo?"Демо-данные: файл data.json ещё не сформирован":"Обновлено "+ago(D.updated)+((D.errors||[]).length?" • часть источников недоступна, показаны прошлые данные":""));
  // матчи
  var mk={};if(mt.upcoming&&mt.upcoming.length)mk["Ближайшие"]=mt.upcoming;mk["Результаты"]=mt.results||[];
+ var cupL=(D.cup||[]).slice().sort(function(a,b){return a.date<b.date?1:-1});if(cupL.length)mk["Кубок России"]=cupL;
  tabs("mt",Object.keys(mk),function(k){var a=mk[k];$("ml").innerHTML=(k==="Результаты"&&D.form&&D.form.length?'<div class="card" style="grid-column:1/-1;display:flex;gap:12px;align-items:center"><b>Форма</b><span class="form">'+D.form.map(function(r){return'<span class="pill '+r+'">'+r.replace("W","В").replace("D","Н").replace("L","П")+'</span>'}).join("")+'</span><span class="mut">последние 5 матчей</span></div>':"")+(a.length?a.slice(0,12).map(matchCard).join(""):'<div class="empty">Нет матчей</div>')});
  // таблица
  var T=D.table||[],N=T.length;
@@ -145,7 +151,7 @@ function render(){
  tabs("nt",Object.keys(nk),function(k){var a=nk[k];$("nl").innerHTML=a.length?a.slice(0,12).map(function(x){var h=url(x.link);return(h?'<a class="card" href="'+h+'" target="_blank" rel="noopener nofollow">':'<div class="card">')+'<b>'+esc(x.title)+'</b><div class="mut" style="margin-top:8px">'+esc(x.source)+" • "+ago(x.date)+'</div>'+(h?"</a>":"</div>")}).join(""):'<div class="empty">Свежих новостей нет</div>'});
  // состав
  var S=D.squad||{},sk={"Вратари":"gk","Защитники":"df","Полузащитники":"mf","Нападающие":"fw"},keys=Object.keys(sk).filter(function(k){return(S[sk[k]]||[]).length});
- tabs("st",keys.length?keys:["Вратари"],function(k){var a=S[sk[k]]||[];$("sl").innerHTML=a.length?a.map(function(p){return'<div class="card pl">'+(p.num?'<span class="num">'+esc(p.num)+'</span>':"")+'<div class="ph">'+(p.photo?img(p.photo):"👤")+'</div><b>'+esc(p.name)+'</b><div class="mut">'+[p.age?p.age+" лет":"",p.country].filter(Boolean).map(esc).join(" • ")+'</div></div>'}).join(""):'<div class="empty">Состав появится после первого обновления</div>'});
+ tabs("st",keys.length?keys:["Вратари"],function(k){var a=S[sk[k]]||[];$("sl").innerHTML=a.length?a.map(function(p){return'<div class="card pl">'+(p.num?'<span class="num">'+esc(p.num)+'</span>':"")+'<div class="ph">'+(p.photo?img(p.photo):"👤")+'</div><b>'+esc(p.ru||p.name)+'</b><div class="mut">'+[p.age?p.age+" лет":"",p.country].filter(Boolean).map(esc).join(" • ")+'</div>'+(p.credit?'<div class="cr"><a href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(p.credit.file)+'" target="_blank" rel="noopener">Фото: '+esc(p.credit.author||"Wikimedia Commons")+(p.credit.license?", "+esc(p.credit.license):"")+'</a></div>':"")+'</div>'}).join(""):'<div class="empty">Состав появится после первого обновления</div>'});
  fans();tick();
 }
 
@@ -161,7 +167,7 @@ function fans(){
  $("vt").textContent=l.home+" "+l.score+" "+l.away;
  var vk="mvp:"+l.id,cur;try{cur=localStorage.getItem(vk)}catch(e){}
  var pool=[].concat((DATA.squad.fw||[]),(DATA.squad.mf||[]),(DATA.squad.df||[]),(DATA.squad.gk||[])).slice(0,10);
- $("vote").innerHTML=pool.map(function(p){return'<button data-n="'+esc(p.name)+'" class="'+(cur===p.name?"on":"")+'">'+(p.num?esc(p.num)+". ":"")+esc(p.name)+"</button>"}).join("");
+ $("vote").innerHTML=pool.map(function(p){return'<button data-n="'+esc(p.ru||p.name)+'" class="'+(cur===p.name?"on":"")+'">'+(p.num?esc(p.num)+". ":"")+esc(p.ru||p.name)+"</button>"}).join("");
  [].forEach.call($("vote").children,function(b){b.onclick=function(){try{localStorage.setItem(vk,b.dataset.n)}catch(e){}fans()}});
 }
 
@@ -174,13 +180,34 @@ $("ics").onclick=function(){
  L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="rubin.ics";a.click();
 };
 
-function tick(){var n=DATA&&DATA.next;if(!n)return;var d=Math.max(0,new Date(n.date)-Date.now()),s=Math.floor(d/1e3),v=[[Math.floor(s/86400),"дней"],[Math.floor(s%86400/3600),"часов"],[Math.floor(s%3600/60),"минут"],[s%60,"секунд"]];$("cd").innerHTML=v.map(function(x){return"<div><b>"+String(x[0]).padStart(2,"0")+"</b><span>"+x[1]+"</span></div>"}).join("")}
+function tick(){var n=DATA&&DATA.next;if(!n||LIVE)return;var d=Math.max(0,new Date(n.date)-Date.now()),s=Math.floor(d/1e3),v=[[Math.floor(s/86400),"дней"],[Math.floor(s%86400/3600),"часов"],[Math.floor(s%3600/60),"минут"],[s%60,"секунд"]];$("cd").innerHTML=v.map(function(x){return"<div><b>"+String(x[0]).padStart(2,"0")+"</b><span>"+x[1]+"</span></div>"}).join("")}
 setInterval(tick,1000);
+
+// live-счёт прямо из ESPN во время матча (опрос каждые 30 секунд)
+var LIVE=null,liveTimer=null;
+function liveCheck(){
+ var n=DATA&&DATA.next;if(!n||n.comp!=="РПЛ"||!/^\d+$/.test(n.id)){return}
+ var t=new Date(n.date)-Date.now();
+ if(t>15*6e4||t<-3*36e5){if(LIVE){LIVE=null;render()}return}
+ var d=new Date(n.date).toISOString().slice(0,10).replace(/-/g,"");
+ fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/scoreboard?dates="+d).then(function(r){return r.json()}).then(function(j){
+  var ev=(j.events||[]).filter(function(e){return e.id===n.id})[0];if(!ev)return;
+  var c=ev.competitions[0],st=c.status.type,sc={};c.competitors.forEach(function(x){sc[x.homeAway]=x.score;sc[x.homeAway+"Id"]=x.team.id});
+  if(st.state==="pre")return;
+  LIVE={state:st.state,clock:st.state==="in"?(c.status.displayClock||st.shortDetail):st.shortDetail,h:sc.home,a:sc.away,
+   goals:(c.details||[]).filter(function(g){return g.scoringPlay}).map(function(g){var who=(g.athletesInvolved||[])[0];return(g.clock&&g.clock.displayValue||"")+" "+(who?who.displayName:"")+(g.ownGoal?" (авт.)":g.penaltyKick?" (пен.)":"")+(g.team&&g.team.id===sc.homeId?" ←":" →")})};
+  $("hlabel").textContent=st.state==="in"?"Идёт матч":"Матч завершён";
+  $("cd").innerHTML='<div class="live">'+esc(LIVE.h)+" : "+esc(LIVE.a)+' <small>'+(st.state==="in"?"LIVE ":"")+esc(LIVE.clock)+'</small></div>';
+  $("hmeta").innerHTML=LIVE.goals.length?'<div class="goals">⚽ '+LIVE.goals.map(esc).join(" • ")+"</div>":esc(fdate(n.date,1)+(n.venue?" • "+n.venue:""));
+  if(st.state==="post")setTimeout(load,6e4);
+ }).catch(function(){});
+}
+setInterval(liveCheck,3e4);
 
 // загрузка данных: data.json → сохранённая копия → демо; переопрос каждые 10 минут
 function load(){
  fetch("data/data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  if(!DATA||d.updated!==DATA.updated){DATA=d;render()}
+  if(!DATA||d.updated!==DATA.updated){DATA=d;LIVE=null;render();liveCheck()}
  }).catch(function(){if(!DATA){DATA=window.SEED||DEMO;render()}});
 }
 var DEMO={demo:1,matches:{upcoming:[{id:"d1",date:new Date(Date.now()+3*864e5).toISOString(),comp:"РПЛ",home:"Рубин",away:"Соперник",venue:"Ак Барс Банк Арена"}],results:[{id:"d0",date:new Date(Date.now()-4*864e5).toISOString(),comp:"РПЛ",home:"Рубин",away:"Соперник",score:"2:1",res:"W",done:1}]},table:[],news:[],squad:{},form:["W"]};
