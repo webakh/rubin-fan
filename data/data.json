@@ -1157,6 +1157,13 @@
    "transfer": false
   },
   {
+   "title": "Алексей Грачёв и его тренерский штаб покидают ялтинский «Рубин»",
+   "source": "Севастопольская газета Объектив. Новости Севастополя онлайн",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFpzcTBHazZKekVTa0dubnQ4OWRLLTROaF9sbDFQR2RJZTE0TkZ5SUExRkx0dzdSUjZjOE5IU3ZEYnhncDVkcTgwWDUzeXdHbzhzS3RyVDM2aVdHZjdhYnBvd3hsQmM3NTdVbkkwT3Q2cExYQ1pUcHJGX3Y2RXEzVHQtUnVPMlFvTU9ycVdDbG9jTHY4aHl1X2Q4RkNnYjZW?oc=5",
+   "date": "2026-12-11T14:57:36.000Z",
+   "transfer": false
+  },
+  {
    "title": "Рахимов рассказал о человеке, настраивавшем руководство «Рубина» против него",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEk2bTltTHdtQjVJWFh5Nk42SHpsSFBUTng2b0J0VDMwWGN5NVUxRnY1Q1FKTW5WbER0SU0xVGQ1UjgwOThEY3JheTcwS2pGVVRNODh0anBKQTJNV2NOajNiOTl3WjhrLV8wN3V3NnFmS1J6d2c1OFE5YlB1QzdXMmlRRTRMWmZ2SWJ4cWhsbld5YklPakJDOFFwOURfZi03M0w2bWVRNk9vY2NBMnZpeUhsTmJvcjZZNlHSAb8BQVVfeXFMUGxTenljNEh0LUxOa001RjlBNXhtYlhBMFowaTlJLXU4ekNkTjNsN282NVhJTXdLc09lckpMNUxmSFRWZ2FHUk0zRlRfSWNGdzdrSW9QclExOXZYeXUzTldPTGZ2ZVZXN1YtSldjcktYb01sam1yMWE3MWZ2U0JTN01aWjgtRWVvMzRNcmxHdWJZRjAtRmExVkkzaXVQSElVbXZ6NzFhYWNGUFg3ZjJleGNwTUxmSUdCSnpLZGFYS2s?oc=5",
@@ -1231,13 +1238,6 @@
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONm9TUF85VURCcU1TZGdZZmNEOFozMTl4cl9JTUR5MTNJN2RGcV81T3YyOUFmNFJObVVrV3lYT285a0h1a2RpdEtMZ3VMWWwxMlpoZ2ZkdEhvLVJBWGRJeFl0Q282akdWUEJ2emQxM2tSMDBhUDE4WnlNU2xLdEhFQWx0Qi14eHZUXy1VZ3FYV005SndEU0pObzhoWjVYQlMtX3lENkdkcDl6U2xpTl91eVprTnJhQTdRUU84b0YzVDVrNWd1?oc=5",
    "date": "2026-12-09T05:39:01.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» был не хуже «Краснодара», но все решила одна атака. Тактический разбор",
-   "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aTGxveHZtMm9OeXhYQTZtRkJtWTl3SUNBZEdoMnVZMU5WdTJ3d1J5ODYwM3E1RFdxNkFySEUyTTIxMkFCWERONmlmVUpqYlhXSHpwVTE0ZWXSAVNBVV95cUxOdnJHUEdMTVRtMnNyY3N0OHZnYjZMeVA4Zmd0TkUzWURSbnpQeE9rLXpYb2Q5ejBza18xY3RSUm05bTVoTVpvM0lGV0hNUDFoTWdfbw?oc=5",
-   "date": "2026-12-08T04:30:00.000Z",
    "transfer": false
   },
   {
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-13T20:15:15.051Z",
+ "updated": "2026-12-13T21:17:03.399Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
