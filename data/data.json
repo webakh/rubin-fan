@@ -1101,6 +1101,13 @@
  },
  "news": [
   {
+   "title": "Стало известно, кто возглавит ялтинский «Рубин»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXNhcVRaVlBnVWRfdUVtc3U0Y1ZoUi12YXFYejV0XzhyQ0NnTEZqTVJrMTI3dHdoXzBLcnk4am41eWFSOWZMVHJIRjRJSlhvMnR3N3FXdEhzMDRaWkJJNENXOVh3c09YVXc3c2U3TDRxTks0T0d6NzNMNTVQeHNMd2FvTWYzbFZWVjdaVUprYnRaT2ZGaWl0RXpSZHFMejJDQVVfOEZXUQ?oc=5",
+   "date": "2026-12-13T19:52:20.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» утвердил Кузьмина на минимальную зарплату",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjJRQ2pHV2FZNkthTVhRdkVHaWlWQ1M4akZYMTN4QmNrYWZ6TlNBcjYtZ0ozUnpXbmJ5R1g3bk1oRVo0SHA5cUhyT2FVVW8wREVmb0xBaFdWRHdNb0JUcjdfMDY0LWt1N2huMVlDQWs5RzZEUkVKTEI2MFM1SVo3LWtCN0NGOXhMQ2l0NTRJbW1LRWk1aklfOTMtREVrdw?oc=5",
@@ -1147,13 +1154,6 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU9Rc1hJZ2ZQYnJRVmpobGVDU2g4UWh6SFpSZGNRRExEV1ctSFlsR1lEWlJOSEowSjl6SVVWaTRaZmdjeW9sU1lqbHNYd0VkcjJNbkNyQjVBSHhiNDZJY1lyM0JEcTJKdG1fUy1PWmhEeTFpTE0xUUtMRFJGYWV6b2lPM2RXdkV0OS1vaEloTGJBOTRJUjlBX3NyYmpfSnJUUkczQV9ndXBXOERickwwWg?oc=5",
    "date": "2026-12-11T16:59:18.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Алексей Грачёв и его тренерский штаб покидают ялтинский «Рубин»",
-   "source": "Севастопольская газета Объектив. Новости Севастополя онлайн",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFpzcTBHazZKekVTa0dubnQ4OWRLLTROaF9sbDFQR2RJZTE0TkZ5SUExRkx0dzdSUjZjOE5IU3ZEYnhncDVkcTgwWDUzeXdHbzhzS3RyVDM2aVdHZjdhYnBvd3hsQmM3NTdVbkkwT3Q2cExYQ1pUcHJGX3Y2RXEzVHQtUnVPMlFvTU9ycVdDbG9jTHY4aHl1X2Q4RkNnYjZW?oc=5",
-   "date": "2026-12-11T14:57:36.000Z",
    "transfer": false
   },
   {
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-13T18:56:38.000Z",
+ "updated": "2026-12-13T20:15:15.051Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
