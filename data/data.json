@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1109,13 +1108,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» утвердил Кузьмина на минимальную зарплату",
-   "source": "Евро-Футбол",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjJRQ2pHV2FZNkthTVhRdkVHaWlWQ1M4akZYMTN4QmNrYWZ6TlNBcjYtZ0ozUnpXbmJ5R1g3bk1oRVo0SHA5cUhyT2FVVW8wREVmb0xBaFdWRHdNb0JUcjdfMDY0LWt1N2huMVlDQWs5RzZEUkVKTEI2MFM1SVo3LWtCN0NGOXhMQ2l0NTRJbW1LRWk1aklfOTMtREVrdw?oc=5",
-   "date": "2026-12-12T19:34:36.000Z",
-   "transfer": false
-  },
-  {
    "title": "Бывший футболист «Рубина» Нобоа стал почётным консулом России в Эквадоре",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1NWM0p3SXlIVUREQzkyRndENVhLaEU3S0dGTElNZzV4QzROQnFiTEc3N2ZMTklCT0dFVWpuMEhvOTB2aGZPS004bmdpQ1pUVHZFRUdNcWdJM0Fhd2l1djFydl95enNwWVBBNGxESkRjX0VMX1laWktGNmZXbVRhQzBpbEcwODZsZHZPWVcyYUNSb1ZDaGhWQ1pkZnlzc3FXUlIxSWs4YTI3R0FqOWxzVXB5UXTSAboBQVVfeXFMTWVYZmd3WTlYZE1KcDRkTVlhNzJGME04WmZEZ18wdTJibFFQMjBvSFJPcUZfNk5hTmZMVEpsa2lYc3NVNmVXLTdZQjlzTWlsTnVDZXd6STFBRUhWSzdpRmtycEl5TS15WFdOSlk4djhROEpHSFNHTjljMm5tbGNPVklwWlpfcUdwN0ZOQ1U1Q005b1YyQllLWEdJRjJ2WGZ0UGpkTll2TmFteTdyWjcwbGhpbHRGcUdobFZB?oc=5",
@@ -1162,6 +1154,13 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTU9Rc1hJZ2ZQYnJRVmpobGVDU2g4UWh6SFpSZGNRRExEV1ctSFlsR1lEWlJOSEowSjl6SVVWaTRaZmdjeW9sU1lqbHNYd0VkcjJNbkNyQjVBSHhiNDZJY1lyM0JEcTJKdG1fUy1PWmhEeTFpTE0xUUtMRFJGYWV6b2lPM2RXdkV0OS1vaEloTGJBOTRJUjlBX3NyYmpfSnJUUkczQV9ndXBXOERickwwWg?oc=5",
    "date": "2026-12-11T16:59:18.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Алексей Грачёв и его тренерский штаб покидают ялтинский «Рубин»",
+   "source": "Севастопольская газета Объектив. Новости Севастополя онлайн",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFpzcTBHazZKekVTa0dubnQ4OWRLLTROaF9sbDFQR2RJZTE0TkZ5SUExRkx0dzdSUjZjOE5IU3ZEYnhncDVkcTgwWDUzeXdHbzhzS3RyVDM2aVdHZjdhYnBvd3hsQmM3NTdVbkkwT3Q2cExYQ1pUcHJGX3Y2RXEzVHQtUnVPMlFvTU9ycVdDbG9jTHY4aHl1X2Q4RkNnYjZW?oc=5",
+   "date": "2026-12-11T14:57:36.000Z",
    "transfer": false
   },
   {
@@ -1235,10 +1234,10 @@
    "transfer": false
   },
   {
-   "title": "Обзор матча «Краснодар» — «Рубин» | РПЛ 2026/27",
-   "source": "Rusbiathlon",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XdWRWcTJpRjB3dnNNX2w4UjE1Sl9LWVh0T3hjdkZEWUZ2YTBqQmhvSkRZc0t2ZnF3U2ZxeExFeHBPNFBXZGNVT0M3ZUkwcXVDUzdFaVByanZ3QVk?oc=5",
-   "date": "2026-12-08T10:17:00.000Z",
+   "title": "«Рубин» был не хуже «Краснодара», но все решила одна атака. Тактический разбор",
+   "source": "БИЗНЕС Online — Новости Казани",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aTGxveHZtMm9OeXhYQTZtRkJtWTl3SUNBZEdoMnVZMU5WdTJ3d1J5ODYwM3E1RFdxNkFySEUyTTIxMkFCWERONmlmVUpqYlhXSHpwVTE0ZWXSAVNBVV95cUxOdnJHUEdMTVRtMnNyY3N0OHZnYjZMeVA4Zmd0TkUzWURSbnpQeE9rLXpYb2Q5ejBza18xY3RSUm05bTVoTVpvM0lGV0hNUDFoTWdfbw?oc=5",
+   "date": "2026-12-08T04:30:00.000Z",
    "transfer": false
   },
   {
@@ -1298,17 +1297,17 @@
    "transfer": false
   },
   {
-   "title": "«Краснодар» — «Рубин» — 1:0. Видеообзор матча РПЛ",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZjQ3UVBIZk5iWU5jT0lHaU5KWDVXcUZMYktvZUlRS04xa0lvOWFLVFJHTEhjSVRDMmVIblJFWTJBVXJLN1pZNmd2ZzdLTTBwLXpzLXNFSFV1Mi05WHF6LVA1MlpNSGRnZkJVaV9RQzRiNms5LTJvZGk5MGp5MExiR2x1eFIzWGvSAYwBQVVfeXFMTjVoY0JyVVdUSWxhMGs2WkNUeXFaRXlPYk5Bb2t2X2UwOTQzbjBLaVNEb1pXSkIxWi0tVC02WnhYaFRUNXZRVzNVMGRBWldOQTZnbERrWDh4RjJJMmdiYXQ1aTFqNEh1Yjc2eHkzTnMwUXUzRTdfcUxrdEEtZWlVREJPZU95azI2MlFfNVg?oc=5",
-   "date": "2026-12-06T23:42:51.000Z",
-   "transfer": false
-  },
-  {
    "title": "Аршавин призвал утвердить Кузьмина главным тренером «Рубина»",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFAzN2hWRFJFVEFPUE43ZGpBSHozTUxjT0EtbnRsOXdSbldxa2lRZTBsandtZEFkRHl2V3FWWHBuZ18zSFoyYUl0cXZHZ1M3RzZNaURGRmRZUzlsbU1pRjlUQmtld0xvbHhRa0RodkRWWmhYUjhqcWFLQXhYU3FOeVJ6OGc2M3hsSWVoVUpZZW04Y3k1bFExMk45RHJCOGlRQ3NjQXVGRWRvYU9KSXE4?oc=5",
    "date": "2026-12-06T21:30:05.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Играли против 13 человек»: «Рубин» Кузьмина впервые уступил в РПЛ",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUZ6aTBPeDR5MHBNODdHUGdNSkg2WHlDSzYtTy1mRmNlZ0Zpd0dQWEtHOG1Cek9UNFJkVlpUc2dfVUpoSlNhTUxmdU1DY3BBZXJuOGVyeU1kSGVGOHQtVE50dGxCVkhZelJESDRaOTdlMVUyVGRKeXk2VnFXMVQ1NlhMOU0xUG15OHFvTjc4ZmJQSlVGaUN1dW50OC1TeGlFUzFFOHRXMUFoQdIBrwFBVV95cUxPekwyTFV4LWU4V0VQNEFLVzFXZG5HRy1HZjU0Q0xJVFlzZDhSRFpVaVV5bDlnWmdEa2VnbDAtVjE2M3A5WjBhWWJidkJlNVdVMGJNMy0xLWkwaWdSY0xzdkVfSEpFVWJ1QU1rbWk2aENzVG1wMjVBT1dqTXh3OXBPV0R4OGQycDVDSTctbXI2cU9JVno4d3Z6RDE2d1lIVGlQOUREeXdoU0V6dXAwdXlJ?oc=5",
+   "date": "2026-12-06T21:21:15.000Z",
    "transfer": false
   }
  ],
@@ -1341,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-14T00:24:54.930Z",
+ "updated": "2026-12-14T04:00:14.589Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
