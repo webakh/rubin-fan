@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 429 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1102,6 +1101,48 @@
  },
  "news": [
   {
+   "title": "«Рубин» выкупил защитника сборной Узбекистана Урозова",
+   "source": "Рейтинг Букмекеров",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSU9namxENmdVZHcyMGowQmw4bFpLQ3FMQXlEb195Rk1FcGo2RU52b0s5RkFfTjlmV2ozLWZKSHQ0aERsdVg2ZUZZNEE1UkZRLTBCZFZZeFVwalJDNFNSRlU4TFVFNk9GZmwxOEVoa25TS1Y2WmxOZGVZaFVwR2g4M2pXRzF0YUJ4d2JxdEFDZEhjUQ?oc=5",
+   "date": "2026-12-16T09:44:58.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» выкупил права на участника ЧМ-2026 футболиста Урозова",
+   "source": "Спорт Mail",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVdXV0WDd3dUxCenlGa3JFVFZuQmVhZ3RNRWNXc1k1SGRsOEhXRFdLMGlZcV9FOG5Mb0hiOG83S1F4d3VmbEZIUzJCNnlyZ2xqejZOU0RncDQ4QTVuaGp2TEtvQUhFWmc?oc=5",
+   "date": "2026-12-16T09:41:36.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» подписал защитника сборной Узбекистана до 2030 года",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2VIRk9oOFJtZ3Bad1N0WTBDYjBzR0dxYzBpWHRaNDVxVVA2VE8yUS1SVk1MR2Jyb1EtNzZhSHg1QlYwQTB2RjF1ajVIUHROM0ZHZmNOZ0RCc1Q4M3AzS2NiT3lzY013UTRwQmMxaHRxTjNOQ1ZPMm9oMFU5Y3E1Q0VCcDA5RkZmUWMyX2lxTW00QUR4WC11V21SRlZ6bXJickVYbUtWZnFSbXdIeVFr?oc=5",
+   "date": "2026-12-16T09:34:55.000Z",
+   "transfer": true
+  },
+  {
+   "title": "«Рубин» активировал опцию выкупа защитника сборной Узбекистана Урозова",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFhTcTBpb2ZRelBNREVjcDJtOGdDYUVrODlZTWRSMXN1RXB4VjQ5NTB1dnBOTHRHQzRLeUNjVnhLV1BWblVpV3JhWDNwX05PU0lUZ3JnMnI1cVQwSlFBQWxmdmFRQU94R3pjQVVjZ09RYXJwTkllRTFmUHNORGFsd0RLWXViTW41NjA3VnMxdTRkT3EzeVBpNkdFV2J2VWtQekVoMG1YNzYzNlYzS0Rz?oc=5",
+   "date": "2026-12-16T09:30:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» воспользовался опцией выкупа защитника самаркандского «Динамо» Урозова",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3hCbnpMeDh5VTd5Ulppbm14VkdrVXpmM0ppZVFhVHRabU9FS1Rya1NxQ3JUVDRHRFhqbC1JMWVLb1ZfdHRjaUhmaW5mcmxBMDFMQ2daME9FbVF0WWZuU2toLWNmeDd1aDc2UHBxRkNTQ3c1QzRyYjJxbTBpbjVNSElxbVNvUmtEYzJ0dTA1bU1hYVRTMFBvbUd0T0Nmb05GbGdwZ2l5RGRyd1BRLUxQeHV0LV9QeTJ2QllqNWJWZW1TVVF0?oc=5",
+   "date": "2026-12-16T09:19:11.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» официально выкупил защитника сборной Узбекистана Урозова",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEpmLVp4bmhYTlpVeG91SHhBRXFkT29NUXlRczlEZFJjY3IyV0tfdHE0N0wwQk1mUWo5dHBialU0M2k5TWNxYjZOMkV5ZVJiZXhsR0tNSnJVNTRaVlQwUERsMDRtNHR1YU9nelRieDgzWFNXR0RWUXNsemRodGVwd0twOWd6a1BxbnJIbnRJVjdXcFdiSTctSFVhYjNlZ0gzVFVzb1c5YVLSAa4BQVVfeXFMTkRDMnJ0UkNmcS1sRDlhNWYzT0QwSVBwcmFBNUUwTEZDaV9yMFBXZGgxQ1FFTFBRT3BWWDVyTXFHQWtxblF6T25vR2VsZ2pPY2lhRk0tdzVqSFAzcVNLQUw1eGxyNWwxcWJWX3AweDBPdEhUMEJuWkl6MVR1OEx1Y2FadGgtZnZ1enhDbE81RUczcWwxSjFLSkdWSXE3ZU91YmJDb0pIczZJdVlRTjdB?oc=5",
+   "date": "2026-12-16T09:09:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Тренер «Рубина» предложить вернуть в Кубок России матчи навылет: «Мне ближе, когда нет права на ошибку»",
    "source": "Sport24.ru",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR0tpUVY1YnNvV3o1cC01TEJQeE1iMER4dXVtblpmWjM2N0V2Q2JUYXJIeXVlbjUyejRjQm5zQnpubWhGVHhvWnlvMWJnOE43N0xsN0UyN2ZjbWRvVDJFc1F1bExFcHNnWEU2cHdOQmo1dlFRbnNscFJpa19QUjdFX2RpZktCaWFfXzFHVWFOSUU2WGd2RGk0dTM5YV9RSzg2TDVKUzdqSks3NTRuclB5UnlTVlJ3TU1KdzhOQll3bmY3WHhJSnBkUG1xbjBWcTI5UlAtSHJB0gHbAUFVX3lxTE51NURUX080Z0pvOUN0SFhZcDVLYUpvSWY5dHZSQ2d6cjdMUmdjQzJ4ZG83ZXRMTW5aNzRMXzJLT3hFT1ZBV3lMZTVZaGgySjBiZVhoSGJZYjBlVTlmYlBGNllXNV83djVWYWlISjJjRlBfY0RPTUVRZUMzeWZrZkxFSmpZZG9mM1g1N1F5X3RlWmZtbms0STFIRG1hZDZteEtjSWFUUnJLNjJTZjVGa1liUm5LYXE5OWVIQmNiT1FzWEMyU1d0NnE1M1BlVzRLWE0wWDlaNzA0WkVlNA?oc=5",
@@ -1123,13 +1164,6 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» продлил контракт с Моториным до 2030 года",
-   "source": "StavkiPrognozy.ru",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZXVtMWdqNW4xY0lDeHVZdUpLd2RKNkMwb1F4YllCVWFMcERhNkFpZFNoRFVvN3dNc2kyWDdzTXFBRW90TlFKeU0tYkJpNGR1TDNKSE9UZ204dElIZ2czNmJwaDhNUGZCa18tLXZ4a2hWVExjWDJSZVpvSDhRcUlUZ0ZZM2ZvWlc5TnZPQnhHMENVVHBF?oc=5",
-   "date": "2026-12-15T18:28:56.000Z",
-   "transfer": true
-  },
-  {
    "title": "«Рубин» продлил контракт с нападающим Даниилом Моториным",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHQyNDdRSFR5bXR4alJyazI2Q1ZLMGQ1elVGaXkxLXJVLTE5bUItNWV0SWt4eWtsb1VROU16aW9kbFMteGVlT0lFTXBJMzM4RHNSUWstbXJfc0tmeS1wWGFTdGt1djBLbTRCMUdzYlZlOGhZeTUzOTBMdUFqTTQ2cERfSGlLSUNaZ2RiaFU5U1lzS2V0MW0tWFRB?oc=5",
@@ -1141,13 +1175,6 @@
    "source": "Газета «Республика Татарстан",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQldKeWFzQmRMMHRVZXNjY0FtWURpZDdzT1Y0OXlBQnk4TUphZnZuNlltSFJ1QUpfQlhCRlA2emx3bXZBTUJEaDl4R0tDNzJrQ2xydXhjTzc2RDR0ek84QmM1dE1hWUljQkRVRFJMWXlaTmg4dGxTWkMxSHRsMWJaRVNUN3haZGxiNml3NkJLcDhzb3NvQW03LV9n?oc=5",
    "date": "2026-12-15T17:51:33.000Z",
-   "transfer": true
-  },
-  {
-   "title": "«Рубин» продлил контракт с Моториным",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paVo4VkFxenhOd3dQX3hRQ2YyS3diaVA1OF9nNzhzZTNyTTlpRzBsQnNxRFdrS29udTBBaDdWc1R4LVJMcVZfdHVUY2lqX2FXLUVDcTloRkdobnp3TV8wMlRETjVCVHdTVGV6LUZfWmc5UXZhQzJBUHFKeHFURHPSAYQBQVVfeXFMTVItWFpRemo0WGJEQThBY0Ixd3I5M1VGNVZpVVh1TVNxZzZxOGFwd0hMaEVPWmtDekNqUlREXzEtNjlZcDlPTGxvM05KRkpJcms2Y3BVMnN2Ql9KejIzaTFySzA0elVCNGVNelk0ZTk5RGpPdEpoTlItQ1B1QVBmaXZzaUpF?oc=5",
-   "date": "2026-12-15T17:15:16.000Z",
    "transfer": true
   },
   {
@@ -1228,6 +1255,13 @@
    "transfer": false
   },
   {
+   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
+   "source": "Soccer.ru",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
+   "date": "2026-12-15T00:49:25.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» объявил о продлении контракта с 22-летним нападающим Даниилом Моториным",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3FzODNwdHhWUC0wbnAwbzVJckQ4dmtkYXNuMTdGZGlJd2RfSTVxRWQ4Zm53ZW5ubnlTZFJiSjFPZ1RtNmUxMUdVTGxLRFREdVB5Z1Ruc3d1OU01OG5lWmpGbGFBN2x0Q2R1ZXRxTkdaSkZNeU9zNWNaNUh6UllyT0FMM0F0bmtjb3pIQUhsdV9ZdEJrUGpEamMwRE9XSmhEVWhjblRVZllGYS1sU0VGOUFIMG5VS3cwd3lCbU51T0tTRmlfQVN4MS04WkE4dw?oc=5",
@@ -1275,41 +1309,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
    "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Президент «Рубина» объяснил решение о назначении Кузьмина главным тренером команды",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXo2TGlNV3RhWTR5ek5CZVFZYTZYNXN4dzdSb2l3WEd1LUducFA5QWlaeWRjYmRacTdlTk9Tc2tMWU1ZVjBkZEd1dWFTU1p3TlV0RnJoOWJDeUh1MkhvUzFUMUlkSE1SWlB4eV9ib2lOVkdkYTd2VHpSSjNMcUdlYmZXVkhpWTlKbGRfOVhuZ3hudE1zaXVUV2FRbVNXanJUbmZVaVQ2NktwYWhvRHhHN3pWX1N2VFdNMDlJa09FaFl2U0ZrNHMxT0owbDdYWE0?oc=5",
-   "date": "2026-12-14T17:22:52.000Z",
-   "transfer": false
-  },
-  {
-   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
-   "source": "Sport.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
-   "date": "2026-12-14T17:20:36.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Олег Кузьмин прокомментировал своё назначение на пост главного тренера «Рубина»",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1Z3MUdvTS1SNHF2SGtaN09IYm5YbUpLLWZZNUZXdzlhMFJEM1hNa085eXpnVnd4dWZ4LVp2QkpKaVR3T21NWlhaWlRMck9YclQ5M2hvczdiZkJSZkJaQWFUUFlLUEFfTWQzNTdSR0FCQ2t4MkFQa1l1VFRaclNJMFNmV2lEemVRUGtnUzN3alhPTWlrTWtDSFROTUtWN0pVMkxiY3RUTi0tYlQ3bGZrdjJ3MHZxdXFDS21BMDE4eWlVSDJaUFJFR3VJSQ?oc=5",
-   "date": "2026-12-14T17:13:06.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Олег Кузьмин утвержден главным тренером «Рубина»",
-   "source": "Рейтинг Букмекеров",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0tOYnVIZnJrQThSeHFXNFFYRlh5R2dEOExER3U0clZ4ZW1TajZMOEVFS2V4dW5KRmRoS0NYak5xUElmb1kyOEszOF9RSGFXQjgySzNaMU1pQVFGZHFxMjk4T25ZX3JWT25KZGxYZXNGZ3NHMW5vcDE5dHlndmVNcjlweFQ3SjMw?oc=5",
-   "date": "2026-12-14T17:10:20.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» объявил о назначении Кузьмина уже без приставки «и.о.»",
-   "source": "Евро-Футбол",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXdwQ2dOcm16c1ZhZFh0ZzJ2NXlkbWRxOFo2N2hYSS03ZWE3SVpqam1BU3FtS0kxSVkyenBwc1hoZnpiRHppdFZmVnNFbzE4RVBrVXZGU3EzUUg2c0NkczV2T2lvZnFOb2FXX2NqVW5RS0RYbEdJQm1mM2U1QTBfdTlpVERodmhBeXFnR3hWNVA3bG9fWlZqTHFuSHVuQ0lhbU80SzZNR0x5LWJN?oc=5",
-   "date": "2026-12-14T17:05:12.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1341,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-16T08:39:52.633Z",
+ "updated": "2026-12-16T10:26:46.045Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
