@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 429 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1102,6 +1101,13 @@
  },
  "news": [
   {
+   "title": "ФК «Рубин» выкупил права на защитника Урозова",
+   "source": "Татарстан 24",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjhjdFJWazdpWFRtT1oyVm9LcWMyTjgzbVpMMmQ1R1VWeDJ0dVB2QUhJOGZPTUZZY1JMYl9xaGNzMGRKQTRKUTU3NThaR2Z6ZVBIcEFUaFh5bFN5ODFNUkM4aDZ2WjlHVDMzc0xQUU1Da1dhUWNlOHlsQ3BrRU5ibkVjY0FOdw?oc=5",
+   "date": "2026-12-16T16:20:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Ходжа стал самым дорогим футболистом «Рубина» по версии Transfermarkt",
    "source": "БИЗНЕС Online — Новости Казани",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qVnVnVlFCZU52VjFIU2JFU3U0cmRnQVltT3BsYXdTdThCWDQ0enJlYWxMRm5UNGhiTGNPSndhVm9RVlpEM1dBd3BMTjhtSzg1Rkc40gFTQVVfeXFMTWpWdWdWUUJlTnZWMUhTYkVTdTRyZGdBWW1PcGxhd1N1OEJYNDR6cmVhbExGblQ0aGJMY09Kd2FWb1FWWkQzV0F3cExOOG1LODVGRzg?oc=5",
@@ -1158,10 +1164,10 @@
    "transfer": false
   },
   {
-   "title": "Стало известно, куда может перейти Ндомбеле, проходивший просмотр в «Рубине»",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDI1SklFT09rbXNiU0F1ZEgyMHFab1MxR1VXRk4wenZQNm5janpIUEo4ZnJhZ3VMbzBLeHNaczVxejQtQUgzQzBvbWd1WlVtWHRFYnpWQ21aVXBKQWs0bkVBUGItN1BMdHZJYjN3ZHRxdVJvSFl6cnhvSFRILVdKaVlKcDI4TUw2dmxDbnluOU4tdlJRU0RfeTNxd0pGWjNYcWdwSl8xN2pwODJ0bHNHSUdscUdvU1hR0gG-AUFVX3lxTE5jMnpEODBySmwweF9BMmZTeWxydUMxX0wxeF9fV3RmYmlYcE14ZVdJdmNLZFI3ZWhiVUNodWM3QUc1LUcxWndtWjJXa2JlbkpzMElVUDBPbG1iNmo0WEVXUTU0eTI5c1ZaQlBGUFJIRi1LTHd1cnducUw4Tzk5ZlVNaTNvWWw5RzFpRUJrUmh3RWdiSXFUaFB2NDlaQWpFUUxhbDJRc2IxZGNPc0JUdktBWS1iX2hjenhlX2RJU1E?oc=5",
-   "date": "2026-12-16T08:50:00.000Z",
+   "title": "«Рубин» объявил о выкупе Жахонгира Урозова",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3FuTkpxNHQ4TGhwZ0JCV0dIVUwwYTk1MWRmWnB5bFVkTWgwR2FCZnVWdDlGdkQ5bVo2T1B5R01OVnM5RVdoVlpNNTJER1dzTmpUQ2RrZVpSdlpGVWZJbUlFTF9HU19odnN4dXdXYS05ZkhLd2QzRVJrVVcwa0JhSFV6ZjJKbU82ck5MbENPdzU3X1VjMndMWVV3?oc=5",
+   "date": "2026-12-16T09:05:03.000Z",
    "transfer": false
   },
   {
@@ -1256,6 +1262,13 @@
    "transfer": false
   },
   {
+   "title": "Кузьмин объяснил, почему у Артиги не получилось в «Рубине»: «Футболисты не до конца понимали, чего от них требуют»",
+   "source": "БО Спорт",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxN01iNE0xdmhlaGFsM2hhWG0yUFFHY0d1eUVJeklUSTBXWDEwR2p0SjhPS2lKbmNEMV9icUxKdEZvNWRiOVZlQ1JpMF82clppRzZuQlplZFg2VWs?oc=5",
+   "date": "2026-12-15T09:01:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Непомнящий назвал правильным решение «Рубина» утвердить Кузьмина",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDNqVlF4TWM3U1QycXpWNWZBdEVWOHNIZGdocmxVcHRmSEJzR0hpZE56LTdWTDhORW1YY2RxV0RTZHloUkloOThGQV8yYmlyRjhfVmZjR0owSkFuRTZzdHdqeEJCeVd4VGREWEttVk04eE83UGNBWlE5TUNzM3ZQbVBXakk1QkFMd3lFemowdmV5Nmxwdk96MmlCMWNJYkh4R2FMNlE0eFp4VjDSAbABQVVfeXFMUFZxUEZRX2lJY3NpQlFZOHdPVXlzeVliWGVac0VKeXJoZ3JiSkVsQTFXTmdfRE1kNlpWRkVVem1XNTBpaktsVkExMmNqRFpfUGZtaGdUMnNTVlY5S2g3YkR2b1RZdEFOOEY1bzkzWFVUcmVvWm5JRFBFd1dzbzZOQnVRWkRsT2tod2wtSm12bkR6S0V0ZTZrWWxUZl9BOXo0M0FHcXRkUU1IN20wdmJDU2I?oc=5",
@@ -1275,20 +1288,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGQzSHdhT053Y3R2ZVRGLXlFRXlUTFhseC13aWV6ZENtSk5ldEdXU01pdjBFeW5pMjBqY2dybUhTRkVSRHc2U2V6bGhreUVUOHpfUHhIcWVFZ1NXT2ZFWDBwS25vMDFUckpsWGRVVXBBMmx0WTRObEVfb0FGaEtFVWZpZ0dFVTY4dkpLZGhMZUcxU0FaMEFvelpIMHoxU0JYLTZ4bER3QmJxQ28?oc=5",
    "date": "2026-12-15T05:20:55.000Z",
    "transfer": false
-  },
-  {
-   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
-   "source": "Soccer.ru",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
-   "date": "2026-12-15T00:49:25.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» объявил о продлении контракта с 22-летним нападающим Даниилом Моториным",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3FzODNwdHhWUC0wbnAwbzVJckQ4dmtkYXNuMTdGZGlJd2RfSTVxRWQ4Zm53ZW5ubnlTZFJiSjFPZ1RtNmUxMUdVTGxLRFREdVB5Z1Ruc3d1OU01OG5lWmpGbGFBN2x0Q2R1ZXRxTkdaSkZNeU9zNWNaNUh6UllyT0FMM0F0bmtjb3pIQUhsdV9ZdEJrUGpEamMwRE9XSmhEVWhjblRVZllGYS1sU0VGOUFIMG5VS3cwd3lCbU51T0tTRmlfQVN4MS04WkE4dw?oc=5",
-   "date": "2026-12-14T22:32:49.000Z",
-   "transfer": true
   },
   {
    "title": "Кузьмин заявил, что у «Рубина» есть потенциал побороться за место в топ-5 РПЛ",
@@ -1341,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-16T19:02:31.505Z",
+ "updated": "2026-12-16T20:17:55.075Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
