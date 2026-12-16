@@ -1101,6 +1101,13 @@
  },
  "news": [
   {
+   "title": "ФК «Рубин» выкупил права на защитника Урозова",
+   "source": "Телеканал Татарстан 24",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjhjdFJWazdpWFRtT1oyVm9LcWMyTjgzbVpMMmQ1R1VWeDJ0dVB2QUhJOGZPTUZZY1JMYl9xaGNzMGRKQTRKUTU3NThaR2Z6ZVBIcEFUaFh5bFN5ODFNUkM4aDZ2WjlHVDMzc0xQUU1Da1dhUWNlOHlsQ3BrRU5ibkVjY0FOdw?oc=5",
+   "date": "2026-12-16T16:20:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Ходжа стал самым дорогим футболистом «Рубина» по версии Transfermarkt",
    "source": "БИЗНЕС Online — Новости Казани",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qVnVnVlFCZU52VjFIU2JFU3U0cmRnQVltT3BsYXdTdThCWDQ0enJlYWxMRm5UNGhiTGNPSndhVm9RVlpEM1dBd3BMTjhtSzg1Rkc40gFTQVVfeXFMTWpWdWdWUUJlTnZWMUhTYkVTdTRyZGdBWW1PcGxhd1N1OEJYNDR6cmVhbExGblQ0aGJMY09Kd2FWb1FWWkQzV0F3cExOOG1LODVGRzg?oc=5",
@@ -1276,13 +1283,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
-   "source": "Soccer.ru",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
-   "date": "2026-12-15T00:49:25.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» объявил о продлении контракта с 22-летним нападающим Даниилом Моториным",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3FzODNwdHhWUC0wbnAwbzVJckQ4dmtkYXNuMTdGZGlJd2RfSTVxRWQ4Zm53ZW5ubnlTZFJiSjFPZ1RtNmUxMUdVTGxLRFREdVB5Z1Ruc3d1OU01OG5lWmpGbGFBN2x0Q2R1ZXRxTkdaSkZNeU9zNWNaNUh6UllyT0FMM0F0bmtjb3pIQUhsdV9ZdEJrUGpEamMwRE9XSmhEVWhjblRVZllGYS1sU0VGOUFIMG5VS3cwd3lCbU51T0tTRmlfQVN4MS04WkE4dw?oc=5",
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-16T22:10:31.893Z",
+ "updated": "2026-12-16T22:48:22.333Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
