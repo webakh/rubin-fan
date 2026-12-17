@@ -37,6 +37,7 @@ async function get(url, key, type = "json") {
     headers: { "user-agent": "rubin-fan-site-bot/1.0 (static fan site updater)", accept: type === "json" ? "application/json" : "application/rss+xml, text/xml" },
     signal: AbortSignal.timeout(20000),
   });
+  if (r.status === 429 && !get.retried) { get.retried = true; await new Promise(res => setTimeout(res, 10000)); try { return await get(url, key, type); } finally { get.retried = false; } }
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return type === "json" ? r.json() : r.text();
 }
@@ -201,10 +202,17 @@ async function wikiSquad() {
 // Запасной поиск фото и русского имени через Wikidata (по английскому имени из ESPN + проверка года рождения)
 async function wikidataFill(players) {
   const WD = "https://www.wikidata.org/w/api.php";
+  // Кэш, чтобы не спрашивать Wikidata каждый прогон (перепроверка раз в 7 дней) и не ловить 429
+  const cache = data.wdcache = data.wdcache || {};
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const apply = (p, c) => { if (!c) return; if (!p.ru && c.ru) p.ru = c.ru; if (!p.photo && c.photo) { p.photo = c.photo; p.credit = c.credit; } };
   const need = players.filter(p => !p.photo || !p.ru);
   const files = {};
   for (const p of need) {
+    const c = cache[p.name];
+    if (c && Date.now() - new Date(c.checked) < 7 * 864e5) { apply(p, c); continue; }
     try {
+      await sleep(1500);
       const s = await get(`${WD}?action=wbsearchentities&search=${encodeURIComponent(p.name)}&language=en&type=item&limit=7&format=json`, "wdsearch");
       const ids = (s.search || []).filter(x => /football/i.test(x.description || "")).map(x => x.id);
       if (!ids.length) continue;
@@ -213,6 +221,7 @@ async function wikidataFill(players) {
         const y = +((x.claims?.P569?.[0]?.mainsnak?.datavalue?.value?.time || "").slice(1, 5));
         return !p.age || !y || Math.abs(new Date().getFullYear() - y - p.age) <= 1;
       });
+      cache[p.name] = { checked: new Date().toISOString() };
       if (byYear.length !== 1) continue;           // не уверены, кто это, лучше без фото
       const x = byYear[0];
       if (!p.ru && x.labels?.ru?.value) {
@@ -221,6 +230,7 @@ async function wikidataFill(players) {
         p.ru = m ? `${m[2]} ${m[1]}` : l.split(" ").length === 3 ? l.split(" ").filter((_, i) => i !== 1).join(" ") : l;
       }
       const img = x.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+      if (p.ru) cache[p.name].ru = p.ru;
       if (!p.photo && img) files[img.replace(/ /g, "_")] = p;
     } catch (err) { console.error("wikidata:", p.name, err.message); }
   }
@@ -233,6 +243,7 @@ async function wikidataFill(players) {
       const m = ii.extmetadata || {};
       p.photo = ii.thumburl;
       p.credit = { file: f, author: decode(m.Artist?.value || "").slice(0, 80), license: m.LicenseShortName?.value || "" };
+      if (cache[p.name]) Object.assign(cache[p.name], { photo: p.photo, credit: p.credit });
     }
   }
 }
