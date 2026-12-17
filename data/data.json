@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Игрок «Рубина» может перебраться в другой коллектив РПЛ",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREFhUFp6UHpVa1lWXzduVEVrc2E0QlUxa0FIWWZrV01HS1Bzd0lWRkptMU9ELXhPOE0wT0c3eFhKYW1hYkdTY1FFaEl2OFNCMWMxZG9yTThZUjZtQzVXeHltR3NTQUJaalVfNlpoa0YteVVQOHJuZmx6MlR4YThub3ZDZDJVUFpXbXE5Ukx4T1BISG5EUTJNbHhNdmVXbG9WZjlVeHBOaw?oc=5",
+   "date": "2026-12-17T16:37:45.000Z",
+   "transfer": false
+  },
+  {
    "title": "Минниханов обсудил с тренером «Рубина» развитие футбола в Татарстане",
    "source": "Телеканал Татарстан 24",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjF4Zm1COHNsWkNTbGg4XzEzYk1aRjgwSkFITjkta2N5Qm51RnVtZEtvaGk5Q011N0tyX1RxbmViMW5nUmRpLXFVN0s2VzZPR2ZZOXZCUEZyNjVzeml2djVFdC0wUlR4akRiM1BmTG9pMzhkZUJJbmc3QjFDcTZEYmR0bXZMMlU2ZlFKenZPZ3Y1RkpvYTU1VFAxTFhoU1Z2SUE?oc=5",
@@ -1255,13 +1262,6 @@
    "transfer": false
   },
   {
-   "title": "Кузьмин объяснил, почему Артига не смог закрепиться в «Рубине»",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTF0alR3bWNtcjliR0l5bHF1Tkc2dnRIRDdhWnh1SlctTkk0TzdWR3FyN1lsU0szbVJ4d1doTGhaSzB5a3N4Z3RrTG9NNWY0anFQNEVrZjlfUWFkX0t6VTZSc2JYWjBXS2J2VEpESGpxdlRtYkpVTEVsbjJ6RkNFRFU0UzNBcjJiN0cyWk54cHBMcWs3NFhpNmVmZEctZzRtNUNvcHg5MUprTjZxbGZvcGdB?oc=5",
-   "date": "2026-12-15T13:32:54.000Z",
-   "transfer": false
-  },
-  {
    "title": "В «Урале» отреагировали на интерес «Рубина» к полузащитнику",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFhMTVsMDFmalBGY1VfeF9VY0dPbENHOHRNNlRFeW9XbFFmTXlLSjJFXzQzSms0THdOdnhJYllCTEcwS3RnaDJIWkRYWVVzcktKWHk4Y3U2TjROZjdROW93UGJfMVZRNjVuQXVRQnVkdGwxTUpLWnFVZUJrWnRGcjJIODc2NklUZkZLdUpsaTdIQXZUNFdETzBmcTAyaEJQNVc1Z2RteTd0Z2VSWFJjYg?oc=5",
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T16:17:08.910Z",
+ "updated": "2026-12-17T16:58:48.890Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
