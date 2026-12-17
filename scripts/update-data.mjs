@@ -198,6 +198,45 @@ async function wikiSquad() {
     return { num: p.num, ru: p.name, photo: im?.src || "", credit: im ? { file: im.file, author: m.author || "", license: m.license || "" } : null }; });
 }
 
+// Запасной поиск фото и русского имени через Wikidata (по английскому имени из ESPN + проверка года рождения)
+async function wikidataFill(players) {
+  const WD = "https://www.wikidata.org/w/api.php";
+  const need = players.filter(p => !p.photo || !p.ru);
+  const files = {};
+  for (const p of need) {
+    try {
+      const s = await get(`${WD}?action=wbsearchentities&search=${encodeURIComponent(p.name)}&language=en&type=item&limit=7&format=json`, "wdsearch");
+      const ids = (s.search || []).filter(x => /football/i.test(x.description || "")).map(x => x.id);
+      if (!ids.length) continue;
+      const e = await get(`${WD}?action=wbgetentities&ids=${ids.join("|")}&props=claims|labels&languages=ru&format=json`, "wdentities");
+      const byYear = Object.values(e.entities || {}).filter(x => {
+        const y = +((x.claims?.P569?.[0]?.mainsnak?.datavalue?.value?.time || "").slice(1, 5));
+        return !p.age || !y || Math.abs(new Date().getFullYear() - y - p.age) <= 1;
+      });
+      if (byYear.length !== 1) continue;           // не уверены, кто это, лучше без фото
+      const x = byYear[0];
+      if (!p.ru && x.labels?.ru?.value) {
+        const l = x.labels.ru.value.replace(/\s*\(.*\)$/, "");
+        const m = l.match(/^([^,]+),\s*(\S+)/);
+        p.ru = m ? `${m[2]} ${m[1]}` : l.split(" ").length === 3 ? l.split(" ").filter((_, i) => i !== 1).join(" ") : l;
+      }
+      const img = x.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+      if (!p.photo && img) files[img.replace(/ /g, "_")] = p;
+    } catch (err) { console.error("wikidata:", p.name, err.message); }
+  }
+  const list = Object.keys(files);
+  for (let i = 0; i < list.length; i += 40) {
+    const q = await get(`https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=320&format=json&formatversion=2&titles=${encodeURIComponent(list.slice(i, i + 40).map(f => "File:" + f).join("|"))}`, "commonsthumbs");
+    for (const pg of q.query?.pages || []) {
+      const f = pg.title.replace(/^File:/, "").replace(/ /g, "_"), p = files[f], ii = pg.imageinfo?.[0];
+      if (!p || !ii?.thumburl) continue;
+      const m = ii.extmetadata || {};
+      p.photo = ii.thumburl;
+      p.credit = { file: f, author: decode(m.Artist?.value || "").slice(0, 80), license: m.LicenseShortName?.value || "" };
+    }
+  }
+}
+
 // --- сборка: если источник упал, оставляем прошлые данные этого раздела
 let prev = {};
 try { prev = JSON.parse(await readFile(OUT, "utf8")); } catch {}
@@ -217,6 +256,7 @@ await run("wikisquad", wikiSquad, ws => {
     p.ru = w.ru; if (w.photo) { p.photo = w.photo; p.credit = w.credit; }
   }
 });
+await run("wikidata", () => wikidataFill(Object.values(data.squad || {}).flat()), () => {});
 // Кубок вливаем в общий список матчей; эмблемы берём из таблицы РПЛ по названию
 if (data.matches && data.cup) {
   const logoBy = Object.fromEntries((data.table || []).map(r => [r.team, r.logo]));
