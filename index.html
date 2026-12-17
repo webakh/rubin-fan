@@ -138,7 +138,7 @@ function render(){
  if(D.season)$("htag").textContent=D.season.replace("Russian Premier League","РПЛ");
  // статус обновления
  var age=D.updated?(Date.now()-new Date(D.updated))/36e5:1e9,cls=D.demo?"err":age>6?"old":"";
- $("upd").innerHTML='<i class="'+cls+'"></i>'+(D.demo?"Демо-данные: файл data.json ещё не сформирован":"Обновлено "+ago(D.live||D.updated)+((D.errors||[]).length?" • часть источников недоступна, показаны прошлые данные":""));
+ $("upd").innerHTML='<i class="'+cls+'"></i>'+(D.demo?"Демо-данные: файл data.json ещё не сформирован":"Обновлено "+ago(D.live||D.updated)+((D.errors||[]).length&&!D.live?" • часть источников недоступна, показаны прошлые данные":""))+'<span class="mut"> • данные обновляются раз в 10–60 минут, счёт во время матча раз в 30 секунд</span>';
  // матчи
  var mk={};if(mt.upcoming&&mt.upcoming.length)mk["Ближайшие"]=mt.upcoming;mk["Результаты"]=mt.results||[];
  var cupL=(D.cup||[]).slice().sort(function(a,b){return a.date<b.date?1:-1});if(cupL.length)mk["Кубок России"]=cupL;
