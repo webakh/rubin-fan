@@ -1,0 +1,27 @@
+{
+ "_comment": "Ручные дополнения к составу: русские имена и свободные фото с Wikimedia Commons. Ключ: имя игрока как в ESPN.",
+ "Ilya Samoshnikov": {
+  "ru": "Илья Самошников",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ilya_Samoshnikov_2025.jpg",
+  "credit": {
+   "file": "Ilya_Samoshnikov_2025.jpg",
+   "author": "Вячеслав Евдокимов",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "Bogdan Jocic": {
+  "ru": "Богдан Йочич",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bogdan_Jo%C4%8Di%C4%87_2025.jpg",
+  "credit": {
+   "file": "Bogdan_Jočić_2025.jpg",
+   "author": "Вячеслав Евдокимов / ФК «Зенит»",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "Nikita Lobov": {
+  "ru": "Никита Лобов"
+ },
+ "Ilya Ezhov": {
+  "ru": "Илья Ежов"
+ }
+}

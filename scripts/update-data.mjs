@@ -267,6 +267,12 @@ await run("wikisquad", wikiSquad, ws => {
     p.ru = w.ru; if (w.photo) { p.photo = w.photo; p.credit = w.credit; }
   }
 });
+// Ручные дополнения (data/photos.json) важнее автоматики
+try {
+  const man = JSON.parse(await readFile("data/photos.json", "utf8"));
+  for (const p of Object.values(data.squad || {}).flat()) { const m = man[p.name]; if (!m) continue;
+    if (m.ru) p.ru = m.ru; if (m.photo) { p.photo = m.photo; p.credit = m.credit || null; } }
+} catch {}
 await run("wikidata", () => wikidataFill(Object.values(data.squad || {}).flat()), () => {});
 // Кубок вливаем в общий список матчей; эмблемы берём из таблицы РПЛ по названию
 if (data.matches && data.cup) {
