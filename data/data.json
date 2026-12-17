@@ -1269,13 +1269,6 @@
    "transfer": false
   },
   {
-   "title": "Кузьмин заявил, что у «Рубина» есть потенциал побороться за место в топ-5 РПЛ",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXBLTjlLYnpwR0pBOXFkMzdxU0Ewak5rWExQNkdFc2FzWFJuSzBRUkthWWxEZmJ4dkZnVTVOUUktQUZMdzlrSW1PcVo0N1V6V2xKM2VWMTU1cEJ2UjAyTFNuTkxLSnVPYjc1WUo3YU56RFVhYXdQUk9JNlVCcHAwdVQwZmJVUzlIUnlNbDJpLVUwbnA1dGpaRDBFTlRKSVBzU0R5SmtQMUxfbU1FYUw2a1p2aFdJcnZVbWw4aVFrUUZrR1ZtNFE?oc=5",
-   "date": "2026-12-14T22:30:49.000Z",
-   "transfer": false
-  },
-  {
    "title": "Директор «Урала» Орещук высказался об интересе «Рубина» к Илье Ишкову",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2FzNmRtRmU5S1pXQXVMMm9obC1kZzU1YnpvMHlOT0ZSN0dIZEE2ZmdRcjJJU0xOMnpKd0NaRnFrOFNHWjBLeTZFVjlMX1RzTkJpVFNjTUNYYWFxRUFqYWVSMlBWMWJyR2daeFJDRWlEazRwUFd4aFB6bWt1THJZbE9qbTVpYkZtMGZ0VE1Zd1l2clZxUDNXaGxWSnYtaDM5S3pjZFVLd3JtV1JLM2pnNW95Q2xhNTZkT0FTbmF3?oc=5",
@@ -1309,6 +1302,13 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
    "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
+   "source": "Sport.ru",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
+   "date": "2026-12-14T17:20:36.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T08:13:14.660Z",
+ "updated": "2026-12-17T09:02:19.202Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
