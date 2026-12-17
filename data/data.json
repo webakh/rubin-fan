@@ -2,7 +2,8 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
+  "wikidata: 429 https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=320&format=json&formatversion=2&titles=File%3ABogdan_Jo%C4%8Di%C4%87_2025.jpg"
  ],
  "table": [
   {
@@ -1130,13 +1131,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер «Рубина» Кузьмин оценил нападающего Ульви Бабаева",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFFweVZlNFhqbzZGb1M4WmFsVnRRNVZja1dvVlBXcU5DbEpMTWJPYm9sTlB4RF9FemVwUFFYZ21GVEgzMWNReUhSWUtqTUJIeHRmY1l4OTJCaXBxOUZjSWdHaXZReEZac1R1TG95bWVCazlVX1VhYnBnajVTN2Vydmw2T0IyNW5md1lTMlZoZ1pnNlBBTTI5aG5SZ3hVWXItTU01ZXBYY2lLNkNs?oc=5",
-   "date": "2026-12-17T11:17:30.000Z",
-   "transfer": false
-  },
-  {
    "title": "Кузьмин объяснил, почему доверяет место в составе «Рубина» Самошникову",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3dLZEFfWWRaaHhoT2RYVk9RTTBxb1UyVXp5V1NZMTBpWXRnVU5wdnB6QTRZRldSdGluRGRsMjZMVGxOaTJZZzRxcmR3VjNtN0FObVlmWjF1SW1yQldseWJmZEY4Xy15RUwzYjlKMU1reEY3RFZqRzNwd09wTWo4Zjd5ZGRDWG1RM3p1ejJlWUtkaUs4UmtWTDVBSEZ2TjItX1IyWDU1Mlg2WFAtV3NJcVYteEptOFF3OXhzY2dnVQ?oc=5",
@@ -1310,6 +1304,13 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
    "date": "2026-12-15T00:49:25.000Z",
    "transfer": false
+  },
+  {
+   "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
+   "date": "2026-12-14T18:11:18.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1341,7 +1342,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T15:21:11.396Z",
+ "updated": "2026-12-17T15:23:29.421Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
@@ -1433,5 +1434,31 @@
    "status": "",
    "venue": "Ак Барс Арена"
   }
- ]
+ ],
+ "wdcache": {
+  "Konstantin Nizhegorodov": {
+   "checked": "2026-12-17T15:22:33.805Z",
+   "ru": "Константин Нижегородов"
+  },
+  "Maksim Ignatyev": {
+   "checked": "2026-12-17T15:22:35.608Z",
+   "ru": "Максим Игнатьев"
+  },
+  "Bogdan Jocic": {
+   "checked": "2026-12-17T15:23:00.602Z",
+   "ru": "Богдан Йочич"
+  },
+  "Daniil Kuznetsov": {
+   "checked": "2026-12-17T15:23:02.334Z",
+   "ru": "Даниил Кузнецов"
+  },
+  "Eddie Salcedo": {
+   "checked": "2026-12-17T15:23:05.738Z",
+   "ru": "Эдди Сальседо"
+  },
+  "Daniil Motorin": {
+   "checked": "2026-12-17T15:23:07.531Z",
+   "ru": "Даниил Моторин"
+  }
+ }
 }
