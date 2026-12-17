@@ -1101,6 +1101,13 @@
  },
  "news": [
   {
+   "title": "Кузьмин похвалил игрока «Рубина»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUp2MUE4bnJZb3E3ZHdNaXc4VGhscWlJZmF6QVBkYmVtQVhMOHZ1bU5kQUFqLXNiaTlyeENNZjcweGNTb2xXaHBqZWxwZFp1ZDBfTkxBM3RJQWRGYTBETEludi02UDlxbzFrb1lTWXJXdkprRk9lRVctd29zaFFReEk2NFoyeGM?oc=5",
+   "date": "2026-12-17T11:28:33.000Z",
+   "transfer": false
+  },
+  {
    "title": "ФК «Рубин» выкупил права на защитника Урозова",
    "source": "Телеканал Татарстан 24",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjhjdFJWazdpWFRtT1oyVm9LcWMyTjgzbVpMMmQ1R1VWeDJ0dVB2QUhJOGZPTUZZY1JMYl9xaGNzMGRKQTRKUTU3NThaR2Z6ZVBIcEFUaFh5bFN5ODFNUkM4aDZ2WjlHVDMzc0xQUU1Da1dhUWNlOHlsQ3BrRU5ibkVjY0FOdw?oc=5",
@@ -1175,13 +1182,6 @@
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3FuTkpxNHQ4TGhwZ0JCV0dIVUwwYTk1MWRmWnB5bFVkTWgwR2FCZnVWdDlGdkQ5bVo2T1B5R01OVnM5RVdoVlpNNTJER1dzTmpUQ2RrZVpSdlpGVWZJbUlFTF9HU19odnN4dXdXYS05ZkhLd2QzRVJrVVcwa0JhSFV6ZjJKbU82ck5MbENPdzU3X1VjMndMWVV3?oc=5",
    "date": "2026-12-16T09:05:03.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Стало известно, куда может перейти Ндомбеле, проходивший просмотр в «Рубине»",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDI1SklFT09rbXNiU0F1ZEgyMHFab1MxR1VXRk4wenZQNm5janpIUEo4ZnJhZ3VMbzBLeHNaczVxejQtQUgzQzBvbWd1WlVtWHRFYnpWQ21aVXBKQWs0bkVBUGItN1BMdHZJYjN3ZHRxdVJvSFl6cnhvSFRILVdKaVlKcDI4TUw2dmxDbnluOU4tdlJRU0RfeTNxd0pGWjNYcWdwSl8xN2pwODJ0bHNHSUdscUdvU1hR0gG-AUFVX3lxTE5jMnpEODBySmwweF9BMmZTeWxydUMxX0wxeF9fV3RmYmlYcE14ZVdJdmNLZFI3ZWhiVUNodWM3QUc1LUcxWndtWjJXa2JlbkpzMElVUDBPbG1iNmo0WEVXUTU0eTI5c1ZaQlBGUFJIRi1LTHd1cnducUw4Tzk5ZlVNaTNvWWw5RzFpRUJrUmh3RWdiSXFUaFB2NDlaQWpFUUxhbDJRc2IxZGNPc0JUdktBWS1iX2hjenhlX2RJU1E?oc=5",
-   "date": "2026-12-16T08:50:00.000Z",
    "transfer": false
   },
   {
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T11:09:51.656Z",
+ "updated": "2026-12-17T11:45:06.250Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
