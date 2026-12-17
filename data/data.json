@@ -3,7 +3,7 @@
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
   "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "wikidata: 429 https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=320&format=json&formatversion=2&titles=File%3ABogdan_Jo%C4%8Di%C4%87_2025.jpg"
+  "news: 429 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
  ],
  "table": [
   {
@@ -797,7 +797,8 @@
     "num": "39",
     "age": 20,
     "country": "Russia",
-    "photo": ""
+    "photo": "",
+    "ru": "Илья Ежов"
    },
    {
     "name": "Nikita Korets",
@@ -947,14 +948,21 @@
     "num": "71",
     "age": 29,
     "country": "Russia",
-    "photo": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ilya_Samoshnikov_2025.jpg",
+    "ru": "Илья Самошников",
+    "credit": {
+     "file": "Ilya_Samoshnikov_2025.jpg",
+     "author": "Вячеслав Евдокимов",
+     "license": "CC BY-SA 3.0"
+    }
    },
    {
     "name": "Nikita Lobov",
     "num": "98",
     "age": 21,
     "country": "Russia",
-    "photo": ""
+    "photo": "",
+    "ru": "Никита Лобов"
    }
   ],
   "mf": [
@@ -976,8 +984,13 @@
     "num": "8",
     "age": 25,
     "country": "Serbia",
-    "photo": "",
-    "ru": "Богдан Йочич"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bogdan_Jo%C4%8Di%C4%87_2025.jpg",
+    "ru": "Богдан Йочич",
+    "credit": {
+     "file": "Bogdan_Jočić_2025.jpg",
+     "author": "Вячеслав Евдокимов / ФК «Зенит»",
+     "license": "CC BY-SA 3.0"
+    }
    },
    {
     "name": "Nazmi Gripshi",
@@ -1459,6 +1472,14 @@
   "Daniil Motorin": {
    "checked": "2026-12-17T15:23:07.531Z",
    "ru": "Даниил Моторин"
+  },
+  "Nikita Lobov": {
+   "checked": "2026-12-17T15:25:29.126Z",
+   "ru": "Никита Лобов"
+  },
+  "Dardan Shabanhaxhaj": {
+   "checked": "2026-12-17T15:25:32.603Z",
+   "ru": "Дардан Шабанхаджай"
   }
  }
 }
