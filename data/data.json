@@ -1129,20 +1129,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер «Рубина» Кузьмин оценил нападающего Ульви Бабаева",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFFweVZlNFhqbzZGb1M4WmFsVnRRNVZja1dvVlBXcU5DbEpMTWJPYm9sTlB4RF9FemVwUFFYZ21GVEgzMWNReUhSWUtqTUJIeHRmY1l4OTJCaXBxOUZjSWdHaXZReEZac1R1TG95bWVCazlVX1VhYnBnajVTN2Vydmw2T0IyNW5md1lTMlZoZ1pnNlBBTTI5aG5SZ3hVWXItTU01ZXBYY2lLNkNs?oc=5",
-   "date": "2026-12-17T11:17:30.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Кузьмин объяснил, почему доверяет место в составе «Рубина» Самошникову",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3dLZEFfWWRaaHhoT2RYVk9RTTBxb1UyVXp5V1NZMTBpWXRnVU5wdnB6QTRZRldSdGluRGRsMjZMVGxOaTJZZzRxcmR3VjNtN0FObVlmWjF1SW1yQldseWJmZEY4Xy15RUwzYjlKMU1reEY3RFZqRzNwd09wTWo4Zjd5ZGRDWG1RM3p1ejJlWUtkaUs4UmtWTDVBSEZ2TjItX1IyWDU1Mlg2WFAtV3NJcVYteEptOFF3OXhzY2dnVQ?oc=5",
-   "date": "2026-12-17T09:32:22.000Z",
-   "transfer": false
-  },
-  {
    "title": "ФК «Рубин» выкупил права на защитника Урозова",
    "source": "Телеканал Татарстан 24",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjhjdFJWazdpWFRtT1oyVm9LcWMyTjgzbVpMMmQ1R1VWeDJ0dVB2QUhJOGZPTUZZY1JMYl9xaGNzMGRKQTRKUTU3NThaR2Z6ZVBIcEFUaFh5bFN5ODFNUkM4aDZ2WjlHVDMzc0xQUU1Da1dhUWNlOHlsQ3BrRU5ibkVjY0FOdw?oc=5",
@@ -1309,6 +1295,20 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
    "date": "2026-12-15T00:49:25.000Z",
    "transfer": false
+  },
+  {
+   "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
+   "date": "2026-12-14T18:11:18.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Кузьмин: «Для меня большая честь стать главным тренером «Рубина»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzNlTjB3SFpUSnBYdXRFVnFZbmFMY3N1T3RtaEFoMG01VlQwVzNxejg3OFZmQjBPZThBQ2p3aE1vdjA5eGZkeHRYd3d4SEp1a3VTMktMTkt5RFR1QTBJM0w0MjZWem1LNnFtYWgtb3BBSDVuaWFOaUJNVHVmNlhwek9rTWFUZWxPakFxOERnMzNWd0x6TVFpU2NUS0lBSEhQZHRPNjdsQlpmcnNqVkFCU3VuSQ?oc=5",
+   "date": "2026-12-14T17:45:37.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1340,7 +1340,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T14:59:38.096Z",
+ "updated": "2026-12-17T15:11:21.262Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
