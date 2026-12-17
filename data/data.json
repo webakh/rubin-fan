@@ -1122,13 +1122,6 @@
    "transfer": false
   },
   {
-   "title": "Рубин выиграл четыре матча подряд при исполняющем обязанности Кузьмине",
-   "source": "Newsroom24",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zQkNkSnBhak1iU2pHUzNEN0RXbjRFczJBUHNfTGp0MDdpX3RpM1BiWjBFRjdmN0RGcHB3aTgtVW55STY0cmpXSmo1VmFuSmtEQkZjV0RqQTcxTUNwTzFnTGhVMXFKR0k?oc=5",
-   "date": "2026-12-17T14:34:44.000Z",
-   "transfer": false
-  },
-  {
    "title": "Минниханов обсудил с тренером «Рубина» развитие футбола в Татарстане",
    "source": "Телеканал Татарстан 24",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjF4Zm1COHNsWkNTbGg4XzEzYk1aRjgwSkFITjkta2N5Qm51RnVtZEtvaGk5Q011N0tyX1RxbmViMW5nUmRpLXFVN0s2VzZPR2ZZOXZCUEZyNjVzeml2djVFdC0wUlR4akRiM1BmTG9pMzhkZUJJbmc3QjFDcTZEYmR0bXZMMlU2ZlFKenZPZ3Y1RkpvYTU1VFAxTFhoU1Z2SUE?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
    "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
+   "source": "Sport.ru",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
+   "date": "2026-12-14T17:20:36.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-17T20:30:43.932Z",
+ "updated": "2026-12-17T21:15:22.624Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
