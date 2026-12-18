@@ -1248,13 +1248,6 @@
    "transfer": true
   },
   {
-   "title": "Главный тренер «Рубина»: не думаю, что Слуцкий вернется в российский футбол",
-   "source": "Газета",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OQUlsbHRwR1hyb0kteXN2UGxWRElyYXpIcV92WUpXM054U2VCVkRfUzRldTlfN3lOQTRkbmJ3dU55dVZvVE9mQlJUcTNUbFptWHB6UFFPZ2h0RHJIUllrMWo0YXlueTQtYUFNZHR30gFzQVVfeXFMT0cybjAxNUp4QTlGdXk1NTRYZ3RTTjBLaTExREIza1REZE5FMzM2NWN3NXR5cXhVd0QzUHR6eHNtcjktd1oyNE5nbDBTajYwWkhrSHh6VktQd2lweFR2RHhraGtKVHR6UHIwNkRHdzlMa3JxMA?oc=5",
-   "date": "2026-12-15T16:15:17.000Z",
-   "transfer": false
-  },
-  {
    "title": "Кузьмин рассказал, почему у Артиги не получилось в «Рубине»",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXJwbnJ3RjFfaVFrYTNwR09BaDkyLXd2Q1VJLTc3eTRVX1V5WGhMUmpSUVp1TkxJYW93NzlnSGtRY1kzQk5kYXJYakswMWJ6TC1rRTZubHdqM0V0ZF9McFdwSFRNUEt3eG15UkxSemcxeDJnSklud19QWnpEdTVhX21SSXhwZWEtaGRaazFMblR1bmZFcVhnODJWb0VJcXZFMndTSGRzZGRpWmM?oc=5",
@@ -1318,10 +1311,17 @@
    "transfer": false
   },
   {
-   "title": "Кузьмин заявил, что у «Рубина» есть потенциал побороться за место в топ-5 РПЛ",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXBLTjlLYnpwR0pBOXFkMzdxU0Ewak5rWExQNkdFc2FzWFJuSzBRUkthWWxEZmJ4dkZnVTVOUUktQUZMdzlrSW1PcVo0N1V6V2xKM2VWMTU1cEJ2UjAyTFNuTkxLSnVPYjc1WUo3YU56RFVhYXdQUk9JNlVCcHAwdVQwZmJVUzlIUnlNbDJpLVUwbnA1dGpaRDBFTlRKSVBzU0R5SmtQMUxfbU1FYUw2a1p2aFdJcnZVbWw4aVFrUUZrR1ZtNFE?oc=5",
-   "date": "2026-12-14T22:30:49.000Z",
+   "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
+   "date": "2026-12-14T18:11:18.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Кузьмин: «Для меня большая честь стать главным тренером «Рубина»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzNlTjB3SFpUSnBYdXRFVnFZbmFMY3N1T3RtaEFoMG01VlQwVzNxejg3OFZmQjBPZThBQ2p3aE1vdjA5eGZkeHRYd3d4SEp1a3VTMktMTkt5RFR1QTBJM0w0MjZWem1LNnFtYWgtb3BBSDVuaWFOaUJNVHVmNlhwek9rTWFUZWxPakFxOERnMzNWd0x6TVFpU2NUS0lBSEhQZHRPNjdsQlpmcnNqVkFCU3VuSQ?oc=5",
+   "date": "2026-12-14T17:45:37.000Z",
    "transfer": false
   }
  ],
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T12:53:26.328Z",
+ "updated": "2026-12-18T13:41:54.719Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
