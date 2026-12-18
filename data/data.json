@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Игровая схема, трансферы на вход: каким будет «Рубин» в весенней части сезона РПЛ?",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnY3WG5Bc3lWTnRJcEZEZE9iZTRTUWJSY2xfb2JoSkxsZVBuNFlOcFk0dDhmOXZJTTRvZVF4VWtmTUNDNTEyWG44ZUhQdEp2Zk9wU1BYcEx3OUVIMlFWdWxvVnZORFJJVkhMSDRmNzRWQkU1Z2VnSi1xelBfVWhXLUVTcG1WTWdaSGFyLVQwZw?oc=5",
+   "date": "2026-12-18T12:15:00.000Z",
+   "transfer": true
+  },
+  {
    "title": "В «Рубине» самые дорогие теперь Велдин Ходжа и Илья Рожков — 10 млн евро на двоих",
    "source": "БИЗНЕС Online — Новости Казани",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yV3djcWFKcnNEbmdON2RtUWRrSGRhaDlsT1pGaHpKdl85ZDI2SHdzQkUxU09iRHR4cVFOamdnRERZeXhZaDMzMDFIR2dRNUtudjEw0gFTQVVfeXFMTnJXd2NxYUpyc0RuZ043ZG1RZGtIZGFoOWxPWkZoekp2XzlkMjZId3NCRTFTT2JEdHhxUU5qZ2dERFl5eFloMzMwMUhHZ1E1S252MTA?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXBLTjlLYnpwR0pBOXFkMzdxU0Ewak5rWExQNkdFc2FzWFJuSzBRUkthWWxEZmJ4dkZnVTVOUUktQUZMdzlrSW1PcVo0N1V6V2xKM2VWMTU1cEJ2UjAyTFNuTkxLSnVPYjc1WUo3YU56RFVhYXdQUk9JNlVCcHAwdVQwZmJVUzlIUnlNbDJpLVUwbnA1dGpaRDBFTlRKSVBzU0R5SmtQMUxfbU1FYUw2a1p2aFdJcnZVbWw4aVFrUUZrR1ZtNFE?oc=5",
    "date": "2026-12-14T22:30:49.000Z",
    "transfer": false
-  },
-  {
-   "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
-   "date": "2026-12-14T18:11:18.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T12:02:08.826Z",
+ "updated": "2026-12-18T12:53:26.328Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
