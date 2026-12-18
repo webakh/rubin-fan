@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1123,10 +1122,10 @@
    "transfer": false
   },
   {
-   "title": "Минниханов обсудил с новым тренером «Рубина» развитие футбола в Татарстане",
-   "source": "ProKazan.ru",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdmlxLUdoX2JGOFZIM2pHb2lfY0cxTTM1SWoxN0Q3MHJhcVBINGRxRjBHdEhaeTU4dUE5TFZ5Y2w5LThBaTFMWXQydnNCUi1ZaEpEbUQxQXpPd0xiWDB2eWZlSklKTTBFanRnZ2xneDlfWFI0OVZQUTlXa0s3d0pkUGRsb3ladjRLa25xZ05DMXJ2Xzc3bW1pV0ZsVi1aSk00eWZUdUV5T2RqZVlGVWJhdmRfanBTTGs?oc=5",
-   "date": "2026-12-17T15:18:14.000Z",
+   "title": "Рубин выиграл четыре матча подряд при исполняющем обязанности Кузьмине",
+   "source": "Newsroom24",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zQkNkSnBhak1iU2pHUzNEN0RXbjRFczJBUHNfTGp0MDdpX3RpM1BiWjBFRjdmN0RGcHB3aTgtVW55STY0cmpXSmo1VmFuSmtEQkZjV0RqQTcxTUNwTzFnTGhVMXFKR0k?oc=5",
+   "date": "2026-12-17T14:34:44.000Z",
    "transfer": false
   },
   {
@@ -1235,6 +1234,13 @@
    "transfer": false
   },
   {
+   "title": "«Рубин» продлил контракт с нападающим Даниилом Моториным",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHQyNDdRSFR5bXR4alJyazI2Q1ZLMGQ1elVGaXkxLXJVLTE5bUItNWV0SWt4eWtsb1VROU16aW9kbFMteGVlT0lFTXBJMzM4RHNSUWstbXJfc0tmeS1wWGFTdGt1djBLbTRCMUdzYlZlOGhZeTUzOTBMdUFqTTQ2cERfSGlLSUNaZ2RiaFU5U1lzS2V0MW0tWFRB?oc=5",
+   "date": "2026-12-15T18:19:00.000Z",
+   "transfer": true
+  },
+  {
    "title": "Нападающий Моторин продлил контракт с «Рубином» до 2030 года",
    "source": "Газета «Республика Татарстан",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQldKeWFzQmRMMHRVZXNjY0FtWURpZDdzT1Y0OXlBQnk4TUphZnZuNlltSFJ1QUpfQlhCRlA2emx3bXZBTUJEaDl4R0tDNzJrQ2xydXhjTzc2RDR0ek84QmM1dE1hWUljQkRVRFJMWXlaTmg4dGxTWkMxSHRsMWJaRVNUN3haZGxiNml3NkJLcDhzb3NvQW03LV9n?oc=5",
@@ -1270,6 +1276,13 @@
    "transfer": true
   },
   {
+   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
+   "source": "Soccer.ru",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
+   "date": "2026-12-15T12:47:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» готовит предложение по полузащитнику с ценником 200 миллионов",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEtacHZxc1AxU1F6cjk4YmpnbVNucThmcjM4cklNNHpIRmtvcGdUcldUV1JRcXJKUHRlcExLRmJNV29GNS0xZWl1T2h3RVBZVjlCdXV6SVFKYzgyWS1VY2FtRGRJMUxOMklJMV9FSzFUdDNLdTRBdThxSXMzbzN3TXZmRmFGMWd1eWk5R3ZiZlVnWlVKQ1Q4azlsc3M3XzZMMU9aYl9vQlJmZTJzVmJsWlAwNmd6Q29lRFFQdw?oc=5",
@@ -1291,13 +1304,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
-   "source": "Soccer.ru",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
-   "date": "2026-12-15T00:49:25.000Z",
-   "transfer": false
-  },
-  {
    "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
    "source": "Bombardir.ru",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
@@ -1316,13 +1322,6 @@
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlXcC1YS1pXVmh5VDVSeEVtZ1VIc0FVbDFxelZxQUg2X2lXZUdKYjdRYWdYV21UcUxKejBrNmJUa3ZUb2U5a3hYVmNSQ093M2NWVW0wS1NfN0JOdmdTTlpBcnZ5bmpnOHJ1alMycS1xX0NRalpKTGNGYVlTaHRRSVl3U1VuZ2hMVFZFWS1CcnAtbWxMWEhzdjdqWWQ?oc=5",
    "date": "2026-12-14T17:40:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» утвердил Олега Кузьмина в должности главного тренера",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
-   "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
   }
  ],
@@ -1355,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T02:18:36.216Z",
+ "updated": "2026-12-18T03:47:45.858Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
