@@ -1220,13 +1220,6 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» активировал опцию выкупа защитника сборной Узбекистана Урозова",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFhTcTBpb2ZRelBNREVjcDJtOGdDYUVrODlZTWRSMXN1RXB4VjQ5NTB1dnBOTHRHQzRLeUNjVnhLV1BWblVpV3JhWDNwX05PU0lUZ3JnMnI1cVQwSlFBQWxmdmFRQU94R3pjQVVjZ09RYXJwTkllRTFmUHNORGFsd0RLWXViTW41NjA3VnMxdTRkT3EzeVBpNkdFV2J2VWtQekVoMG1YNzYzNlYzS0Rz?oc=5",
-   "date": "2026-12-16T09:30:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» воспользовался опцией выкупа защитника самаркандского «Динамо» Урозова",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3hCbnpMeDh5VTd5Ulppbm14VkdrVXpmM0ppZVFhVHRabU9FS1Rya1NxQ3JUVDRHRFhqbC1JMWVLb1ZfdHRjaUhmaW5mcmxBMDFMQ2daME9FbVF0WWZuU2toLWNmeDd1aDc2UHBxRkNTQ3c1QzRyYjJxbTBpbjVNSElxbVNvUmtEYzJ0dTA1bU1hYVRTMFBvbUd0T0Nmb05GbGdwZ2l5RGRyd1BRLUxQeHV0LV9QeTJ2QllqNWJWZW1TVVF0?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
    "date": "2026-12-14T17:20:36.000Z",
    "transfer": false
+  },
+  {
+   "title": "Олег Кузьмин утвержден главным тренером «Рубина»",
+   "source": "Рейтинг Букмекеров",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0tOYnVIZnJrQThSeHFXNFFYRlh5R2dEOExER3U0clZ4ZW1TajZMOEVFS2V4dW5KRmRoS0NYak5xUElmb1kyOEszOF9RSGFXQjgySzNaMU1pQVFGZHFxMjk4T25ZX3JWT25KZGxYZXNGZ3NHMW5vcDE5dHlndmVNcjlweFQ3SjMw?oc=5",
+   "date": "2026-12-14T17:10:20.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T21:13:57.338Z",
+ "updated": "2026-12-18T21:49:30.458Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
