@@ -1283,13 +1283,6 @@
    "transfer": false
   },
   {
-   "title": "Кузьмин объяснил, почему у Артиги не получилось в «Рубине»: «Футболисты не до конца понимали, чего от них требуют»",
-   "source": "БО Спорт",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxN01iNE0xdmhlaGFsM2hhWG0yUFFHY0d1eUVJeklUSTBXWDEwR2p0SjhPS2lKbmNEMV9icUxKdEZvNWRiOVZlQ1JpMF82clppRzZuQlplZFg2VWs?oc=5",
-   "date": "2026-12-15T09:01:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Непомнящий назвал правильным решение «Рубина» утвердить Кузьмина",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjFjRjcza3BBVWhFMUV3RlRUOTk1ZklmZUkwYmZHMTJSVVBKLTdXdnlGOHhXRldiem0wc2xGN0FReVo3djJxN0dwX0RCWGhKWEljOEJ2cHo1MlVHUU82TFpkNXI1TGh4Y2pPcThCejdaVHptbXdIWHp5eDdldmNTaWVnYV9zZHl5WWQ1YnVWUGtWaFpmNm5oZTFNcGFGR2RGZjhnb0EwQnl4dXFKYkHSAa4BQVVfeXFMTXIxY0Y3M2twQVVoRTFFd0ZUVDk5NWZJZmVJMGJmRzEyUlVQSi03V3Z5Rjh4V0ZXYnptMHNsRjdBUXlaN3YycTdHcF9EQlhoSlhJYzhCdnB6NTJVR1FPNkxaZDVyNUxoeGNqT3E4Qno3WlR6bW13SFh6eXg3ZXZjU2llZ2Ffc2R5eVlkNWJ1VlBrVmhaZjZuaGUxTXBhRkdkRmY4Z29BMEJ5eHVxSmJB?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
    "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
+   "source": "Sport.ru",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
+   "date": "2026-12-14T17:20:36.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T22:15:51.563Z",
+ "updated": "2026-12-18T22:48:35.874Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
