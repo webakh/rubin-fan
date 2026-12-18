@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "В «Рубине» самые дорогие теперь Велдин Ходжа и Илья Рожков — 10 млн евро на двоих",
+   "source": "БИЗНЕС Online — Новости Казани",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yV3djcWFKcnNEbmdON2RtUWRrSGRhaDlsT1pGaHpKdl85ZDI2SHdzQkUxU09iRHR4cVFOamdnRERZeXhZaDMzMDFIR2dRNUtudjEw0gFTQVVfeXFMTnJXd2NxYUpyc0RuZ043ZG1RZGtIZGFoOWxPWkZoekp2XzlkMjZId3NCRTFTT2JEdHhxUU5qZ2dERFl5eFloMzMwMUhHZ1E1S252MTA?oc=5",
+   "date": "2026-12-18T04:30:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Игрок «Рубина» может перебраться в другой коллектив РПЛ",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREFhUFp6UHpVa1lWXzduVEVrc2E0QlUxa0FIWWZrV01HS1Bzd0lWRkptMU9ELXhPOE0wT0c3eFhKYW1hYkdTY1FFaEl2OFNCMWMxZG9yTThZUjZtQzVXeHltR3NTQUJaalVfNlpoa0YteVVQOHJuZmx6MlR4YThub3ZDZDJVUFpXbXE5Ukx4T1BISG5EUTJNbHhNdmVXbG9WZjlVeHBOaw?oc=5",
@@ -1234,10 +1241,24 @@
    "transfer": true
   },
   {
+   "title": "Главный тренер «Рубина»: не думаю, что Слуцкий вернется в российский футбол",
+   "source": "Газета",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OQUlsbHRwR1hyb0kteXN2UGxWRElyYXpIcV92WUpXM054U2VCVkRfUzRldTlfN3lOQTRkbmJ3dU55dVZvVE9mQlJUcTNUbFptWHB6UFFPZ2h0RHJIUllrMWo0YXlueTQtYUFNZHR30gFzQVVfeXFMT0cybjAxNUp4QTlGdXk1NTRYZ3RTTjBLaTExREIza1REZE5FMzM2NWN3NXR5cXhVd0QzUHR6eHNtcjktd1oyNE5nbDBTajYwWkhrSHh6VktQd2lweFR2RHhraGtKVHR6UHIwNkRHdzlMa3JxMA?oc=5",
+   "date": "2026-12-15T16:15:17.000Z",
+   "transfer": false
+  },
+  {
    "title": "Кузьмин рассказал, почему у Артиги не получилось в «Рубине»",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXJwbnJ3RjFfaVFrYTNwR09BaDkyLXd2Q1VJLTc3eTRVX1V5WGhMUmpSUVp1TkxJYW93NzlnSGtRY1kzQk5kYXJYakswMWJ6TC1rRTZubHdqM0V0ZF9McFdwSFRNUEt3eG15UkxSemcxeDJnSklud19QWnpEdTVhX21SSXhwZWEtaGRaazFMblR1bmZFcVhnODJWb0VJcXZFMndTSGRzZGRpWmM?oc=5",
    "date": "2026-12-15T13:39:33.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Кузьмин объяснил, почему Артига не смог закрепиться в «Рубине»",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTF0alR3bWNtcjliR0l5bHF1Tkc2dnRIRDdhWnh1SlctTkk0TzdWR3FyN1lsU0szbVJ4d1doTGhaSzB5a3N4Z3RrTG9NNWY0anFQNEVrZjlfUWFkX0t6VTZSc2JYWjBXS2J2VEpESGpxdlRtYkpVTEVsbjJ6RkNFRFU0UzNBcjJiN0cyWk54cHBMcWs3NFhpNmVmZEctZzRtNUNvcHg5MUprTjZxbGZvcGdB?oc=5",
+   "date": "2026-12-15T13:32:54.000Z",
    "transfer": false
   },
   {
@@ -1290,38 +1311,17 @@
    "transfer": false
   },
   {
+   "title": "Кузьмин заявил, что у «Рубина» есть потенциал побороться за место в топ-5 РПЛ",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXBLTjlLYnpwR0pBOXFkMzdxU0Ewak5rWExQNkdFc2FzWFJuSzBRUkthWWxEZmJ4dkZnVTVOUUktQUZMdzlrSW1PcVo0N1V6V2xKM2VWMTU1cEJ2UjAyTFNuTkxLSnVPYjc1WUo3YU56RFVhYXdQUk9JNlVCcHAwdVQwZmJVUzlIUnlNbDJpLVUwbnA1dGpaRDBFTlRKSVBzU0R5SmtQMUxfbU1FYUw2a1p2aFdJcnZVbWw4aVFrUUZrR1ZtNFE?oc=5",
+   "date": "2026-12-14T22:30:49.000Z",
+   "transfer": false
+  },
+  {
    "title": "Кузьмин прокомментировал утверждение на посту главного тренера «Рубина»",
    "source": "Bombardir.ru",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFhTbjNkT2gxaHJpTkNfeWJfRmFLbEc1S1hDcTFzOU5WaFlDR0ttc3FPRDZNczF6STc2RkJCMERjM3FqQ1NBelFyUnlSWi1URTZGQTl3eTFZOGhzT0NzYlhOb3Q4bHlkbFoyakt0RU05MVE5eHRiVExYaVJzcHdjN2hwdF9TaHlxS205aUNfYTlvZjc4SVN3RVRRbjhKOUdTZm1yZNIBTEFVX3lxTE9GNmdCUldGT2Zyd0FDQnRtMXhuN3pXZ2VEdTJlbUt4b0hOWkZGSGJNck1pRnZicEFSRW5YYlp6UTF0SDdxVTJpd1VvQmM?oc=5",
    "date": "2026-12-14T18:11:18.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Кузьмин: «Для меня большая честь стать главным тренером «Рубина»",
-   "source": "Евро-Футбол",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzNlTjB3SFpUSnBYdXRFVnFZbmFMY3N1T3RtaEFoMG01VlQwVzNxejg3OFZmQjBPZThBQ2p3aE1vdjA5eGZkeHRYd3d4SEp1a3VTMktMTkt5RFR1QTBJM0w0MjZWem1LNnFtYWgtb3BBSDVuaWFOaUJNVHVmNlhwek9rTWFUZWxPakFxOERnMzNWd0x6TVFpU2NUS0lBSEhQZHRPNjdsQlpmcnNqVkFCU3VuSQ?oc=5",
-   "date": "2026-12-14T17:45:37.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Кузьмин заявил, что быть тренером «Рубина» — это большая честь",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlXcC1YS1pXVmh5VDVSeEVtZ1VIc0FVbDFxelZxQUg2X2lXZUdKYjdRYWdYV21UcUxKejBrNmJUa3ZUb2U5a3hYVmNSQ093M2NWVW0wS1NfN0JOdmdTTlpBcnZ5bmpnOHJ1alMycS1xX0NRalpKTGNGYVlTaHRRSVl3U1VuZ2hMVFZFWS1CcnAtbWxMWEhzdjdqWWQ?oc=5",
-   "date": "2026-12-14T17:40:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» утвердил Олега Кузьмина в должности главного тренера",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
-   "date": "2026-12-14T17:25:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
-   "source": "Sport.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
-   "date": "2026-12-14T17:20:36.000Z",
    "transfer": false
   }
  ],
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T06:44:40.046Z",
+ "updated": "2026-12-18T08:32:03.676Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
