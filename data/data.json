@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1151,10 +1150,17 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» продлит контракт со Ставером до 2030 года",
+   "title": "«Рубин» продлил контракт со Ставером до 2030 года",
    "source": "БО Спорт",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxcGNmX2tFdmhReU0wX2FHTi14ZWZVeTNURGJLX0ZkOWo3MU5mUHZNVFZZWTMzVW5MVTQ0c2M2dThLXzcweExmVGozam9FbUZxc291ekdSSQ?oc=5",
    "date": "2026-12-18T06:00:00.000Z",
+   "transfer": true
+  },
+  {
+   "title": "«Рубин» объявил о продлении контракта с Евгением Ставером",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmtEc0FMajFYM3lrejlIa3ZIWWw4Um5oMlhaSVVJRWxNOW80Zmc2alF0VU9XVVhGWFRPVHRmZEkwRU93ZHpOSFlxM29hMERPdlluTHBJZGQzQ1VEeGp0a1FiNGpSZUhsQmdoUWhJQVR2RnZocWN3YVA3VWo4VVJtZ2FKVHl6S3ZzcDAxcnFlMk5iOHk0SnpXcEh2UGVXLUt1Y2tybkw4LVUxY0VL?oc=5",
+   "date": "2026-12-17T23:36:13.000Z",
    "transfer": true
   },
   {
@@ -1317,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2NVTVVqVlJTT1pqeXJ2cWJRMW55MnYxUHBKakpxQWp5MXRzWWtucFZDOG1DWnpOX2pqMDNCYTFjMnFqTDMzemtZdWRnVUxkMmdhN3JBS1J5OTFYZGM5eG9tM0dkY012dEJwdFFmTFkyZGxFWmtRX0Vod3AxTzdUOU1OMGtySWNSQWNpQ19QZnBCcWFLeWV0OC1GU3M?oc=5",
    "date": "2026-12-14T17:25:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "\"Рубин\" объявил о назначении Кузьмина главным тренером команды",
-   "source": "Sport.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OYnQzc0ZoTHF2MTZlbnJIWC14N3Y5SWpIcHY0NXpMYnRLVEFSWTZkZ0lQS0JNUWRVT2xVLTFmY1VJaUpMMUNOdzBsZml4T1RyRjhNcWN0OFFLVUJtNzFxdW85Tk92WW9JMDNqSkdXOXNheHRlQU1NOUdWRmlxLWpNbTZ6b2JuVzMxMEZRWDV0bHNYYndrbWo3REZmbzhHVlJYU04yRlpLZw?oc=5",
-   "date": "2026-12-14T17:20:36.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1355,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-18T22:48:35.874Z",
+ "updated": "2026-12-18T23:44:23.072Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
