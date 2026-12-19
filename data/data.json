@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Удар ЕС по белорусскому футболу, неожиданный трансфер «Рубина», Сафонов вне состава «ПСЖ», травля Захаряна и другие новости",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVJUaEM5WDJpZ2YyaHFPX2RkSkpPLVN0aE1taUN4d0hWYzZ6T1lzQ1VDZUZoRFZqbnB4UlBOMDJackNZMFB2enNjakF1M0loelR4LTl5M3h5WWkxSDBwS01UeURnaFo4YnhnVERfeXhGMGNDYmdIY3pTdWMzeEZ5b3hsMmI3bGQ2SWRWS2JVc05qWmJXcEZYaTVYOXZUMlN5Z0F3YzUyNTRMQWlIeUY2VG0wOGlxUUNTNmhaQ21PYjB5MEtMU2V3azZPNnZyM09JYkNpZEtjcERDSGVOakdQSlZsZEhWdXVC0gFMQVVfeXFMT0ctcFZLQjFjeWpMMVV6R09BdzczV1FHUkZNVnlKa3lWRURXVkZPWG5mZlFCNDhKR1AySW1iTjdxUm96SUtxaU9udUNoTg?oc=5",
+   "date": "2026-12-18T23:00:00.000Z",
+   "transfer": true
+  },
+  {
    "title": "Агаларов близок к переходу в «Рубин»",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzFialNmMzM4ZkNZZUpPcnlrVnFWQWF1ZEs2QUdHZ0xTQUI0LVBGTmRXTVNJclBxNW1yZThEcXRMem0xb2ItUmNxRy15UlhSTTkxaEN0ZWdIM29Uejl1Sl9SV3IxWThfRGJXT1BJUXVCYks1YzFYd2x2aUI3NV9jcmR6VHZNd3AzSl9pQzhR?oc=5",
@@ -1126,13 +1133,6 @@
    "source": "Sport24.ru",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmR0WGNCMF9YallQOTM0ajdjRzBfYWo4YmZ4UDExaklOTndqc01oTGZHSnhfZ0hlRHNJeG5nOE5KWmJyakNaWGhfRXc4ZGpqV2E5cG9TRjcyRm5nUUlyeXAyTEZjTDFqZmN2Q0ZfeWVGMU1fUS1xQkhjcjJhbVpyRzFuZ2tCUW9zTVVaQmtFTzlBT0VuUml4SVZrYVhxU2x6T2dsbtIBqgFBVV95cUxQLTF6cVNYTU1lYngzc19fSDhINTMxS0JqNDhMaURDM0Fwa1J4V0c3UmRtMWhmNUFBOGFEMkFzSlB6UGFhX0Q5TFFDZElJeTRDUkZyaUQ0NnJCN2tCQXdFTHdCU1E0UEtIdGlXN0V6UDNGV2diVjFfOUE5dTYyRVNlb0w0LTQyR1lEZkF2aEs1eGFYLU81ZXo5RHJZcFZXVGNPclpZOXJwODdxdw?oc=5",
    "date": "2026-12-18T20:42:14.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXFEa0ktVnJkX01rZTU2VVN2TWpOTmhTSTdXTFFEcjZJVGFkcHYtRzJZbW1lWUlWUWdKQzZ3TjkxQ1JGU3ZZNFpYcy0xcjJGWmctY0k1cmRuX1l5WGVkTnlmMFp4QU54Q1VKaXJ1eGVYMWxTREZlN2puOXpQOXQ4Z0paM2ZDR2prRWZxN0FjRkQ1aW9OU081TWFTOF9MNEFOX0hETFR1MNIBrAFBVV95cUxQdC1vR0c0akV4UWMxZTFRTm5fN29UZ1l6RnE4MDRMemNJZW5JSHE5SWUyazhhN1ctSE1qZVQzeEIzMTY2X1hSa0VrZjRpbndpY2pBcnVpOWxDRkNoYW4tcmlEQlBTR21Ed1JTRE0xT1h3TDlNdjd6Wk9LeE5OdmMxcVNlX2pfaXdnc3RBdnlYcUloaVRXR3ZVd2cxUTNIVkdKY2tPZU1mQ3RyX1Uy?oc=5",
-   "date": "2026-12-18T17:36:00.000Z",
    "transfer": false
   },
   {
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-19T04:05:24.299Z",
+ "updated": "2026-12-19T05:16:58.819Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
