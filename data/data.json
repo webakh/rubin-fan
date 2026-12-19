@@ -1213,13 +1213,6 @@
    "transfer": false
   },
   {
-   "title": "Минниханов обсудил с тренером «Рубина» развитие футбола в Татарстане",
-   "source": "Телеканал Татарстан 24",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjF4Zm1COHNsWkNTbGg4XzEzYk1aRjgwSkFITjkta2N5Qm51RnVtZEtvaGk5Q011N0tyX1RxbmViMW5nUmRpLXFVN0s2VzZPR2ZZOXZCUEZyNjVzeml2djVFdC0wUlR4akRiM1BmTG9pMzhkZUJJbmc3QjFDcTZEYmR0bXZMMlU2ZlFKenZPZ3Y1RkpvYTU1VFAxTFhoU1Z2SUE?oc=5",
-   "date": "2026-12-17T14:12:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Глава Татарстана Минниханов провел встречу с главным тренером «Рубина» Кузьминым",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG5rTmp4Z3VPdzllRHNKMDVBc2p2a2FXS05VQnhMNkdicm5Jd09qb1hDVjFfTFdMc1VzbU1MckI2ZUYxazdlN0RKMmo5aWJiUm5Qazk3TVgweDNiN242OU5Fdks1TzA3di1TbzNTOFlySDNndldEM1F4emhDTXhPRnYxcXk2RHI4MzVsTlgtT09HcU85cVNlRFlkM0lyUVFnSlJkRFNZQV9jUC1SSmZYNFlTVVhXWGhXVUZXY1JDS2tGWVZjRXFJbU1VZ0E?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXJwbnJ3RjFfaVFrYTNwR09BaDkyLXd2Q1VJLTc3eTRVX1V5WGhMUmpSUVp1TkxJYW93NzlnSGtRY1kzQk5kYXJYakswMWJ6TC1rRTZubHdqM0V0ZF9McFdwSFRNUEt3eG15UkxSemcxeDJnSklud19QWnpEdTVhX21SSXhwZWEtaGRaazFMblR1bmZFcVhnODJWb0VJcXZFMndTSGRzZGRpWmM?oc=5",
    "date": "2026-12-15T13:39:33.000Z",
    "transfer": false
+  },
+  {
+   "title": "В «Урале» отреагировали на интерес «Рубина» к полузащитнику",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFhMTVsMDFmalBGY1VfeF9VY0dPbENHOHRNNlRFeW9XbFFmTXlLSjJFXzQzSms0THdOdnhJYllCTEcwS3RnaDJIWkRYWVVzcktKWHk4Y3U2TjROZjdROW93UGJfMVZRNjVuQXVRQnVkdGwxTUpLWnFVZUJrWnRGcjJIODc2NklUZkZLdUpsaTdIQXZUNFdETzBmcTAyaEJQNVc1Z2RteTd0Z2VSWFJjYg?oc=5",
+   "date": "2026-12-15T13:19:16.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-19T13:15:27.619Z",
+ "updated": "2026-12-19T14:19:26.555Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
