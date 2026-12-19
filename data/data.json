@@ -1178,13 +1178,6 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» забирает нападающего из другого клуба РПЛ",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkNMMVF4WUg2RThlN3pPUDBRM05sck5fbk1NbHAtUGljWVAxc2lSaWxWREhxMFF0bGh6WXhxYllTS2FGVHNsbnU2RUd3UkRyUTRySVNrQlFiMXdadkpscm1RLUZMaDA5SEY5eG5yNTctaWRVbHhLdDhGOWVUWWpYaFdlSWpMRzg3Uzh30gFMQVVfeXFMTkRCOVYwWXowTWszMVlJRjF2d2R2WHdSNEVFSnVYWXRWVkJmS1lsU3VfWW9jTTZXUXo2Z1ExT2FGbk9nVGt0MUtYa1VNOQ?oc=5",
-   "date": "2026-12-18T05:45:11.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» объявил о продлении контракта с Евгением Ставером",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmtEc0FMajFYM3lrejlIa3ZIWWw4Um5oMlhaSVVJRWxNOW80Zmc2alF0VU9XVVhGWFRPVHRmZEkwRU93ZHpOSFlxM29hMERPdlluTHBJZGQzQ1VEeGp0a1FiNGpSZUhsQmdoUWhJQVR2RnZocWN3YVA3VWo4VVJtZ2FKVHl6S3ZzcDAxcnFlMk5iOHk0SnpXcEh2UGVXLUt1Y2tybkw4LVUxY0VL?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
    "date": "2026-12-15T12:47:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Рубин» готовит предложение по полузащитнику с ценником 200 миллионов",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEtacHZxc1AxU1F6cjk4YmpnbVNucThmcjM4cklNNHpIRmtvcGdUcldUV1JRcXJKUHRlcExLRmJNV29GNS0xZWl1T2h3RVBZVjlCdXV6SVFKYzgyWS1VY2FtRGRJMUxOMklJMV9FSzFUdDNLdTRBdThxSXMzbzN3TXZmRmFGMWd1eWk5R3ZiZlVnWlVKQ1Q4azlsc3M3XzZMMU9aYl9vQlJmZTJzVmJsWlAwNmd6Q29lRFFQdw?oc=5",
+   "date": "2026-12-15T11:38:32.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-19T08:41:22.535Z",
+ "updated": "2026-12-19T09:18:19.930Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
