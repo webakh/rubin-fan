@@ -1255,13 +1255,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» объявил о выкупе Жахонгира Урозова",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3FuTkpxNHQ4TGhwZ0JCV0dIVUwwYTk1MWRmWnB5bFVkTWgwR2FCZnVWdDlGdkQ5bVo2T1B5R01OVnM5RVdoVlpNNTJER1dzTmpUQ2RrZVpSdlpGVWZJbUlFTF9HU19odnN4dXdXYS05ZkhLd2QzRVJrVVcwa0JhSFV6ZjJKbU82ck5MbENPdzU3X1VjMndMWVV3?oc=5",
-   "date": "2026-12-16T09:05:03.000Z",
-   "transfer": false
-  },
-  {
    "title": "Тренер «Рубина» предложил вернуть в Кубок России матчи на вылет: «Мне ближе, когда нет права на ошибку»",
    "source": "Sport24.ru",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR0tpUVY1YnNvV3o1cC01TEJQeE1iMER4dXVtblpmWjM2N0V2Q2JUYXJIeXVlbjUyejRjQm5zQnpubWhGVHhvWnlvMWJnOE43N0xsN0UyN2ZjbWRvVDJFc1F1bExFcHNnWEU2cHdOQmo1dlFRbnNscFJpa19QUjdFX2RpZktCaWFfXzFHVWFOSUU2WGd2RGk0dTM5YV9RSzg2TDVKUzdqSks3NTRuclB5UnlTVlJ3TU1KdzhOQll3bmY3WHhJSnBkUG1xbjBWcTI5UlAtSHJB0gHbAUFVX3lxTE51NURUX080Z0pvOUN0SFhZcDVLYUpvSWY5dHZSQ2d6cjdMUmdjQzJ4ZG83ZXRMTW5aNzRMXzJLT3hFT1ZBV3lMZTVZaGgySjBiZVhoSGJZYjBlVTlmYlBGNllXNV83djVWYWlISjJjRlBfY0RPTUVRZUMzeWZrZkxFSmpZZG9mM1g1N1F5X3RlWmZtbms0STFIRG1hZDZteEtjSWFUUnJLNjJTZjVGa1liUm5LYXE5OWVIQmNiT1FzWEMyU1d0NnE1M1BlVzRLWE0wWDlaNzA0WkVlNA?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxN01iNE0xdmhlaGFsM2hhWG0yUFFHY0d1eUVJeklUSTBXWDEwR2p0SjhPS2lKbmNEMV9icUxKdEZvNWRiOVZlQ1JpMF82clppRzZuQlplZFg2VWs?oc=5",
    "date": "2026-12-15T09:01:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "Непомнящий оценил решение «Рубина» по главному тренеру",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGQzSHdhT053Y3R2ZVRGLXlFRXlUTFhseC13aWV6ZENtSk5ldEdXU01pdjBFeW5pMjBqY2dybUhTRkVSRHc2U2V6bGhreUVUOHpfUHhIcWVFZ1NXT2ZFWDBwS25vMDFUckpsWGRVVXBBMmx0WTRObEVfb0FGaEtFVWZpZ0dFVTY4dkpLZGhMZUcxU0FaMEFvelpIMHoxU0JYLTZ4bER3QmJxQ28?oc=5",
+   "date": "2026-12-15T05:20:55.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-19T01:15:52.485Z",
+ "updated": "2026-12-19T02:00:34.633Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
