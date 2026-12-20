@@ -1115,13 +1115,6 @@
  },
  "news": [
   {
-   "title": "Газизов прояснил ситуацию с уходом Агаларова в «Рубин»",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUU9KRExfUWd2cjZHa3pybjl1eFRwWUNvUUs2Uks2dUtSdG5tU24zUU8xcU5kSWh1M053b2hNZzNqbkhac0xFLTFlZ1dMblhMRmEwMVBEUF9nckdURXdxNHVlelZNTU41RkdNcEJLM1FuQzNuQVM5Tko0c1cyWnZMOW5tREFjUDZUY0RvUG1tMTDSAUxBVV95cUxQcU1xUTFvOFJiRjdEWEFZNGRiQmtoSGNzUU83VEd3aGlEVW9SMnFsMk1nNkNJSktLYncyMnZWaXJMQXQ1d1pweS1vMUMz?oc=5",
-   "date": "2026-12-19T09:24:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Гендир «Динамо» Мх Газизов — о возможном переходе Агаларова в «Рубин»: «Может, сам игрок ведет переговоры, но наш клуб об этом не знает»",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2RvV2Nmc0tmakd1TzhkY3MwRWJoTXZqUzRKSy1YVTg4MzBhRmVmaGhzSU5FYjl4WTIwWjM1Rng3TWxGV05oZmREUGxTbDcxdlNuUVctVU1QMFhkX2Q2Q0NIeEdPQXUteUxfRHdId2owMVNMazNUUi01NF9tVENqb3pJUXBEYjlRMHU4bGJqamxHRnprRDJzR09GLU5HQU9jSHl0Tm1TWWdyWWo2UElrRC1VcXY5U3U2TUJOT3lwczRVaTdYRk5uWklCWGJ6V1RtTDc4NmRRSmtJNHVjV0d6T1NHcG96RVVNajNvMlpxcF80clVRYmlYWl9IcmsyYUFqdGRqS3NyWU5QZGE5WFE?oc=5",
@@ -1169,6 +1162,13 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NZUN1eE8tbzBqR2txUW9RWWhKakExTDhnNXhhR1RtM0N0SnJhTW5SSXhpMGtzZ3l4eEN4MmVUcjlTNzBHekhYdC1ibG5GbmF6TDJsajVUQQ?oc=5",
    "date": "2026-12-18T19:53:06.000Z",
    "transfer": false
+  },
+  {
+   "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
+   "source": "sport-express.net",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3hhQlh3eTZRekZGQklaalRtbmtuN0lKSTI0c2RIWDh1R2Q5SEpmZGVTa25XYWkzcE5VWEk3M3ByREI0SE1lSUhRNzJLeTdHaXY0b2NKUGdwM3dzMHNDM2EtOEUyWTZjV3BjMGFsS3VnSGdaM2ZmWHZndkRpZEdaN0Z4clNQY1V5V0NqamFNTnJGNDc1M0tkblg4dDNrY2FKaVF5TnpUaWlkV2tRWkxnMGJWT1BUQzFiMU9ybHhxdkxLQXViWEdyNg?oc=5",
+   "date": "2026-12-18T19:49:00.000Z",
+   "transfer": true
   },
   {
    "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
@@ -1290,10 +1290,24 @@
    "transfer": false
   },
   {
+   "title": "Защитник «Рубина» может перейти в «Оренбург»",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzJsb0ZPeVhTTHlKRUpkRjM5cUNzUkR2S1pKVEQ3WlF5NmFEU3VLbWtPRmtORTlwcVd6Z2hrYk96MUVscm1xWU1yLVNDZnF6dmhRTHBLUXNoVi1keHd0cWdGdzh0NU9BeERpLXZ1d2hyZnZidzZHdjVlMGgxUzZZbUFtTHB5ZFpHSzNIS0d4UVjSAZYBQVVfeXFMTjlWbTlJU2g0bEIzY0wzRWQ0UUk1WWltbl9BcXEtMWdJVi04WkRYTDVNQXhQelF0OG9PVElnanAxWnhkUVF0Vzh0SHd6bUFXbUxWM0pYQ1M0dFNNeUNVdHlTZlRoSFFXQlUwNmhOajUtNGRmYUNCNFlBd0pXLXMxaGZyd1dDMzBJa3h2UlloNU10WkpxWmFB?oc=5",
+   "date": "2026-12-17T06:00:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "В «Рубине» новый самый дорогой игрок после ухода Даку. Кто это?",
    "source": "БО Спорт",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWGloUndXalRKTkNjb3ZaWTBCcDIzVjExUXFsMEczc29KSDJFUUFvbE5wYWZaLU5zcmU3ZWJ4REF4SmVxS2IzVGFlU3pQbW5EbG1sQ0pMZ2psMFE?oc=5",
    "date": "2026-12-17T05:21:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "ФК «Рубин» выкупил права на защитника Урозова",
+   "source": "Телеканал Татарстан 24",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjhjdFJWazdpWFRtT1oyVm9LcWMyTjgzbVpMMmQ1R1VWeDJ0dVB2QUhJOGZPTUZZY1JMYl9xaGNzMGRKQTRKUTU3NThaR2Z6ZVBIcEFUaFh5bFN5ODFNUkM4aDZ2WjlHVDMzc0xQUU1Da1dhUWNlOHlsQ3BrRU5ibkVjY0FOdw?oc=5",
+   "date": "2026-12-16T16:20:00.000Z",
    "transfer": false
   },
   {
@@ -1308,20 +1322,6 @@
    "source": "Forbes.ru",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1BQQUE3RXlFaVdtZ3F2SEJrNG82Ry1lM2Y2ZGFHNnhsV04zQXdmMDZGSmM0SzJBbU1YYXQyVkhEWGt5WXoxbFJZVTRqZWdlTXB5RUVQR2pEcHotT3N2bUQyM2tYSDR6Q1ZZcHNpRWVheUZYcnhfekVJOVBoTnh3LWpHT2FGU3lmQWFlNm9fVzQ4bVZ0emxoQkd4a1R5LXhPQVdJM0FnVGxURDlUU3BTSkk5aFBKUlU?oc=5",
    "date": "2026-12-16T13:56:31.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Ходжа стал самым дорогим футболистом «Рубина» по версии Transfermarkt",
-   "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vQzlYV3g2eHlUOWlTYnZOOWJqSFQzSjdPT0ttZmlveldEV1dwQk15bzBRVmN5QnMydFpCYjdBVUoxQUhCZ1VlTEREZjBLRG5MUkFMaNIBU0FVX3lxTE1qVnVnVlFCZU52VjFIU2JFU3U0cmRnQVltT3BsYXdTdThCWDQ0enJlYWxMRm5UNGhiTGNPSndhVm9RVlpEM1dBd3BMTjhtSzg1Rkc4?oc=5",
-   "date": "2026-12-16T13:23:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» выкупил права на участника ЧМ-2026 футболиста Урозова",
-   "source": "Спорт Mail",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVdXV0WDd3dUxCenlGa3JFVFZuQmVhZ3RNRWNXc1k1SGRsOEhXRFdLMGlZcV9FOG5Mb0hiOG83S1F4d3VmbEZIUzJCNnlyZ2xqejZOU0RncDQ4QTVuaGp2TEtvQUhFWmc?oc=5",
-   "date": "2026-12-16T09:41:36.000Z",
    "transfer": false
   }
  ],
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T11:45:34.292Z",
+ "updated": "2026-12-20T14:38:11.248Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
