@@ -1227,13 +1227,6 @@
    "transfer": false
   },
   {
-   "title": "В «Рубине» новый самый дорогой игрок после ухода Даку. Кто это?",
-   "source": "БО Спорт",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWGloUndXalRKTkNjb3ZaWTBCcDIzVjExUXFsMEczc29KSDJFUUFvbE5wYWZaLU5zcmU3ZWJ4REF4SmVxS2IzVGFlU3pQbW5EbG1sQ0pMZ2psMFE?oc=5",
-   "date": "2026-12-17T05:21:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Геннадий Орлов: У Кузьмина в «Рубине» действительно получилась отличная работа",
    "source": "Рейтинг Букмекеров",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3o2WnY5TnhxRjlscDI3Si1jUVV2R2ROaDVNcmFVLXZ1QlpWaDJwTDJVZjhlM3F3QkdzWWJyZm1jSFJOLW1PcEtnUWFtWmxuVndDRUdGWWJUR2p4VkJnQ29qdkFkWm1oMTVlclEycnU5N2lreUxSRE4tbjVDYnF4YVdMQUkzTnJxQTFJbkJGY2RNa1pVZFpTRHE4djE3eXUyRFBBRldsdFNSckJwci1N?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXc1eVkxNnF6TkxtOExPRjgzQ0FlZVdCQzhYQVdRc2NtSUdvVFdDSm1kckptUHJ3QVk4Zlc4d2tLbV90TDg1UmlwY2NKenI1LWRQYTZ1SFBPM1FmbzBzSzBLY2ZXRWVyN1d0a3lYNDIxZ2tpMTRZSEluWU5vd2xJRFoxNEhJSXpSaUhOSUJSemJKaURFcXliQXlxdDEtRmRvNnfSAacBQVVfeXFMTVlpdlNSNU9xMzZUdVQ0YWxJUkN1OXVNNGVfVkRmTHIyaHY4M0YtVjB4Z010LW1ER2h3Q3NNaUs3SzFBR0wydFIxdEZBVElmb1FKc0FzdjV2R0FSa0JwUnpidHJLbk9WaTlxd01fdW5LdEt1ODNFa2czX0xzVl93TndWTHBkMG1zdW40dEFKSVNxMFJqNUk3V0J1QlFRZkJLRTZFWTJueTg?oc=5",
    "date": "2026-12-15T12:52:00.000Z",
    "transfer": true
+  },
+  {
+   "title": "Тренер «Рубина» назвал проблему детского футбола в России",
+   "source": "Soccer.ru",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
+   "date": "2026-12-15T12:47:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T01:20:35.210Z",
+ "updated": "2026-12-20T02:00:16.589Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
