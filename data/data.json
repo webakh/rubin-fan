@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Газизов прояснил ситуацию с уходом Агаларова в «Рубин»",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUU9KRExfUWd2cjZHa3pybjl1eFRwWUNvUUs2Uks2dUtSdG5tU24zUU8xcU5kSWh1M053b2hNZzNqbkhac0xFLTFlZ1dMblhMRmEwMVBEUF9nckdURXdxNHVlelZNTU41RkdNcEJLM1FuQzNuQVM5Tko0c1cyWnZMOW5tREFjUDZUY0RvUG1tMTDSAUxBVV95cUxQcU1xUTFvOFJiRjdEWEFZNGRiQmtoSGNzUU83VEd3aGlEVW9SMnFsMk1nNkNJSktLYncyMnZWaXJMQXQ1d1pweS1vMUMz?oc=5",
+   "date": "2026-12-19T09:24:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Гендир «Динамо» Мх Газизов — о возможном переходе Агаларова в «Рубин»: «Может, сам игрок ведет переговоры, но наш клуб об этом не знает»",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2RvV2Nmc0tmakd1TzhkY3MwRWJoTXZqUzRKSy1YVTg4MzBhRmVmaGhzSU5FYjl4WTIwWjM1Rng3TWxGV05oZmREUGxTbDcxdlNuUVctVU1QMFhkX2Q2Q0NIeEdPQXUteUxfRHdId2owMVNMazNUUi01NF9tVENqb3pJUXBEYjlRMHU4bGJqamxHRnprRDJzR09GLU5HQU9jSHl0Tm1TWWdyWWo2UElrRC1VcXY5U3U2TUJOT3lwczRVaTdYRk5uWklCWGJ6V1RtTDc4NmRRSmtJNHVjV0d6T1NHcG96RVVNajNvMlpxcF80clVRYmlYWl9IcmsyYUFqdGRqS3NyWU5QZGE5WFE?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVdXV0WDd3dUxCenlGa3JFVFZuQmVhZ3RNRWNXc1k1SGRsOEhXRFdLMGlZcV9FOG5Mb0hiOG83S1F4d3VmbEZIUzJCNnlyZ2xqejZOU0RncDQ4QTVuaGp2TEtvQUhFWmc?oc=5",
    "date": "2026-12-16T09:41:36.000Z",
    "transfer": false
-  },
-  {
-   "title": "«Рубин» купил участника ЧМ-2026",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUZ2cHpkSkw0anRPdDN2bnVQaUFTN0xldExwYmx4MXQtd0w1bktHYmNTZ1JjY2xuNW9yZFNwUnN1a2RXcTJXN2Y4akQ4N0tNeS1XeHhyeUw3QjFGbHhJNkhDUUhqTVZrS1pBSUhNZEd3Y0NKQnB1d0QwMzB4SlFyMm9B0gFMQVVfeXFMTk1LR1hZREl0bmZPRHl4YWxoYThxRkhlTHNsN3NuVmJ5M3V1dVR0X0JTSkhjODMxVVc1cWNsdmlCRjQza1VmV2NPVXR3Ng?oc=5",
-   "date": "2026-12-16T09:37:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T10:16:53.602Z",
+ "updated": "2026-12-20T11:45:34.292Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
