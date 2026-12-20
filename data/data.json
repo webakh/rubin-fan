@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "«Рубин» нацелился на покупку игрока из Первой лиги",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUN6UGxFeGJrVGgyLWxNb1FSY21uYnF5WDR6aUJGYUh2SWxZSVRhazZVYllaRGQzeWkwV3p6ZWtwYXVETXNSSHY3ZENQYklGM3hxUGlRRWVFVldQNndicXRGWTg3Vm5SU3p3UnVUbW10OTljNmd0clJSS1NwcEEtaUJSTjhwWlVONWfSAUxBVV95cUxPYjVORThpbUlnalJFeXFqcDQxWnJEN2xJS3ZETGJJaUc4VmlMR3pVdmx5QW5DUzg2S3NhcmtUSmxpdUpfcm9FR1VVRXlX?oc=5",
+   "date": "2026-12-20T15:34:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "В «Динамо» Мх прокомментировали слухи о возможном переходе Агаларова в «Рубин»",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUxTLXU5bVYwLXVvZHZwYWkwc21obW5XS0M4UWtLWFlyVkVjTnBkUUF0UkRmTS1lOTQzM0ZFTjZjRnJiY2NEUlpxdEU2NlJNeHozV2Z3aDVnNXVCeUd5TWZaVlBJSlZWVTFTZndKcjAwTDc3NklJMU40OWJYQ25KdDAwcVlUMGpFZ1RmQ3FibktIM1BfdUtmTmNQZmdwalZkS3BEUGxGN20zZmxXZTdCMU5zQm5RWWRaQ1JEUkxTOEZ6b19IV0FF?oc=5",
@@ -1311,17 +1318,10 @@
    "transfer": false
   },
   {
-   "title": "В «Рубине» новый самый дорогой игрок после ухода Даку. Кто это?",
-   "source": "БО Спорт",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWGloUndXalRKTkNjb3ZaWTBCcDIzVjExUXFsMEczc29KSDJFUUFvbE5wYWZaLU5zcmU3ZWJ4REF4SmVxS2IzVGFlU3pQbW5EbG1sQ0pMZ2psMFE?oc=5",
-   "date": "2026-12-17T05:21:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Геннадий Орлов: У Кузьмина в «Рубине» действительно получилась отличная работа",
-   "source": "Рейтинг Букмекеров",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3o2WnY5TnhxRjlscDI3Si1jUVV2R2ROaDVNcmFVLXZ1QlpWaDJwTDJVZjhlM3F3QkdzWWJyZm1jSFJOLW1PcEtnUWFtWmxuVndDRUdGWWJUR2p4VkJnQ29qdkFkWm1oMTVlclEycnU5N2lreUxSRE4tbjVDYnF4YVdMQUkzTnJxQTFJbkJGY2RNa1pVZFpTRHE4djE3eXUyRFBBRldsdFNSckJwci1N?oc=5",
-   "date": "2026-12-16T15:57:46.000Z",
+   "title": "Кузьмин объяснил, почему доверяет место в составе «Рубина» Самошникову",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3dLZEFfWWRaaHhoT2RYVk9RTTBxb1UyVXp5V1NZMTBpWXRnVU5wdnB6QTRZRldSdGluRGRsMjZMVGxOaTJZZzRxcmR3VjNtN0FObVlmWjF1SW1yQldseWJmZEY4Xy15RUwzYjlKMU1reEY3RFZqRzNwd09wTWo4Zjd5ZGRDWG1RM3p1ejJlWUtkaUs4UmtWTDVBSEZ2TjItX1IyWDU1Mlg2WFAtV3NJcVYteEptOFF3OXhzY2dnVQ?oc=5",
+   "date": "2026-12-17T09:32:22.000Z",
    "transfer": false
   }
  ],
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T18:17:23.408Z",
+ "updated": "2026-12-20T19:03:03.844Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
