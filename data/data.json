@@ -1115,13 +1115,6 @@
  },
  "news": [
   {
-   "title": "Гендир «Динамо» Мх Газизов — о возможном переходе Агаларова в «Рубин»: «Может, сам игрок ведет переговоры, но наш клуб об этом не знает»",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2RvV2Nmc0tmakd1TzhkY3MwRWJoTXZqUzRKSy1YVTg4MzBhRmVmaGhzSU5FYjl4WTIwWjM1Rng3TWxGV05oZmREUGxTbDcxdlNuUVctVU1QMFhkX2Q2Q0NIeEdPQXUteUxfRHdId2owMVNMazNUUi01NF9tVENqb3pJUXBEYjlRMHU4bGJqamxHRnprRDJzR09GLU5HQU9jSHl0Tm1TWWdyWWo2UElrRC1VcXY5U3U2TUJOT3lwczRVaTdYRk5uWklCWGJ6V1RtTDc4NmRRSmtJNHVjV0d6T1NHcG96RVVNajNvMlpxcF80clVRYmlYWl9IcmsyYUFqdGRqS3NyWU5QZGE5WFE?oc=5",
-   "date": "2026-12-19T08:44:16.000Z",
-   "transfer": true
-  },
-  {
    "title": "Глава Татарстана Минниханов провел встречу с главным тренером «Рубина» Кузьминым",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG5rTmp4Z3VPdzllRHNKMDVBc2p2a2FXS05VQnhMNkdicm5Jd09qb1hDVjFfTFdMc1VzbU1MckI2ZUYxazdlN0RKMmo5aWJiUm5Qazk3TVgweDNiN242OU5Fdks1TzA3di1TbzNTOFlySDNndldEM1F4emhDTXhPRnYxcXk2RHI4MzVsTlgtT09HcU85cVNlRFlkM0lyUVFnSlJkRFNZQV9jUC1SSmZYNFlTVVhXWGhXVUZXY1JDS2tGWVZjRXFJbU1VZ0E?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEtacHZxc1AxU1F6cjk4YmpnbVNucThmcjM4cklNNHpIRmtvcGdUcldUV1JRcXJKUHRlcExLRmJNV29GNS0xZWl1T2h3RVBZVjlCdXV6SVFKYzgyWS1VY2FtRGRJMUxOMklJMV9FSzFUdDNLdTRBdThxSXMzbzN3TXZmRmFGMWd1eWk5R3ZiZlVnWlVKQ1Q4azlsc3M3XzZMMU9aYl9vQlJmZTJzVmJsWlAwNmd6Q29lRFFQdw?oc=5",
    "date": "2026-12-15T11:38:32.000Z",
    "transfer": false
+  },
+  {
+   "title": "Кузьмин объяснил, почему у Артиги не получилось в «Рубине»: «Футболисты не до конца понимали, чего от них требуют»",
+   "source": "БИЗНЕС Online — Новости Казани",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83Wm5nZ3hsRmEtU2RhclFua19RUTJfSWp3MkF5NV9Ha0dZb3U5aEo0MkpmcUhyRjhHWWNCY0VwS0JiQzVnQng1RmpBdzFZUVRWazlfN9IBU0FVX3lxTE14MHdzeWxDSnZTd3pHeENBVm84WFpVaW51ZzhldWp5aG5NUU1nVElNdWtIaHpza1ltbFRGd0Z1ajNqYU1NTlV2Z3hGZV9EVHpXQ0JN?oc=5",
+   "date": "2026-12-15T09:25:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T03:14:19.780Z",
+ "updated": "2026-12-20T04:28:43.158Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
