@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1123,6 +1122,13 @@
    "transfer": true
   },
   {
+   "title": "Глава Татарстана Минниханов провел встречу с главным тренером «Рубина» Кузьминым",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG5rTmp4Z3VPdzllRHNKMDVBc2p2a2FXS05VQnhMNkdicm5Jd09qb1hDVjFfTFdMc1VzbU1MckI2ZUYxazdlN0RKMmo5aWJiUm5Qazk3TVgweDNiN242OU5Fdks1TzA3di1TbzNTOFlySDNndldEM1F4emhDTXhPRnYxcXk2RHI4MzVsTlgtT09HcU85cVNlRFlkM0lyUVFnSlJkRFNZQV9jUC1SSmZYNFlTVVhXWGhXVUZXY1JDS2tGWVZjRXFJbU1VZ0E?oc=5",
+   "date": "2026-12-19T07:59:59.000Z",
+   "transfer": false
+  },
+  {
    "title": "Агаларов близок к переходу в «Рубин» из махачкалинского «Динамо»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzlOZGtyRkYzdlQ2Y3duWEZYQk12SUUxbGdyalZ2VFpKc09fUXFoRnB4NnJMQ05pOEZJUXNxRHdmRk45cy1TbThGTUl3MVBuWlkwaXZ3dS1jRTBXT2p5Tm4wVUFZc2JDTnhaMzZCZ3I3VVU2M3RMOFBhOURsanEwY2RvN3FfdFUyZWZlX1RaQmJOWndjeTNRbHBZWFUwb09y?oc=5",
@@ -1207,13 +1213,6 @@
    "transfer": false
   },
   {
-   "title": "Глава Татарстана Минниханов провел встречу с главным тренером «Рубина» Кузьминым",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG5rTmp4Z3VPdzllRHNKMDVBc2p2a2FXS05VQnhMNkdicm5Jd09qb1hDVjFfTFdMc1VzbU1MckI2ZUYxazdlN0RKMmo5aWJiUm5Qazk3TVgweDNiN242OU5Fdks1TzA3di1TbzNTOFlySDNndldEM1F4emhDTXhPRnYxcXk2RHI4MzVsTlgtT09HcU85cVNlRFlkM0lyUVFnSlJkRFNZQV9jUC1SSmZYNFlTVVhXWGhXVUZXY1JDS2tGWVZjRXFJbU1VZ0E?oc=5",
-   "date": "2026-12-17T13:46:56.000Z",
-   "transfer": false
-  },
-  {
    "title": "Рустам Минниханов обсудил развитие футбола в Татарстане с новым главным тренером «Рубина»",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2JfcDNRNHpsSlg0SWMtSjV2dkxTV3BYU1dKNGJjR0FVdzVDSXZvTEc0UFJOdENWYldDUjgzMkc1My1TUXhTVWNoZkh4UVJZdmkwRlFIc2MxdzRyREgyaldmUzlZQ3BUenBjMUk4ZDhxZmREWTVFRy1EZGJ1R3BkUjd2d1VhYS1KZFdudWwwazctUWpFVzBkRmtiM2l2dWpfNnRzUnhOdw?oc=5",
@@ -1261,13 +1260,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2VIRk9oOFJtZ3Bad1N0WTBDYjBzR0dxYzBpWHRaNDVxVVA2VE8yUS1SVk1MR2Jyb1EtNzZhSHg1QlYwQTB2RjF1ajVIUHROM0ZHZmNOZ0RCc1Q4M3AzS2NiT3lzY013UTRwQmMxaHRxTjNOQ1ZPMm9oMFU5Y3E1Q0VCcDA5RkZmUWMyX2lxTW00QUR4WC11V21SRlZ6bXJickVYbUtWZnFSbXdIeVFr?oc=5",
    "date": "2026-12-16T09:34:55.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» активировал опцию выкупа защитника сборной Узбекистана Урозова",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFhTcTBpb2ZRelBNREVjcDJtOGdDYUVrODlZTWRSMXN1RXB4VjQ5NTB1dnBOTHRHQzRLeUNjVnhLV1BWblVpV3JhWDNwX05PU0lUZ3JnMnI1cVQwSlFBQWxmdmFRQU94R3pjQVVjZ09RYXJwTkllRTFmUHNORGFsd0RLWXViTW41NjA3VnMxdTRkT3EzeVBpNkdFV2J2VWtQekVoMG1YNzYzNlYzS0Rz?oc=5",
-   "date": "2026-12-16T09:30:00.000Z",
-   "transfer": false
   },
   {
    "title": "«Рубин» воспользовался опцией выкупа защитника самаркандского «Динамо» Урозова",
@@ -1324,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EWlJtVmxrTHI5ME1vVlh0QllGUXBGcnpaV18wYmp2ZThRbzgyQ0Roa283b19WMjJ3UVNFbXdFVVBZc0lFSkFCd0dUYkU0ZHRfSmVHV2xhSDU3RF8xZjExa0lB?oc=5",
    "date": "2026-12-15T12:47:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Рубин» готовит предложение по полузащитнику с ценником 200 миллионов",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEtacHZxc1AxU1F6cjk4YmpnbVNucThmcjM4cklNNHpIRmtvcGdUcldUV1JRcXJKUHRlcExLRmJNV29GNS0xZWl1T2h3RVBZVjlCdXV6SVFKYzgyWS1VY2FtRGRJMUxOMklJMV9FSzFUdDNLdTRBdThxSXMzbzN3TXZmRmFGMWd1eWk5R3ZiZlVnWlVKQ1Q4azlsc3M3XzZMMU9aYl9vQlJmZTJzVmJsWlAwNmd6Q29lRFFQdw?oc=5",
+   "date": "2026-12-15T11:38:32.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1355,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T02:00:16.589Z",
+ "updated": "2026-12-20T03:14:19.780Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
