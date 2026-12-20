@@ -1157,13 +1157,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXFEa0ktVnJkX01rZTU2VVN2TWpOTmhTSTdXTFFEcjZJVGFkcHYtRzJZbW1lWUlWUWdKQzZ3TjkxQ1JGU3ZZNFpYcy0xcjJGWmctY0k1cmRuX1l5WGVkTnlmMFp4QU54Q1VKaXJ1eGVYMWxTREZlN2puOXpQOXQ4Z0paM2ZDR2prRWZxN0FjRkQ1aW9OU081TWFTOF9MNEFOX0hETFR1MNIBrAFBVV95cUxQdC1vR0c0akV4UWMxZTFRTm5fN29UZ1l6RnE4MDRMemNJZW5JSHE5SWUyazhhN1ctSE1qZVQzeEIzMTY2X1hSa0VrZjRpbndpY2pBcnVpOWxDRkNoYW4tcmlEQlBTR21Ed1JTRE0xT1h3TDlNdjd6Wk9LeE5OdmMxcVNlX2pfaXdnc3RBdnlYcUloaVRXR3ZVd2cxUTNIVkdKY2tPZU1mQ3RyX1Uy?oc=5",
-   "date": "2026-12-18T17:36:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» продлил контракт со Ставером",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlFvQTFnX2V3X0QwcEVVZjZnSi1KN24zb01MZy1TWUNvMGU4LWxvRFlIZlVZU2pudzF2NjYzeWVFeEJER2U4Mi1mUURBRFpzaG5hWG9OY01LaWZsSHhiQzNPS1pxZUZnWUpjRG5nbHE3Rlcwakd1QzAyTk1uR2x4dDlLc0JOLWYtR0czVk5n?oc=5",
@@ -1297,6 +1290,13 @@
    "transfer": false
   },
   {
+   "title": "«Рубин» продлил контракт с нападающим Даниилом Моториным",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHQyNDdRSFR5bXR4alJyazI2Q1ZLMGQ1elVGaXkxLXJVLTE5bUItNWV0SWt4eWtsb1VROU16aW9kbFMteGVlT0lFTXBJMzM4RHNSUWstbXJfc0tmeS1wWGFTdGt1djBLbTRCMUdzYlZlOGhZeTUzOTBMdUFqTTQ2cERfSGlLSUNaZ2RiaFU5U1lzS2V0MW0tWFRB?oc=5",
+   "date": "2026-12-15T18:19:00.000Z",
+   "transfer": true
+  },
+  {
    "title": "Нападающий Моторин продлил контракт с «Рубином» до 2030 года",
    "source": "Газета «Республика Татарстан",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQldKeWFzQmRMMHRVZXNjY0FtWURpZDdzT1Y0OXlBQnk4TUphZnZuNlltSFJ1QUpfQlhCRlA2emx3bXZBTUJEaDl4R0tDNzJrQ2xydXhjTzc2RDR0ek84QmM1dE1hWUljQkRVRFJMWXlaTmg4dGxTWkMxSHRsMWJaRVNUN3haZGxiNml3NkJLcDhzb3NvQW03LV9n?oc=5",
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-19T23:53:26.290Z",
+ "updated": "2026-12-20T01:20:35.210Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
