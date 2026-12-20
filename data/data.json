@@ -1115,17 +1115,17 @@
  },
  "news": [
   {
+   "title": "Гендир «Динамо» Мх Газизов — о возможном переходе Агаларова в «Рубин»: «Может, сам игрок ведет переговоры, но наш клуб об этом не знает»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2RvV2Nmc0tmakd1TzhkY3MwRWJoTXZqUzRKSy1YVTg4MzBhRmVmaGhzSU5FYjl4WTIwWjM1Rng3TWxGV05oZmREUGxTbDcxdlNuUVctVU1QMFhkX2Q2Q0NIeEdPQXUteUxfRHdId2owMVNMazNUUi01NF9tVENqb3pJUXBEYjlRMHU4bGJqamxHRnprRDJzR09GLU5HQU9jSHl0Tm1TWWdyWWo2UElrRC1VcXY5U3U2TUJOT3lwczRVaTdYRk5uWklCWGJ6V1RtTDc4NmRRSmtJNHVjV0d6T1NHcG96RVVNajNvMlpxcF80clVRYmlYWl9IcmsyYUFqdGRqS3NyWU5QZGE5WFE?oc=5",
+   "date": "2026-12-19T08:44:16.000Z",
+   "transfer": true
+  },
+  {
    "title": "Агаларов близок к переходу в «Рубин» из махачкалинского «Динамо»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzlOZGtyRkYzdlQ2Y3duWEZYQk12SUUxbGdyalZ2VFpKc09fUXFoRnB4NnJMQ05pOEZJUXNxRHdmRk45cy1TbThGTUl3MVBuWlkwaXZ3dS1jRTBXT2p5Tm4wVUFZc2JDTnhaMzZCZ3I3VVU2M3RMOFBhOURsanEwY2RvN3FfdFUyZWZlX1RaQmJOWndjeTNRbHBZWFUwb09y?oc=5",
    "date": "2026-12-19T06:11:28.000Z",
-   "transfer": true
-  },
-  {
-   "title": "Удар ЕС по белорусскому футболу, неожиданный трансфер «Рубина», Сафонов вне состава «ПСЖ», травля Захаряна и другие новости",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVJUaEM5WDJpZ2YyaHFPX2RkSkpPLVN0aE1taUN4d0hWYzZ6T1lzQ1VDZUZoRFZqbnB4UlBOMDJackNZMFB2enNjakF1M0loelR4LTl5M3h5WWkxSDBwS01UeURnaFo4YnhnVERfeXhGMGNDYmdIY3pTdWMzeEZ5b3hsMmI3bGQ2SWRWS2JVc05qWmJXcEZYaTVYOXZUMlN5Z0F3YzUyNTRMQWlIeUY2VG0wOGlxUUNTNmhaQ21PYjB5MEtMU2V3azZPNnZyM09JYkNpZEtjcERDSGVOakdQSlZsZEhWdXVC0gFMQVVfeXFMT0ctcFZLQjFjeWpMMVV6R09BdzczV1FHUkZNVnlKa3lWRURXVkZPWG5mZlFCNDhKR1AySW1iTjdxUm96SUtxaU9udUNoTg?oc=5",
-   "date": "2026-12-18T23:00:00.000Z",
    "transfer": true
   },
   {
@@ -1196,6 +1196,13 @@
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREFhUFp6UHpVa1lWXzduVEVrc2E0QlUxa0FIWWZrV01HS1Bzd0lWRkptMU9ELXhPOE0wT0c3eFhKYW1hYkdTY1FFaEl2OFNCMWMxZG9yTThZUjZtQzVXeHltR3NTQUJaalVfNlpoa0YteVVQOHJuZmx6MlR4YThub3ZDZDJVUFpXbXE5Ukx4T1BISG5EUTJNbHhNdmVXbG9WZjlVeHBOaw?oc=5",
    "date": "2026-12-17T16:37:45.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Минниханов обсудил с тренером «Рубина» развитие футбола в Татарстане",
+   "source": "Телеканал Татарстан 24",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjF4Zm1COHNsWkNTbGg4XzEzYk1aRjgwSkFITjkta2N5Qm51RnVtZEtvaGk5Q011N0tyX1RxbmViMW5nUmRpLXFVN0s2VzZPR2ZZOXZCUEZyNjVzeml2djVFdC0wUlR4akRiM1BmTG9pMzhkZUJJbmc3QjFDcTZEYmR0bXZMMlU2ZlFKenZPZ3Y1RkpvYTU1VFAxTFhoU1Z2SUE?oc=5",
+   "date": "2026-12-17T14:12:00.000Z",
    "transfer": false
   },
   {
@@ -1290,13 +1297,6 @@
    "transfer": false
   },
   {
-   "title": "В «Урале» отреагировали на интерес «Рубина» к полузащитнику",
-   "source": "Евро-Футбол",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFhMTVsMDFmalBGY1VfeF9VY0dPbENHOHRNNlRFeW9XbFFmTXlLSjJFXzQzSms0THdOdnhJYllCTEcwS3RnaDJIWkRYWVVzcktKWHk4Y3U2TjROZjdROW93UGJfMVZRNjVuQXVRQnVkdGwxTUpLWnFVZUJrWnRGcjJIODc2NklUZkZLdUpsaTdIQXZUNFdETzBmcTAyaEJQNVc1Z2RteTd0Z2VSWFJjYg?oc=5",
-   "date": "2026-12-15T13:19:16.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» готовит новое предложение по трансферу Ильи Ишкова",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXc1eVkxNnF6TkxtOExPRjgzQ0FlZVdCQzhYQVdRc2NtSUdvVFdDSm1kckptUHJ3QVk4Zlc4d2tLbV90TDg1UmlwY2NKenI1LWRQYTZ1SFBPM1FmbzBzSzBLY2ZXRWVyN1d0a3lYNDIxZ2tpMTRZSEluWU5vd2xJRFoxNEhJSXpSaUhOSUJSemJKaURFcXliQXlxdDEtRmRvNnfSAacBQVVfeXFMTVlpdlNSNU9xMzZUdVQ0YWxJUkN1OXVNNGVfVkRmTHIyaHY4M0YtVjB4Z010LW1ER2h3Q3NNaUs3SzFBR0wydFIxdEZBVElmb1FKc0FzdjV2R0FSa0JwUnpidHJLbk9WaTlxd01fdW5LdEt1ODNFa2czX0xzVl93TndWTHBkMG1zdW40dEFKSVNxMFJqNUk3V0J1QlFRZkJLRTZFWTJueTg?oc=5",
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T06:12:42.348Z",
+ "updated": "2026-12-20T07:09:03.458Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
