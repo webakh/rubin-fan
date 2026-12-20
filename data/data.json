@@ -1164,13 +1164,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» близок к подписанию Агаларова на 3,5 года (Иван Карпов)",
-   "source": "Спорт Mail",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NZUN1eE8tbzBqR2txUW9RWWhKakExTDhnNXhhR1RtM0N0SnJhTW5SSXhpMGtzZ3l4eEN4MmVUcjlTNzBHekhYdC1ibG5GbmF6TDJsajVUQQ?oc=5",
-   "date": "2026-12-18T19:53:06.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXFEa0ktVnJkX01rZTU2VVN2TWpOTmhTSTdXTFFEcjZJVGFkcHYtRzJZbW1lWUlWUWdKQzZ3TjkxQ1JGU3ZZNFpYcy0xcjJGWmctY0k1cmRuX1l5WGVkTnlmMFp4QU54Q1VKaXJ1eGVYMWxTREZlN2puOXpQOXQ4Z0paM2ZDR2prRWZxN0FjRkQ1aW9OU081TWFTOF9MNEFOX0hETFR1MNIBrAFBVV95cUxQdC1vR0c0akV4UWMxZTFRTm5fN29UZ1l6RnE4MDRMemNJZW5JSHE5SWUyazhhN1ctSE1qZVQzeEIzMTY2X1hSa0VrZjRpbndpY2pBcnVpOWxDRkNoYW4tcmlEQlBTR21Ed1JTRE0xT1h3TDlNdjd6Wk9LeE5OdmMxcVNlX2pfaXdnc3RBdnlYcUloaVRXR3ZVd2cxUTNIVkdKY2tPZU1mQ3RyX1Uy?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVdXV0WDd3dUxCenlGa3JFVFZuQmVhZ3RNRWNXc1k1SGRsOEhXRFdLMGlZcV9FOG5Mb0hiOG83S1F4d3VmbEZIUzJCNnlyZ2xqejZOU0RncDQ4QTVuaGp2TEtvQUhFWmc?oc=5",
    "date": "2026-12-16T09:41:36.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Рубин» купил участника ЧМ-2026",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUZ2cHpkSkw0anRPdDN2bnVQaUFTN0xldExwYmx4MXQtd0w1bktHYmNTZ1JjY2xuNW9yZFNwUnN1a2RXcTJXN2Y4akQ4N0tNeS1XeHhyeUw3QjFGbHhJNkhDUUhqTVZrS1pBSUhNZEd3Y0NKQnB1d0QwMzB4SlFyMm9B0gFMQVVfeXFMTk1LR1hZREl0bmZPRHl4YWxoYThxRkhlTHNsN3NuVmJ5M3V1dVR0X0JTSkhjODMxVVc1cWNsdmlCRjQza1VmV2NPVXR3Ng?oc=5",
+   "date": "2026-12-16T09:37:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-20T08:30:58.599Z",
+ "updated": "2026-12-20T09:13:19.329Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
