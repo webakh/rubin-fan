@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1172,6 +1171,13 @@
    "transfer": false
   },
   {
+   "title": "Футболист «Рубина» Ходжа: «Мы полностью заслужили победу над «Локомотивом»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGc4UUlvOEtTUC1XMjZUVWhFWFc3ODVWMER0WEZiaW1wV2xhbHM2aXNKX29hWEg2N3dmOERBT2VVcm1zQW9tRGZLTjdtNTdXNGxKQmRudF94d2N5Z0ZWVWZpVzBvRXN5OWZjcjYwRjRIWnFka3EyNjdtYlZXTzd2R1lvbFdrY3ByZno3VzhFM05qQTZVQXRFbHE3R05Xa3lfMUxXV05aeDdhYlNjdkZnZl95WWh3NkQwUExkb3dn?oc=5",
+   "date": "2026-12-20T02:38:53.000Z",
+   "transfer": false
+  },
+  {
    "title": "Футболист ЦСКА Рейс получил красную карточку в матче с «Рубином», после чего толкнул главного арбитра",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRHIxY2VXdE1YRHdBOTB6MTFMVl8zQmNGNkh3TFBBaTBoVW9UcTNJSlNwbXMxQXgzc2V0LUttR2VscmJXZFBYVTJ5MFpKaXRaNHdjSG9QZTloMTU1VzQyVThKa3BEVTVRMUJQX2ZVYVdjWXdWblVNZnZMaG5QQjczWlZCZFo4dUlWV0tZaE1mVHVNbGdlZjdXQTBsZ0F1c0VrbGZiN2duYlJoWnQtcE4yV2hYNHNwZUx2WVE?oc=5",
@@ -1247,13 +1253,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NZUN1eE8tbzBqR2txUW9RWWhKakExTDhnNXhhR1RtM0N0SnJhTW5SSXhpMGtzZ3l4eEN4MmVUcjlTNzBHekhYdC1ibG5GbmF6TDJsajVUQQ?oc=5",
    "date": "2026-12-18T19:53:06.000Z",
    "transfer": false
-  },
-  {
-   "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
-   "source": "sport-express.net",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3hhQlh3eTZRekZGQklaalRtbmtuN0lKSTI0c2RIWDh1R2Q5SEpmZGVTa25XYWkzcE5VWEk3M3ByREI0SE1lSUhRNzJLeTdHaXY0b2NKUGdwM3dzMHNDM2EtOEUyWTZjV3BjMGFsS3VnSGdaM2ZmWHZndkRpZEdaN0Z4clNQY1V5V0NqamFNTnJGNDc1M0tkblg4dDNrY2FKaVF5TnpUaWlkV2tRWkxnMGJWT1BUQzFiMU9ybHhxdkxLQXViWEdyNg?oc=5",
-   "date": "2026-12-18T19:49:00.000Z",
-   "transfer": true
   },
   {
    "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
@@ -1355,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-21T08:43:49.553Z",
+ "updated": "2026-12-21T10:29:34.893Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
