@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Гурцкая: у Бердыева не получится в «Локо», вспомните его провалы с «Рубином» и «Сочи»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUtrQ2JUR2wwMkxnaHlfY1VNNUNxeXlDU0FmUE9RWUFjWUlzcGc1dzZXekExa0VOamJ0ZFRLaHJjOHRWZGdMVzF5eDAyc1h1anB2bzVpRDF2MEVDU1I1d0FZeFpvdkVtTlZBbUg1Y0VQc0RfZEUwY0tXRUh2MkFiZXdVb1l5ZzY3RW4tT0JBSmlMSEpGTUxZeFV6b193eXE3dTdiaTdRcXM5Zm1rRkNOM0RabzllejA2LXI3dg?oc=5",
+   "date": "2026-12-21T17:15:38.000Z",
+   "transfer": false
+  },
+  {
    "title": "Гаджиев: «Бердыев стал сильнее, чем был во времена «Рубина». С ним «Локомотив» через год сможет бороться за первые места»",
    "source": "Sportbox",
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbF9OcWNMRzNaNnVKOTZFZmVGRlBNWEJ0NFpydFRLVThjZ0ZfUWJreDBldDlpQXlWUmZZTXhpSlRpbjZ3dmtQS0p2cE9HOEJ2Z0p4R2R2b05KV29VYmdIQVpDRFREM1ZRRWlBMTN6UDdpdk41WGtZcGNSUkYycHEwUmJQWFhuRXJLMXVVSXhmTjVUbUZkU1p1T1l0amFHUzVaWE9QdEpKZHVfTWktNHFHWEhSRGpMSmUzVjQyOXowQTk0TDFIMG5VZlRXMW1EWThtSUlmXzVKTnR1YnRwdmtleDUzcllJUGF4b1NnbHA4RExxbkotNW9KR19HMGhSNmo0VFNUMmFFNXpGVFZscmpnVFcwenkxNFhoMExRbm5NNVhGOS0xQUI1YUZn?oc=5",
@@ -1196,13 +1203,6 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGJOZENrWV9rTnRNYkNMVHJPTk1HX05STl9sZ3AzRElnSTJrS1hrOWpyOTMtcnNoeTVKcGk0VHRMOVN3ZHdRT1Q0UERLY2puNTdkWkk2UTVJRHVPYlplZmtCUkgxUzRFUk95YTloUzVFRmd6b1hEWjQ1aHQ5R0dCMFN0SnF5d3BDMEkwQml4czNXNjhHVDBiMTV0RGw3eG5XQTVZVXpCR21TYWMwdGxVMDlVUF9TcUV4TUdJOHNkOUFDNUwxdlVITA?oc=5",
    "date": "2026-12-20T03:26:12.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Аршавин: «Рубин» заслужил победу, несмотря на то, что «Зенит» во втором тайме мог исправить ситуацию»",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1VzZWlGMVRQWEl3RTdTbGlTcjhNQ0IyUVFRZG1MVnFDQkZ3Y0ZLWnUtVW5EN3gybnRralIzYkJwVXhTbDNHcElxZXZzQ093YWt4UE1JUGc1X09zR21ld0x3MlJzR0pwZ0dYMWM5MHhpWHlOVDF3b0J3TWF4NTFHUVdidFNXbTNXci1ZenptU1lGN2dlRkxHRTBlRjA4QUVpNDFKUFR0eDBFczR2ai1tNG9NbEgtZ2hQYTViLUdibXVIbXFZRElUekdyTGdQRDFyYkZfcTJtMU9ISnBUVGw4?oc=5",
-   "date": "2026-12-20T02:47:35.000Z",
    "transfer": false
   },
   {
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-22T03:32:20.192Z",
+ "updated": "2026-12-22T04:26:55.335Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
