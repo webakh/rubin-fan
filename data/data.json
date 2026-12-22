@@ -1206,6 +1206,13 @@
    "transfer": false
   },
   {
+   "title": "Аршавин: «Рубин» заслужил победу, несмотря на то, что «Зенит» во втором тайме мог исправить ситуацию»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1VzZWlGMVRQWEl3RTdTbGlTcjhNQ0IyUVFRZG1MVnFDQkZ3Y0ZLWnUtVW5EN3gybnRralIzYkJwVXhTbDNHcElxZXZzQ093YWt4UE1JUGc1X09zR21ld0x3MlJzR0pwZ0dYMWM5MHhpWHlOVDF3b0J3TWF4NTFHUVdidFNXbTNXci1ZenptU1lGN2dlRkxHRTBlRjA4QUVpNDFKUFR0eDBFczR2ai1tNG9NbEgtZ2hQYTViLUdibXVIbXFZRElUekdyTGdQRDFyYkZfcTJtMU9ISnBUVGw4?oc=5",
+   "date": "2026-12-20T02:47:35.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» — «Факел» — 1:0. Сальседо открыл счет на 38‑й минуте матча РПЛ. Видео",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDJKQ3dJZ04wa3JnRmswMGE0T0MtRHV1eDZCRVI3dUFRcDBTX3J0ZWl0a2VaWWNBSzI5cnJiZVgyQWJHSjdaZUx1VjFSVU5IalUzd3E0OFY2NnN0X0xqZUNKRHIwQW40WC10dDNHVFo4MWhQRjhFeTBidTZiZU9ZWE92eGdHYW92UllaOXhUU3Y2dU9UemdwbHo0dUlBODNMTU9kN1N6d3JCcE1GX1RZR2hZUTdXWkRBYVE?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
    "date": "2026-12-18T17:20:51.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» продлил контракт с основным вратарем",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTZGRFY1bk1QT0FEd0ZHTjVodThRUzF4OWxCRUNmZW1RQS1weGNwLXhNelBaLUQ5X1hjTVBrNk4wblRnaG9XQVZWWkVXS185akRJcE9xdHdIa3RhaDJhN3RldHhwNW53Rkl6TzhoSjA4TzRzeUxvVmNzelI2QlV2LdIBTEFVX3lxTE9QLTE4a3I1cktDYnppOUR3cG9tTWVvU2RfUjhIMzdOUHdBNTZhQno4Z0ZvQ090b0tiR2paZTdMdUxENVpqQXVXWGx6N2o?oc=5",
-   "date": "2026-12-18T17:20:00.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-22T04:26:55.335Z",
+ "updated": "2026-12-22T05:18:46.732Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
