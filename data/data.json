@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "СМИ: ФК «Краснодар» заинтересован в трансфере Ходжи из «Рубина»",
+   "source": "Кубань 24",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlCS21EN1psaWJvX2Zfa1h2NElGRXl0SFpadUp2TVFEcjRUaXdYOTNEWjhtQkpSNkUyQVVZU0JselFYSHBWb1FuanJqZkR2Sm9zakJwNDFrYm1PMjFNS1I4LTh1cDhWX1dBQlFxS1o5bnBtQ1U2dXpobDJkamtRbkYyS202QlFFZ1RN?oc=5",
+   "date": "2026-12-22T12:50:00.000Z",
+   "transfer": true
+  },
+  {
    "title": "ФК \"Рубин\": информация о футбольном клубе, состав, видео, расписание и результаты игр",
    "source": "Soccer365",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oSlJWeDItdFdFcG0tQTZYY3AxbWtqbXhNRVQyR3NQT1BWcTlhalNCZlRFNzdMejFyY1BKMGxtdTJ3STAxVWc?oc=5",
@@ -1217,13 +1224,6 @@
    "source": "Sportbox",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRjdjSldkWUliTjVKT19kdGd2eW0wTEVSUzg2SzEtYk5HQ1ZnNkpPYUtGYzlhY0NrWlROM1M4bHl3TjFUUHdnMTl3eXZiSVFIV0ZiQkFrYUdpTmNOZmQ2bVBNUEkwTWFqemFnZHQwOVJ1NU9DOTRJSmtKdUt1NFV5SVQwQzNhLVp6T1prQldxMjNzbFRobXhwX0VRMHN4TWEyWTN1Y2hNT05QWkNHREZ4RHR4V18yaU9hRWRzaE5RaHY1eFU0aDlRd3FWOHgwVWlIOFJRU1VWME9PQQ?oc=5",
    "date": "2026-12-19T13:56:13.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» близок к подписанию Гамида Агаларова из махачкалинского «Динамо»",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEJSbmEza3VMOGZ3QkNXWnV5aHVjUlpYbTd4TG5RT3lHOU9sR2hyOVg2bTluSkthWThiaTZFeE9kWmJMcllramNMQV95N21talZnYm45Qm01OUI4QVJrVF9RWU1LTGI4TkNGWmQtN1FYQ29nOFJmY2FBam8td1N3cTZsMG5YYnlSZ21KTVRDeVlYVXFhN1pBRVBsZzdlQXdUZjhtNUVFdVhrS3BKb0pyVzdKb9IBuAFBVV95cUxNamdRcXZlUVRKdlNEYkVHYUZvNjRVV3JzbHM0RkloRFBSX2JiVEZTanpEbmZKazdXZVRid3V4U1dJWlM1RWtGQWZuaUxELWFVU1M0UG9iNzJ2eVVXd09RQ0FEZ0RfSi1UbHM3XzJBZ2s0UWpFcGFVa2FReHlfSHdUTEF2a3Zzck1oZV83UlcxajhMSmd6TmwxWEtpU0xpR0FlWndvXzh3ZTFFak54cFB1TWhIckdlR0Nw?oc=5",
-   "date": "2026-12-19T13:42:00.000Z",
    "transfer": false
   },
   {
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-22T11:55:53.807Z",
+ "updated": "2026-12-22T13:41:29.350Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
