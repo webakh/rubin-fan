@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1116,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Гурцкая: у Бердыева не получится в «Локо», вспомните его провалы с «Рубином» и «Сочи»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUtrQ2JUR2wwMkxnaHlfY1VNNUNxeXlDU0FmUE9RWUFjWUlzcGc1dzZXekExa0VOamJ0ZFRLaHJjOHRWZGdMVzF5eDAyc1h1anB2bzVpRDF2MEVDU1I1d0FZeFpvdkVtTlZBbUg1Y0VQc0RfZEUwY0tXRUh2MkFiZXdVb1l5ZzY3RW4tT0JBSmlMSEpGTUxZeFV6b193eXE3dTdiaTdRcXM5Zm1rRkNOM0RabzllejA2LXI3dg?oc=5",
+   "date": "2026-12-21T17:15:38.000Z",
+   "transfer": false
+  },
+  {
    "title": "Гаджиев: «Бердыев стал сильнее, чем был во времена «Рубина». С ним «Локомотив» через год сможет бороться за первые места»",
    "source": "Sportbox",
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbF9OcWNMRzNaNnVKOTZFZmVGRlBNWEJ0NFpydFRLVThjZ0ZfUWJreDBldDlpQXlWUmZZTXhpSlRpbjZ3dmtQS0p2cE9HOEJ2Z0p4R2R2b05KV29VYmdIQVpDRFREM1ZRRWlBMTN6UDdpdk41WGtZcGNSUkYycHEwUmJQWFhuRXJLMXVVSXhmTjVUbUZkU1p1T1l0amFHUzVaWE9QdEpKZHVfTWktNHFHWEhSRGpMSmUzVjQyOXowQTk0TDFIMG5VZlRXMW1EWThtSUlmXzVKTnR1YnRwdmtleDUzcllJUGF4b1NnbHA4RExxbkotNW9KR19HMGhSNmo0VFNUMmFFNXpGVFZscmpnVFcwenkxNFhoMExRbm5NNVhGOS0xQUI1YUZn?oc=5",
@@ -1317,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTk4NzRGelhZemw4dEV4c2liaWxPamVJWDBtejRIdFctMUZQMXV5Q2NrN2VQcFJVclE4MElLWVZHNXdpQlVMUEtacGZWeFdTRUJsaWFaczd1a0dDemN1ZG5VdlVjNnJsQkh5RGNNdVh0SmhBanlFUzZ6cnh1R1hyR2tMNTVFc0ZGcTl5eGRLUVlZb1JmS2JIZ18tZ2JPRkNMLUJkeHBn0gGrAUFVX3lxTE9LVmhUWHlJZHlKWFE1X1A5Q0VVcmg1c0JPeXdaZzdMMXpDVXFndWVYZmJhQ25oa3ZEUlVWemF3ZDV5clhkdjNXcGh5T3JuOFlDZEFNWFNCNDVteFNlelpTV25YUTBxd2hva2g1SGhwTXFtQzFtU3lwVERQb3NHSm9yU1Vlb3k5b1JrVnVtYVZoYThtWFNPRExhT0JiaEFBZ0doUzlveENSWmh3WQ?oc=5",
    "date": "2026-12-18T17:21:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Локомотив» и «Рубин» заинтересованы в трансфере форварда ЦСКА Мусаева",
-   "source": "Спорт Mail",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
-   "date": "2026-12-18T17:20:51.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1355,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-21T23:30:33.281Z",
+ "updated": "2026-12-22T00:59:29.778Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
