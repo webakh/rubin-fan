@@ -1185,6 +1185,13 @@
    "transfer": false
   },
   {
+   "title": "«Родина» благодаря голу Максименко обыгрывает «Рубин» после первого тайма матча Кубка России",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0c0bWNndUtqcmZTWkdCUUd6VFhwenk3YUVPSTlkeExzYmU3Z2tabEEwVVd3RTdKU2ZHT1BqeDJET3lfdkJ0NkJ3NktCMUJnTEhmYjFIdVlRQWhXUUd3ck1xNHdxYXRkYlp2dE8tcl9nRU5aZC1vSS1WVmNFbThmeTBxRkw1U3B3Q3ctblNYbXNUbDVjd2ZWTFBaeWw1M0hKNnJVWTJ1Y1ZSODRvR0NkYURIWkpvZjA?oc=5",
+   "date": "2026-12-20T03:38:25.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Родина» — «Рубин» — 1:0. Мачадо на 79‑й минуте открыл счет в матче РПЛ. Видео",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2JIZ2t0RnNJc2hRa2JMUHNkUndyX3hQN2I1QjJMUGhLQWpBbXgxNmJXLTB1ZU01X2JRNDBIOUliQ2oxUFhDYzNoaGM0amhlRmY4LWRhVDg1X0ktYkFqVWRERmdyczRvSTFHQjhFb1ZmYi1Yb3REZVczYndHT2J5VVo2ZW11X2k5ckF2T0c2NzYydGtDMUxPdWJ5azFnaUhaWDBJRnE5LXIzUXoxQ1Z5MVJ5Z01NdWs1bG9feDJn?oc=5",
@@ -1203,13 +1210,6 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGJOZENrWV9rTnRNYkNMVHJPTk1HX05STl9sZ3AzRElnSTJrS1hrOWpyOTMtcnNoeTVKcGk0VHRMOVN3ZHdRT1Q0UERLY2puNTdkWkk2UTVJRHVPYlplZmtCUkgxUzRFUk95YTloUzVFRmd6b1hEWjQ1aHQ5R0dCMFN0SnF5d3BDMEkwQml4czNXNjhHVDBiMTV0RGw3eG5XQTVZVXpCR21TYWMwdGxVMDlVUF9TcUV4TUdJOHNkOUFDNUwxdlVITA?oc=5",
    "date": "2026-12-20T03:26:12.000Z",
-   "transfer": false
-  },
-  {
-   "title": "«Рубин» — «Факел» — 1:0. Сальседо открыл счет на 38‑й минуте матча РПЛ. Видео",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDJKQ3dJZ04wa3JnRmswMGE0T0MtRHV1eDZCRVI3dUFRcDBTX3J0ZWl0a2VaWWNBSzI5cnJiZVgyQWJHSjdaZUx1VjFSVU5IalUzd3E0OFY2NnN0X0xqZUNKRHIwQW40WC10dDNHVFo4MWhQRjhFeTBidTZiZU9ZWE92eGdHYW92UllaOXhUU3Y2dU9UemdwbHo0dUlBODNMTU9kN1N6d3JCcE1GX1RZR2hZUTdXWkRBYVE?oc=5",
-   "date": "2026-12-20T02:46:58.000Z",
    "transfer": false
   },
   {
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-23T02:27:21.509Z",
+ "updated": "2026-12-23T04:03:39.735Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
