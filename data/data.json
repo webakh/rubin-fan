@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "«Краснодар» нацелился на легионера «Рубина»",
+   "source": "Football24.ru",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbURYVmxTM09ROGVsRjJiWnJnUmVIWjNqY2haSHFjaFB4RmF3YTVwaTI3M2ZDSTI5OFlpY0FrS2NIaVc0cHZDbUFxTnFGM2I2VXh4ZEJYVk5tOGhlWXJIOVNLNU5mMjlVeGRlSmw4aWN1WHptb0h1N0dPbmxzc044VGx3VG5iTFBueFMwczBZZEh6V2FIQmFoYmMzUVFOMDJUS3B2RG5za1lpQURk?oc=5",
+   "date": "2026-12-23T08:56:33.000Z",
+   "transfer": false
+  },
+  {
    "title": "Истина посередине. Итоги года для «Рубина», «Ростова», «Балтики» и «Крыльев Советов»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalZvOGtDX1lMc01FUGZRZnJwRzVGaTBkbVpmMVJIU3lUOTViQmJaOTMzVXBJQkk5WFF1OTN6LXEzOFpZRzJQa2NEX0czbWt4ZTh1UTJCTEUzbEpTSWg1alVjaFU5ZWtybTB0VjFhOVZlV3lINWhaaWlQZko2bFFzYnl1NHpsb21LbHhibWxfeGJHSFZVd2V2TUZFbmN5Q0x6RlJidzNCYWk3WTlvWHN5ZE02WDA3dw?oc=5",
@@ -1127,13 +1134,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlCS21EN1psaWJvX2Zfa1h2NElGRXl0SFpadUp2TVFEcjRUaXdYOTNEWjhtQkpSNkUyQVVZU0JselFYSHBWb1FuanJqZkR2Sm9zakJwNDFrYm1PMjFNS1I4LTh1cDhWX1dBQlFxS1o5bnBtQ1U2dXpobDJkamtRbkYyS202QlFFZ1RN?oc=5",
    "date": "2026-12-22T12:50:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Краснодар» нацелился на легионера «Рубина»",
-   "source": "Football24.ru",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbURYVmxTM09ROGVsRjJiWnJnUmVIWjNqY2haSHFjaFB4RmF3YTVwaTI3M2ZDSTI5OFlpY0FrS2NIaVc0cHZDbUFxTnFGM2I2VXh4ZEJYVk5tOGhlWXJIOVNLNU5mMjlVeGRlSmw4aWN1WHptb0h1N0dPbmxzc044VGx3VG5iTFBueFMwczBZZEh6V2FIQmFoYmMzUVFOMDJUS3B2RG5za1lpQURk?oc=5",
-   "date": "2026-12-22T11:45:32.000Z",
-   "transfer": false
   },
   {
    "title": "Леонов пожелал Кузьмину успехов на посту главного тренера «Рубина»",
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-23T09:25:32.391Z",
+ "updated": "2026-12-23T10:58:50.344Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
