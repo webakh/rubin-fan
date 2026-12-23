@@ -1213,13 +1213,6 @@
    "transfer": true
   },
   {
-   "title": "«Родина» благодаря голу Максименко обыгрывает «Рубин» после первого тайма матча Кубка России",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0c0bWNndUtqcmZTWkdCUUd6VFhwenk3YUVPSTlkeExzYmU3Z2tabEEwVVd3RTdKU2ZHT1BqeDJET3lfdkJ0NkJ3NktCMUJnTEhmYjFIdVlRQWhXUUd3ck1xNHdxYXRkYlp2dE8tcl9nRU5aZC1vSS1WVmNFbThmeTBxRkw1U3B3Q3ctblNYbXNUbDVjd2ZWTFBaeWw1M0hKNnJVWTJ1Y1ZSODRvR0NkYURIWkpvZjA?oc=5",
-   "date": "2026-12-20T03:38:25.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Родина» — «Рубин» — 1:0. Мачадо на 79‑й минуте открыл счет в матче РПЛ. Видео",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2JIZ2t0RnNJc2hRa2JMUHNkUndyX3hQN2I1QjJMUGhLQWpBbXgxNmJXLTB1ZU01X2JRNDBIOUliQ2oxUFhDYzNoaGM0amhlRmY4LWRhVDg1X0ktYkFqVWRERmdyczRvSTFHQjhFb1ZmYi1Yb3REZVczYndHT2J5VVo2ZW11X2k5ckF2T0c2NzYydGtDMUxPdWJ5azFnaUhaWDBJRnE5LXIzUXoxQ1Z5MVJ5Z01NdWs1bG9feDJn?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTAwV3hzNUNBdWRrd0h2bFRPQ0w0Wlg5UW82UENCMWZGZEt6d3JnSzU5ck12a0VEYVdMM1FTVFp1WktDMzVQVGY3eHJQVTlRdG5sM1pDdklZLTl5OU9McHpHZ2cxSDczcDFTU3V5X3hRZzdfUmlCWGZmMDIxZmticXZ4eko4OEFZOUZ2a1psNE8?oc=5",
    "date": "2026-12-18T12:15:00.000Z",
    "transfer": true
+  },
+  {
+   "title": "«Рубин» продлил контракт со Ставером до 2030 года",
+   "source": "БО Спорт",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxcGNmX2tFdmhReU0wX2FHTi14ZWZVeTNURGJLX0ZkOWo3MU5mUHZNVFZZWTMzVW5MVTQ0c2M2dThLXzcweExmVGozam9FbUZxc291ekdSSQ?oc=5",
+   "date": "2026-12-18T06:00:00.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-23T20:56:21.921Z",
+ "updated": "2026-12-23T21:28:20.752Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
