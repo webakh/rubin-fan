@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "ФК \"Рубин\": информация о футбольном клубе, состав, видео, расписание и результаты игр",
+   "source": "Soccer365",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oSlJWeDItdFdFcG0tQTZYY3AxbWtqbXhNRVQyR3NQT1BWcTlhalNCZlRFNzdMejFyY1BKMGxtdTJ3STAxVWc?oc=5",
+   "date": "2026-12-24T07:14:46.000Z",
+   "transfer": false
+  },
+  {
    "title": "Слуцкий ответил, считает ли провалом приглашение Артиги в \"Рубин\"",
    "source": "Sport.ru",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU25xbW1zVGowbkxYRV9POGlmaXhwbnp5Y25xOTNhQ19ocmJIWDB1WjlJR1M2V1pVdk5ETktZblJLdF92dUlZNDlfWFZ4d1VjYV9hUjh3V2NOWC1abnhWWFo1emlyclhFVTQzeWNTUXYzUDQxdTF0eE0yeUdCZ3JkSDY2RFZRdGlsa1pwblV3TmNrTThJNW9FQTZHbU1PTjhralhKY196dm5HZHN1dXZJ?oc=5",
@@ -1126,13 +1133,6 @@
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMnVBS1VVbTczSnlheWl1bHRXR3JtU0VLTlVZb1U1RFBSNHJCdXNDNFJ4SHBoUUlkUHVOMnRiY2tfUTl2ZXpqTFM1TzFKVFhRLUwxZmpQMjRMMkFXVGFpbktlaXJIOWJFb3lITjhTTWdPdnJtXzV5ZzR3ZExHT2RqNmVXNUF3VnNhTGtHZ1lIeC1QMW9sLVdqUExmTWp2ZjFQdkdnQWhKalVrUdIBrwFBVV95cUxNVnVmOS1IYk01X1RRb2dwakxnbHBFNldtSDMtUm9xQkNtYnBMMnFOYW9fLWpWRERCNlpmYmdVUnhsdzljLWVjZ215RFJtTTdJd01tTWJUMXh3dHBsVHltVEF0RFViZ3ZhM1VIaVhlM3FSQzczTERsWU11ak9tSWxyTHQwR0w4RnhjTFJPaktYRTQwbGp3OHYwWXdFYWVFaFd3czdJU3lnZ2JlOWpDeHY0?oc=5",
    "date": "2026-12-23T14:05:00.000Z",
-   "transfer": false
-  },
-  {
-   "title": "ФК \"Рубин\": информация о футбольном клубе, состав, видео, расписание и результаты игр",
-   "source": "Soccer365",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oSlJWeDItdFdFcG0tQTZYY3AxbWtqbXhNRVQyR3NQT1BWcTlhalNCZlRFNzdMejFyY1BKMGxtdTJ3STAxVWc?oc=5",
-   "date": "2026-12-23T13:27:09.000Z",
    "transfer": false
   },
   {
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-24T14:30:35.379Z",
+ "updated": "2026-12-24T15:25:05.960Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
@@ -1449,11 +1449,11 @@
  ],
  "wdcache": {
   "Konstantin Nizhegorodov": {
-   "checked": "2026-12-17T15:22:33.805Z",
+   "checked": "2026-12-24T15:24:17.752Z",
    "ru": "Константин Нижегородов"
   },
   "Maksim Ignatyev": {
-   "checked": "2026-12-17T15:22:35.608Z",
+   "checked": "2026-12-24T15:24:19.443Z",
    "ru": "Максим Игнатьев"
   },
   "Bogdan Jocic": {
@@ -1469,7 +1469,7 @@
    "ru": "Эдди Сальседо"
   },
   "Daniil Motorin": {
-   "checked": "2026-12-17T15:23:07.531Z",
+   "checked": "2026-12-24T15:25:05.960Z",
    "ru": "Даниил Моторин"
   },
   "Nikita Lobov": {
