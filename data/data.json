@@ -1185,13 +1185,6 @@
    "transfer": false
   },
   {
-   "title": "Трансферные планы «Рубина»: удержали Ставера, нацелились на Агаларова и Мусаева",
-   "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kS3lmTy1WTzNVRkdhTnpXVXV0RExQeFo4U1llR1l0YzA1Nk5HajNuX01odkR3bktMR2Z5Y2h5QmN4V0RUbmhTa2JhT2k5WXEyUG00Q2hLRDFUdVZna2w3OGIxcXo?oc=5",
-   "date": "2026-12-22T04:25:00.000Z",
-   "transfer": true
-  },
-  {
    "title": "Гурцкая: у Бердыева не получится в «Локо», вспомните его провалы с «Рубином» и «Сочи»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUtrQ2JUR2wwMkxnaHlfY1VNNUNxeXlDU0FmUE9RWUFjWUlzcGc1dzZXekExa0VOamJ0ZFRLaHJjOHRWZGdMVzF5eDAyc1h1anB2bzVpRDF2MEVDU1I1d0FZeFpvdkVtTlZBbUg1Y0VQc0RfZEUwY0tXRUh2MkFiZXdVb1l5ZzY3RW4tT0JBSmlMSEpGTUxZeFV6b193eXE3dTdiaTdRcXM5Zm1rRkNOM0RabzllejA2LXI3dg?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNnJfOEdteE1MT1AzWlpxbkhkZzlJbTBNLXB1U1V1UktLOUktNFBYWTFvdXRzTzRGTjlNUkY4VUhwSjExV1VIYTJFakJ5VVV1ZDJJ0gFTQVVfeXFMUG82cl84R214TUxPUDNaWnFuSGRnOUltME0tcHVTVXVSS0s5SS00UFhZMW91dHNPNEZOOU1SRjhVSHBKMTFXVUhhMkVqQnlVVXVkMkk?oc=5",
    "date": "2026-12-18T16:57:35.000Z",
    "transfer": true
+  },
+  {
+   "title": "Безруков выбрал Бали, а Рожков Мальдивы: как футболисты «Рубина» проводят отпуск",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDdEOFhhMUk2ZEowTS0zVk5VM2ZlM3VqTnpvMGtmdVZfSWFLOGp2LU1PT2dLUmttVG5Mc1NteUZoa3c0VUJIYXFkZ2s1WDkzNVBqQTVTelpFNUFEa19JbF9lMV9DSHJhZmtzSUt4dzFiTmkwVjJ2S3ZwRnFhYkxuaXkweGVtczZQbGRPMGJOQmFaaDBEaTZ4Nk5uRXF1TllYV0tnWWVSd1J4dm5rZUhZZWVLRmVIZ29wVkk4UGVwb9IBxAFBVV95cUxNekRTVlpQU3NWNEFOaDRGcjVhajFmS0diVHBqVUw4TlVZU0Q4S3UyVHFNV0dFX0lNZ1B6cTJ3ZC1UclZvNXJfcnpCd3NDVU8yNC1oQkJORy1FSXAxNzNhaC1VOF92TzlORnQxc1JLUnFrYTJqVmVDTU0xOXNZTEhNUFlmbGhiY0RKVWk2WXdLeTU2MVd5b0NkT1VydGZwb3dEa3lHQVdMSzBsNjhZSTR4UzVUVk1fUFd5SVdyb3hMeHJOc3o5?oc=5",
+   "date": "2026-12-18T15:00:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-24T01:45:12.673Z",
+ "updated": "2026-12-24T02:32:20.280Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
