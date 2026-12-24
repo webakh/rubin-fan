@@ -1178,9 +1178,16 @@
    "transfer": false
   },
   {
+   "title": "«Рубин» удержал Ставера и нацелился на Агаларова и Мусаева. Какие планы у клуба на зиму?",
+   "source": "БО Спорт",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBVDNPbFkyUkRyLWNMUlZfSzBTOUdOTkItYU9ramRWaDktVnFYYWQ3VG4xdFlBRkUyS1pFY3ZsQWRLQWRCenREVFVKd0JUbnlnWlhaU3h6SHFmczA?oc=5",
+   "date": "2026-12-22T05:11:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Трансферные планы «Рубина»: удержали Ставера, нацелились на Агаларова и Мусаева",
    "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9veFB2Wm82Z3VxZll4Wk4ySFQ3VktycWVocEtXcVJIeWNTUm04aUdjS3RkMzNEOE94blNsdU1uSWVLa1J2V09sQW9XZDI2cjNLMFl2bnMzbWLSAVNBVV95cUxPNDk3bkdtYUs0b3BnenZqLThFbG1iTG8teDREVzJVSWhHVEZuMEl5MnNfNkhfSEphWEQ4MXFJQTZWUXgtejlqSldZR044RnVvMkdGMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kS3lmTy1WTzNVRkdhTnpXVXV0RExQeFo4U1llR1l0YzA1Nk5HajNuX01odkR3bktMR2Z5Y2h5QmN4V0RUbmhTa2JhT2k5WXEyUG00Q2hLRDFUdVZna2w3OGIxcXo?oc=5",
    "date": "2026-12-22T04:25:00.000Z",
    "transfer": true
   },
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRTAwV3hzNUNBdWRrd0h2bFRPQ0w0Wlg5UW82UENCMWZGZEt6d3JnSzU5ck12a0VEYVdMM1FTVFp1WktDMzVQVGY3eHJQVTlRdG5sM1pDdklZLTl5OU9McHpHZ2cxSDczcDFTU3V5X3hRZzdfUmlCWGZmMDIxZmticXZ4eko4OEFZOUZ2a1psNE8?oc=5",
    "date": "2026-12-18T12:15:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» продлил контракт со Ставером до 2030 года",
-   "source": "БО Спорт",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxcGNmX2tFdmhReU0wX2FHTi14ZWZVeTNURGJLX0ZkOWo3MU5mUHZNVFZZWTMzVW5MVTQ0c2M2dThLXzcweExmVGozam9FbUZxc291ekdSSQ?oc=5",
-   "date": "2026-12-18T06:00:00.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-23T23:22:43.264Z",
+ "updated": "2026-12-24T00:39:26.177Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
