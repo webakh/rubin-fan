@@ -1185,13 +1185,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» — «Оренбург» — 0:1. Ценов открыл счет на 49‑й минуте матча РПЛ. Видео",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSW5TczZTRFI3bFBlUFhHVEpPTWxNa1owd3BWVm5BQ2o4ZVhzRkxScXIwSUhiZzEyOFdmTVNNRndwOFJnLV91N2ROS01NMlhTdXJfbm9kaGpwdlh0Y3RhbWJmc000amxZVzFBd3V4cy1CdktwMkFMS3NhS29EUTJPRFBNS05uN0lBVGJEQnZsODJRTWZPUWlTUW1JYUJ0QjM2QWdOUGF3cEhEVEh2?oc=5",
-   "date": "2026-12-23T06:29:59.000Z",
-   "transfer": false
-  },
-  {
    "title": "Дубль Дамьянович принес ЦСКА победу над «Рубином» в матче женской Суперлиги",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenNlYTNVcmRYZGt6dF9MWVVpemthcDhkZnU2aTd2ckhMdU9oWlNRRHZic3BuMVdVenJrUVN2Y0VQdUdxcjUtaDRJVmFKcFlDY1JNbm9pR1FmNUZNY1lMRGhxdXRGRDNvRWRMV1BDUFV5aTdNdmxib1dQVGlwVVc2bmRaMXRKSVd1aFYyNGZfNGNDdmNJa19maGRDYTNVQlRSZ1pHM3JzZ0t4azJkMkxUZ2d0aFRkdFZqTTdYUWFJMXhCWGxkVk41cmIzbks?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVJUaEM5WDJpZ2YyaHFPX2RkSkpPLVN0aE1taUN4d0hWYzZ6T1lzQ1VDZUZoRFZqbnB4UlBOMDJackNZMFB2enNjakF1M0loelR4LTl5M3h5WWkxSDBwS01UeURnaFo4YnhnVERfeXhGMGNDYmdIY3pTdWMzeEZ5b3hsMmI3bGQ2SWRWS2JVc05qWmJXcEZYaTVYOXZUMlN5Z0F3YzUyNTRMQWlIeUY2VG0wOGlxUUNTNmhaQ21PYjB5MEtMU2V3azZPNnZyM09JYkNpZEtjcERDSGVOakdQSlZsZEhWdXVC0gFMQVVfeXFMT0ctcFZLQjFjeWpMMVV6R09BdzczV1FHUkZNVnlKa3lWRURXVkZPWG5mZlFCNDhKR1AySW1iTjdxUm96SUtxaU9udUNoTg?oc=5",
    "date": "2026-12-18T23:00:00.000Z",
    "transfer": true
+  },
+  {
+   "title": "Инсайдер Карпов: форвард махачкалинского «Динамо» Агаларов близок к переходу в «Рубин»",
+   "source": "БИЗНЕС Online — Новости Казани",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laGpiSUdtQy05ZERuN0FSa0N1XzJsQ01Ia1I3d3JlLXU1cEJQRWdIdFVINHdEblF6MGFtOG1qQ0Zib09SS3FmdUZ6clRYWmV2djliTtIBU0FVX3lxTFA5QU9aejZYMFZmM0lpWUk0OFZnMW1TeVdVNndTSTE5NG1BU1BDYXE2Zkp6RXJ4eEVQTjFQbjM1MmZtWWMwX1dWcWZOUEh2Y2JMRTJR?oc=5",
+   "date": "2026-12-18T20:54:00.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T21:25:07.581Z",
+ "updated": "2026-12-25T21:58:18.528Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
