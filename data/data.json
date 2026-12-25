@@ -1234,13 +1234,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» нацелился на покупку игрока из Первой лиги",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUN6UGxFeGJrVGgyLWxNb1FSY21uYnF5WDR6aUJGYUh2SWxZSVRhazZVYllaRGQzeWkwV3p6ZWtwYXVETXNSSHY3ZENQYklGM3hxUGlRRWVFVldQNndicXRGWTg3Vm5SU3p3UnVUbW10OTljNmd0clJSS1NwcEEtaUJSTjhwWlVONWfSAUxBVV95cUxPYjVORThpbUlnalJFeXFqcDQxWnJEN2xJS3ZETGJJaUc4VmlMR3pVdmx5QW5DUzg2S3NhcmtUSmxpdUpfcm9FR1VVRXlX?oc=5",
-   "date": "2026-12-20T15:34:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "В «Динамо» Мх прокомментировали слухи о возможном переходе Агаларова в «Рубин»",
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUxTLXU5bVYwLXVvZHZwYWkwc21obW5XS0M4UWtLWFlyVkVjTnBkUUF0UkRmTS1lOTQzM0ZFTjZjRnJiY2NEUlpxdEU2NlJNeHozV2Z3aDVnNXVCeUd5TWZaVlBJSlZWVTFTZndKcjAwTDc3NklJMU40OWJYQ25KdDAwcVlUMGpFZ1RmQ3FibktIM1BfdUtmTmNQZmdwalZkS3BEUGxGN20zZmxXZTdCMU5zQm5RWWRaQ1JEUkxTOEZ6b19IV0FF?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
    "date": "2026-12-18T17:20:51.000Z",
    "transfer": true
+  },
+  {
+   "title": "«Рубин» продлил контракт с вратарем Ставером до лета 2030 года",
+   "source": "Sportbox",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaFpjT0lJSHdCNmJVeFBnT3ptM1VISDI3OVgtOG15RXFUeTVGbkZYUjFhTFhNcEVMMHg1Ym55R1VfQmM5aHVKVnUzdUxPelNXbkF0eHB0aW00MEplUnFwY3g0WkY4QkRqX19wckFuQ0tZQ1pNUlpYeGQ5YV9EdUx4UHhjZDdaLUNXZDJ5aTBXaDNBai1MQmRZOV96ekRRejJfVkFlRV9QYXdscGg2RkQ1dTBqVmJDU0xsTDFfWnpUUkx4UWt1b2EtT0RESWZIUTdYN08zT25yOTRJaUxM?oc=5",
+   "date": "2026-12-18T17:03:42.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T06:16:14.865Z",
+ "updated": "2026-12-25T08:25:49.975Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
