@@ -1115,10 +1115,17 @@
  },
  "news": [
   {
+   "title": "Александр Гусев: «Работа Марата Сафиуллина в «Рубине» — настоящий подвиг»",
+   "source": "Реальное время",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFgtNHVNSGJnbEFod0w2b1UxZjFRMVVXaXJXblRIQzRDZGpKdHVHN3Y4NVVPaTZEczhkVlMyU1pkT1ZUb0gwRm9VNkF3NlBCblZYY0pNRE4tV3BlcUxxbXZObGlQQk5LTmM1SGd2bnMyMldadWZ1eWsyUmV0SG5tYjlTWnlnTWtOamJ4ZDgtaFk4UjA4VGJPSlhEQ0dNV21IbE1GSGdKamFnR1pGRDBz?oc=5",
+   "date": "2026-12-25T09:10:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "ФК \"Рубин\": информация о футбольном клубе, состав, видео, расписание и результаты игр",
    "source": "Soccer365",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oSlJWeDItdFdFcG0tQTZYY3AxbWtqbXhNRVQyR3NQT1BWcTlhalNCZlRFNzdMejFyY1BKMGxtdTJ3STAxVWc?oc=5",
-   "date": "2026-12-25T08:30:35.000Z",
+   "date": "2026-12-24T07:47:49.000Z",
    "transfer": false
   },
   {
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
    "date": "2026-12-18T17:20:51.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» продлил контракт с вратарем Ставером до лета 2030 года",
-   "source": "Sportbox",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaFpjT0lJSHdCNmJVeFBnT3ptM1VISDI3OVgtOG15RXFUeTVGbkZYUjFhTFhNcEVMMHg1Ym55R1VfQmM5aHVKVnUzdUxPelNXbkF0eHB0aW00MEplUnFwY3g0WkY4QkRqX19wckFuQ0tZQ1pNUlpYeGQ5YV9EdUx4UHhjZDdaLUNXZDJ5aTBXaDNBai1MQmRZOV96ekRRejJfVkFlRV9QYXdscGg2RkQ1dTBqVmJDU0xsTDFfWnpUUkx4UWt1b2EtT0RESWZIUTdYN08zT25yOTRJaUxM?oc=5",
-   "date": "2026-12-18T17:03:42.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T09:11:55.811Z",
+ "updated": "2026-12-25T09:58:37.958Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
