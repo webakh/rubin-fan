@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "«Рубин» вошёл в число самых проверяемых клубов РПЛ в ноябре",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1RuM25SUWdCWHY4UldtcVRKbkNxYWRJVWlXM1ZQNE5jeHR3ZkZraDhEZlJsa2ZHOWx0d2ZMM3l6Z055VTZOWV9Db3Rja2sxbjRmbnhYcmJPbVJwdkFOQTY2QUZlMDAtbEV6R0N5NHJZSTF4LXFGSjA3b1BObmV1SkQ0TkR3X3ZDcXg3NUdkcTJONXp0dkFzdmlVUXk3aHZCLVg5d3VLWXXSAa4BQVVfeXFMTlR1emtNVFZpMUJMd042VmpENGI1TlBlMWRPcE15SFdpcU9pcmpXTEhsZ2NQNm1qdHE2VExjdDYzeTVIR1hnWHBuVGhRLUE1RmFkbVNUVllEdEZtVUhqMFVNVjZJOGtBN1g0MFpVMEtsSjJBRWR6ZE9DaWx2bFRGSF9pR3JucHlnZjBJTGIyTGtjbGxkdEFPV0pYcnpVQS1CaTZGWjNiUVdlREhwSndn?oc=5",
+   "date": "2026-12-25T10:51:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Александр Гусев: «Работа Марата Сафиуллина в «Рубине» — настоящий подвиг»",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFgtNHVNSGJnbEFod0w2b1UxZjFRMVVXaXJXblRIQzRDZGpKdHVHN3Y4NVVPaTZEczhkVlMyU1pkT1ZUb0gwRm9VNkF3NlBCblZYY0pNRE4tV3BlcUxxbXZObGlQQk5LTmM1SGd2bnMyMldadWZ1eWsyUmV0SG5tYjlTWnlnTWtOamJ4ZDgtaFk4UjA4VGJPSlhEQ0dNV21IbE1GSGdKamFnR1pGRDBz?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3VYS2U3UHFHOU44YkE4cDIxSVRwZVNUNHNNcHktb1ZuQ2hSNzEzRy12UjZ0UEdVSFJNd3JSdVVxeGhYRm1EVkZDSFFrcEd2enBBWFEyXzczMlp4Vk1oTmdHbFJFN2N2bzlGbi1qbDY4SGJPVGNFVW9PVFFHLU51WTYwMno4eHlpbXRMX0JPdmtuYzBvSEI3NnVUcm1uSzQ2NVZNedIBqgFBVV95cUxPMjV2TlhEbGRTRk1wZDJteHlGUUFNZVZEcHdLTHhxNjY1Ymo1Z3JKVUdnTEFPaVZXYUR3RzJKM0dVU3hlLVNwN2x6blc1em9MTjI4bFo0VE1Sa1Z6Qmg1amdsWXNCdFZScXlraVNjbEx2YWVaWXNfZENCNWJFdWk5RzFRTkZ5RzNuN09oNXBydDhXcWs5bXpwSnRSOXdpVHd1VkdHcHFuUTNfUQ?oc=5",
    "date": "2026-12-18T17:36:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "«Локомотив» и «Рубин» заинтересованы в трансфере форварда ЦСКА Мусаева",
-   "source": "Спорт Mail",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
-   "date": "2026-12-18T17:20:51.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T10:39:37.119Z",
+ "updated": "2026-12-25T11:20:45.081Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
