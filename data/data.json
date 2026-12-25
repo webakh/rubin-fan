@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "«Панатинаикос» проявляет интерес к бывшему игроку «Рубина» — Sportske Novosti",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHZ3b0ZWUHk2aWxaSkpjZ3N0YklsRXI2RUtTVWVMdGZxUGc1eUJlSnljY2NEaUlGMnB1Vzc4eHNhQUhDVVJ1QVowdEFyV2xpWS16aFJWdWR1Z1FhRENnb1ZiWi0wNEM0S1J5azRSeFluNUtCbV9rQndxLTJNcDQ0V3hua2EteGRFUHFCSmk2V0xVX3RhN2VxLXZldmVJYjNkMDdwYV9DZy1JV3VCdEhYMVplcGlGZWhJdkNldXU4US1sUjdERUE?oc=5",
+   "date": "2026-12-25T19:45:36.000Z",
+   "transfer": false
+  },
+  {
    "title": "Сафиуллин рассказал о сорвавшемся переходе Олейникова в «Рубин»",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSU1aZTd1RFJMVWJOOHg2THAyVE9WekhLcDRZdHhwSUFJTWNkckp6NmNrNk1UNGgwbUt1cC1HeUhUNGswRXBlWGk0eExDM2lpWkw1aTVScDV6RkVxelNRQ05aVGdVOWFFQ0RCdG9GQUxXd3ZNc3JMWTFvZWZHMzdGRHd0dnZtOXhyWTlXN01OSXV6M1lCWWMwRThyRkw3dUdrWFNiR2stY9IBrAFBVV95cUxNZFJKNER3TDJBV2N2bkRIa0NoNENVYWkyY0dmeHVtV3VRd1hzRzZWb3NVTWxFMnhoVXMxQ0lSZ1IybzA5QVVkUE5NdFhOQUJkbmlmVEZ0VkRvWlFRaDFXcVhSQ2FpRGxQYkZkMGswUmZUVlhFcExPVEtvU1hFY0g2ekd1WlVXMm1CX19WN0ZtRlNHVEM4V3ZTVGRrSTB6S0ltTnN0QnFOeHd3U2to?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laGpiSUdtQy05ZERuN0FSa0N1XzJsQ01Ia1I3d3JlLXU1cEJQRWdIdFVINHdEblF6MGFtOG1qQ0Zib09SS3FmdUZ6clRYWmV2djliTtIBU0FVX3lxTFA5QU9aejZYMFZmM0lpWUk0OFZnMW1TeVdVNndTSTE5NG1BU1BDYXE2Zkp6RXJ4eEVQTjFQbjM1MmZtWWMwX1dWcWZOUEh2Y2JMRTJR?oc=5",
    "date": "2026-12-18T20:54:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» близок к подписанию одного из лучших бомбардиров РПЛ",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmR0WGNCMF9YallQOTM0ajdjRzBfYWo4YmZ4UDExaklOTndqc01oTGZHSnhfZ0hlRHNJeG5nOE5KWmJyakNaWGhfRXc4ZGpqV2E5cG9TRjcyRm5nUUlyeXAyTEZjTDFqZmN2Q0ZfeWVGMU1fUS1xQkhjcjJhbVpyRzFuZ2tCUW9zTVVaQmtFTzlBT0VuUml4SVZrYVhxU2x6T2dsbtIBqgFBVV95cUxQLTF6cVNYTU1lYngzc19fSDhINTMxS0JqNDhMaURDM0Fwa1J4V0c3UmRtMWhmNUFBOGFEMkFzSlB6UGFhX0Q5TFFDZElJeTRDUkZyaUQ0NnJCN2tCQXdFTHdCU1E0UEtIdGlXN0V6UDNGV2diVjFfOUE5dTYyRVNlb0w0LTQyR1lEZkF2aEs1eGFYLU81ZXo5RHJZcFZXVGNPclpZOXJwODdxdw?oc=5",
-   "date": "2026-12-18T20:42:14.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T19:39:30.511Z",
+ "updated": "2026-12-25T20:16:13.103Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
