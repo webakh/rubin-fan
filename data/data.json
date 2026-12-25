@@ -1215,7 +1215,7 @@
   {
    "title": "Трансферные планы «Рубина»: удержали Ставера, нацелились на Агаларова и Мусаева",
    "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kS3lmTy1WTzNVRkdhTnpXVXV0RExQeFo4U1llR1l0YzA1Nk5HajNuX01odkR3bktMR2Z5Y2h5QmN4V0RUbmhTa2JhT2k5WXEyUG00Q2hLRDFUdVZna2w3OGIxcXo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kS3lmTy1WTzNVRkdhTnpXVXV0RExQeFo4U1llR1l0YzA1Nk5HajNuX01odkR3bktMR2Z5Y2h5QmN4V0RUbmhTa2JhT2k5WXEyUG00Q2hLRDFUdVZna2w3OGIxcXrSAVNBVV95cUxPNDk3bkdtYUs0b3BnenZqLThFbG1iTG8teDREVzJVSWhHVEZuMEl5MnNfNkhfSEphWEQ4MXFJQTZWUXgtejlqSldZR044RnVvMkdGMA?oc=5",
    "date": "2026-12-22T04:25:00.000Z",
    "transfer": true
   },
@@ -1283,13 +1283,6 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» определился с первым новичком",
-   "source": "Football24.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmM2eWVkeWNrblVFNE9neUJtRkJVV1J1RVlsMXV1QmV1ZFNWN3NkT2g4RWgzSHpDSURXLTl0WThJSkF4RDNrS2VwM2pqWmZ6eDdqTzJ4UUNsekRGTVBtZDVKU012Z0s2S2h0cl85MXo4QldvV2NhNGJmSEF6SzJJeEhXRHFMaDZBTHp0c0t1eGZmQjgwT0Eydll5d2ktR1ZIWmVGeXdVTmw?oc=5",
-   "date": "2026-12-18T21:14:31.000Z",
-   "transfer": false
-  },
-  {
    "title": "Инсайдер Карпов: форвард махачкалинского «Динамо» Агаларов близок к переходу в «Рубин»",
    "source": "БИЗНЕС Online — Новости Казани",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laGpiSUdtQy05ZERuN0FSa0N1XzJsQ01Ia1I3d3JlLXU1cEJQRWdIdFVINHdEblF6MGFtOG1qQ0Zib09SS3FmdUZ6clRYWmV2djliTtIBU0FVX3lxTFA5QU9aejZYMFZmM0lpWUk0OFZnMW1TeVdVNndTSTE5NG1BU1BDYXE2Zkp6RXJ4eEVQTjFQbjM1MmZtWWMwX1dWcWZOUEh2Y2JMRTJR?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3VYS2U3UHFHOU44YkE4cDIxSVRwZVNUNHNNcHktb1ZuQ2hSNzEzRy12UjZ0UEdVSFJNd3JSdVVxeGhYRm1EVkZDSFFrcEd2enBBWFEyXzczMlp4Vk1oTmdHbFJFN2N2bzlGbi1qbDY4SGJPVGNFVW9PVFFHLU51WTYwMno4eHlpbXRMX0JPdmtuYzBvSEI3NnVUcm1uSzQ2NVZNedIBqgFBVV95cUxPMjV2TlhEbGRTRk1wZDJteHlGUUFNZVZEcHdLTHhxNjY1Ymo1Z3JKVUdnTEFPaVZXYUR3RzJKM0dVU3hlLVNwN2x6blc1em9MTjI4bFo0VE1Sa1Z6Qmg1amdsWXNCdFZScXlraVNjbEx2YWVaWXNfZENCNWJFdWk5RzFRTkZ5RzNuN09oNXBydDhXcWs5bXpwSnRSOXdpVHd1VkdHcHFuUTNfUQ?oc=5",
    "date": "2026-12-18T17:36:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Локомотив» и «Рубин» заинтересованы в трансфере форварда ЦСКА Мусаева",
+   "source": "Спорт Mail",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ2hYRUJueU1oNU9FQXdYQmdmWV9LMkZ2UGIyd3Znbm1tbWlfaGdJMW5MVTJFNVJwc2tPQzY5SHlrWjJ1MTlfMnJBbVhmLUpDZU8wc1d4ZmJvcDdRRjBEX3dERWRTbjQ?oc=5",
+   "date": "2026-12-18T17:20:51.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T05:21:16.395Z",
+ "updated": "2026-12-25T06:16:14.865Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
