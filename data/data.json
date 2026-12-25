@@ -1171,13 +1171,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» — «Оренбург» — 0:1. Ценов открыл счет на 49‑й минуте матча РПЛ. Видео",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSW5TczZTRFI3bFBlUFhHVEpPTWxNa1owd3BWVm5BQ2o4ZVhzRkxScXIwSUhiZzEyOFdmTVNNRndwOFJnLV91N2ROS01NMlhTdXJfbm9kaGpwdlh0Y3RhbWJmc000amxZVzFBd3V4cy1CdktwMkFMS3NhS29EUTJPRFBNS05uN0lBVGJEQnZsODJRTWZPUWlTUW1JYUJ0QjM2QWdOUGF3cEhEVEh2?oc=5",
-   "date": "2026-12-23T06:29:59.000Z",
-   "transfer": false
-  },
-  {
    "title": "Дубль Дамьянович принес ЦСКА победу над «Рубином» в матче женской Суперлиги",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenNlYTNVcmRYZGt6dF9MWVVpemthcDhkZnU2aTd2ckhMdU9oWlNRRHZic3BuMVdVenJrUVN2Y0VQdUdxcjUtaDRJVmFKcFlDY1JNbm9pR1FmNUZNY1lMRGhxdXRGRDNvRWRMV1BDUFV5aTdNdmxib1dQVGlwVVc2bmRaMXRKSVd1aFYyNGZfNGNDdmNJa19maGRDYTNVQlRSZ1pHM3JzZ0t4azJkMkxUZ2d0aFRkdFZqTTdYUWFJMXhCWGxkVk41cmIzbks?oc=5",
@@ -1323,6 +1316,13 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmR0WGNCMF9YallQOTM0ajdjRzBfYWo4YmZ4UDExaklOTndqc01oTGZHSnhfZ0hlRHNJeG5nOE5KWmJyakNaWGhfRXc4ZGpqV2E5cG9TRjcyRm5nUUlyeXAyTEZjTDFqZmN2Q0ZfeWVGMU1fUS1xQkhjcjJhbVpyRzFuZ2tCUW9zTVVaQmtFTzlBT0VuUml4SVZrYVhxU2x6T2dsbtIBqgFBVV95cUxQLTF6cVNYTU1lYngzc19fSDhINTMxS0JqNDhMaURDM0Fwa1J4V0c3UmRtMWhmNUFBOGFEMkFzSlB6UGFhX0Q5TFFDZElJeTRDUkZyaUQ0NnJCN2tCQXdFTHdCU1E0UEtIdGlXN0V6UDNGV2diVjFfOUE5dTYyRVNlb0w0LTQyR1lEZkF2aEs1eGFYLU81ZXo5RHJZcFZXVGNPclpZOXJwODdxdw?oc=5",
    "date": "2026-12-18T20:42:14.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Локомотив» и «Рубин» претендуют на форварда ЦСКА Мусаева",
+   "source": "Первоисточник",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbG1xRGpLR0VfQ3dpVlBmWmFYNnRaOTZsVEViY2VBSGJGT3gza0hTbTdFRmFFei1CazFDSWctLVdPUXRNa0RaYnBHUF9DWGhzQ1hIZGFGaHlLeXlmV291cFg2VW9SOVIxZ3Z4RFlTdERJYkQ2OWRMdmV0SEtmNVhpeXF3QmxTSmZOOE9McGdKeHc4ZXhj?oc=5",
+   "date": "2026-12-18T20:32:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T17:04:50.899Z",
+ "updated": "2026-12-25T17:40:20.520Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
