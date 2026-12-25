@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Газизов прокомментировал интерес «Рубина» к Агаларову",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk5fVlZkNy15eEhpVDFpYjRpN19NX1ZrbTY2ZzBESjhsdXFGX0J2Z1hHc1hTTUw3OEJ4Z1E0Q0NBVGhfUWRhYWRmeV9xRGZXYWktUFVTa3dvZXB4Z0tjOWFlblpFRkRJUFdGbE5OQUhEcFZwb0VPVkVVT01YNFM2UTZBektseXNxQ0R2MzlzQ2c4b016RjY0OTJn0gGfAUFVX3lxTE1IYzEtOWFINGZLTTdtTFl5VDJLdnpjYWF3UTRaQUUtZ3ZtVnZJY0t0R19TbEFuZ1dncGwxdzJyTHEwR1c4VnpMY1V2Y3V4Zy12Mml6WFloQkQ1cHF6REctakJwdGFPNk0tZkQ4V05iWmVDZmhEa1dTSzNvclpNenM4b216bjZfelRPX2M5Sm1HQzNaZVBGMTY3VlM2aUpVNA?oc=5",
+   "date": "2026-12-25T11:48:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Рубин» вошёл в число самых проверяемых клубов РПЛ в ноябре",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1RuM25SUWdCWHY4UldtcVRKbkNxYWRJVWlXM1ZQNE5jeHR3ZkZraDhEZlJsa2ZHOWx0d2ZMM3l6Z055VTZOWV9Db3Rja2sxbjRmbnhYcmJPbVJwdkFOQTY2QUZlMDAtbEV6R0N5NHJZSTF4LXFGSjA3b1BObmV1SkQ0TkR3X3ZDcXg3NUdkcTJONXp0dkFzdmlVUXk3aHZCLVg5d3VLWXXSAa4BQVVfeXFMTlR1emtNVFZpMUJMd042VmpENGI1TlBlMWRPcE15SFdpcU9pcmpXTEhsZ2NQNm1qdHE2VExjdDYzeTVIR1hnWHBuVGhRLUE1RmFkbVNUVllEdEZtVUhqMFVNVjZJOGtBN1g0MFpVMEtsSjJBRWR6ZE9DaWx2bFRGSF9pR3JucHlnZjBJTGIyTGtjbGxkdEFPV0pYcnpVQS1CaTZGWjNiUVdlREhwSndn?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3hhQlh3eTZRekZGQklaalRtbmtuN0lKSTI0c2RIWDh1R2Q5SEpmZGVTa25XYWkzcE5VWEk3M3ByREI0SE1lSUhRNzJLeTdHaXY0b2NKUGdwM3dzMHNDM2EtOEUyWTZjV3BjMGFsS3VnSGdaM2ZmWHZndkRpZEdaN0Z4clNQY1V5V0NqamFNTnJGNDc1M0tkblg4dDNrY2FKaVF5TnpUaWlkV2tRWkxnMGJWT1BUQzFiMU9ybHhxdkxLQXViWEdyNg?oc=5",
    "date": "2026-12-18T19:49:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3VYS2U3UHFHOU44YkE4cDIxSVRwZVNUNHNNcHktb1ZuQ2hSNzEzRy12UjZ0UEdVSFJNd3JSdVVxeGhYRm1EVkZDSFFrcEd2enBBWFEyXzczMlp4Vk1oTmdHbFJFN2N2bzlGbi1qbDY4SGJPVGNFVW9PVFFHLU51WTYwMno4eHlpbXRMX0JPdmtuYzBvSEI3NnVUcm1uSzQ2NVZNedIBqgFBVV95cUxPMjV2TlhEbGRTRk1wZDJteHlGUUFNZVZEcHdLTHhxNjY1Ymo1Z3JKVUdnTEFPaVZXYUR3RzJKM0dVU3hlLVNwN2x6blc1em9MTjI4bFo0VE1Sa1Z6Qmg1amdsWXNCdFZScXlraVNjbEx2YWVaWXNfZENCNWJFdWk5RzFRTkZ5RzNuN09oNXBydDhXcWs5bXpwSnRSOXdpVHd1VkdHcHFuUTNfUQ?oc=5",
-   "date": "2026-12-18T17:36:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T11:20:45.081Z",
+ "updated": "2026-12-25T11:59:45.717Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
