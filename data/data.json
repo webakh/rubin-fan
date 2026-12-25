@@ -1290,13 +1290,6 @@
    "transfer": true
   },
   {
-   "title": "«Рубин» определился с первым новичком",
-   "source": "Football24.ru",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmM2eWVkeWNrblVFNE9neUJtRkJVV1J1RVlsMXV1QmV1ZFNWN3NkT2g4RWgzSHpDSURXLTl0WThJSkF4RDNrS2VwM2pqWmZ6eDdqTzJ4UUNsekRGTVBtZDVKU012Z0s2S2h0cl85MXo4QldvV2NhNGJmSEF6SzJJeEhXRHFMaDZBTHp0c0t1eGZmQjgwT0Eydll5d2ktR1ZIWmVGeXdVTmw?oc=5",
-   "date": "2026-12-18T21:14:31.000Z",
-   "transfer": false
-  },
-  {
    "title": "Инсайдер Карпов: форвард махачкалинского «Динамо» Агаларов близок к переходу в «Рубин»",
    "source": "БИЗНЕС Online — Новости Казани",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laGpiSUdtQy05ZERuN0FSa0N1XzJsQ01Ia1I3d3JlLXU1cEJQRWdIdFVINHdEblF6MGFtOG1qQ0Zib09SS3FmdUZ6clRYWmV2djliTtIBU0FVX3lxTFA5QU9aejZYMFZmM0lpWUk0OFZnMW1TeVdVNndTSTE5NG1BU1BDYXE2Zkp6RXJ4eEVQTjFQbjM1MmZtWWMwX1dWcWZOUEh2Y2JMRTJR?oc=5",
@@ -1316,6 +1309,13 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkNMMVF4WUg2RThlN3pPUDBRM05sck5fbk1NbHAtUGljWVAxc2lSaWxWREhxMFF0bGh6WXhxYllTS2FGVHNsbnU2RUd3UkRyUTRySVNrQlFiMXdadkpscm1RLUZMaDA5SEY5eG5yNTctaWRVbHhLdDhGOWVUWWpYaFdlSWpMRzg3Uzh30gFMQVVfeXFMTkRCOVYwWXowTWszMVlJRjF2d2R2WHdSNEVFSnVYWXRWVkJmS1lsU3VfWW9jTTZXUXo2Z1ExT2FGbk9nVGt0MUtYa1VNOQ?oc=5",
    "date": "2026-12-18T20:11:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
+   "source": "sport-express.net",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3hhQlh3eTZRekZGQklaalRtbmtuN0lKSTI0c2RIWDh1R2Q5SEpmZGVTa25XYWkzcE5VWEk3M3ByREI0SE1lSUhRNzJLeTdHaXY0b2NKUGdwM3dzMHNDM2EtOEUyWTZjV3BjMGFsS3VnSGdaM2ZmWHZndkRpZEdaN0Z4clNQY1V5V0NqamFNTnJGNDc1M0tkblg4dDNrY2FKaVF5TnpUaWlkV2tRWkxnMGJWT1BUQzFiMU9ybHhxdkxLQXViWEdyNg?oc=5",
+   "date": "2026-12-18T19:49:00.000Z",
+   "transfer": true
   },
   {
    "title": "«Рубин» и «Локомотив» претендуют на нападающего ЦСКА Мусаева",
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-25T01:55:23.184Z",
+ "updated": "2026-12-25T02:39:14.346Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
