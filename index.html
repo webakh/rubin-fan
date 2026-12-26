@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Рубин • Независимый фан-сайт</title>
+<link rel="icon" href="assets/logos/3851.png">
 <meta name="description" content="Независимый фан-сайт ФК «Рубин»: матчи, таблица РПЛ, состав и новости с автообновлением.">
 <style>
 :root{--bg:#f6f3f3;--card:#fff;--ink:#17090c;--mut:#6d5a5e;--line:#e6dcde;--red:#9b1b30;--red2:#c8283f;--nav:#fffffff2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -69,13 +70,14 @@ a.card{color:inherit;text-decoration:none;display:block}
 .goals{margin-top:10px;font-size:14px;opacity:.9}
 .cr{font-size:10px;color:var(--mut);margin-top:6px;line-height:1.3}.cr a{color:inherit}
 .ini{width:58%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:clamp(22px,4vw,38px);letter-spacing:1px}
+.lgm{width:42px;height:42px;object-fit:contain;background:#fff;border-radius:50%;padding:2px;box-shadow:0 0 0 1px var(--line)}
 .empty{color:var(--mut);padding:20px;text-align:center;grid-column:1/-1}
 </style>
 </head>
 <body>
 <div class="disc">Независимый фан-сайт. Не связан с ФК «Рубин» и не является официальным ресурсом клуба.</div>
 <header><div class="w"><nav>
-<div class="logo"><i>Р</i>РУБИН • ФАНАТЫ</div>
+<div class="logo"><img class="lgm" src="assets/logos/3851.png" alt="Рубин" onerror="this.outerHTML='<i>Р</i>'">РУБИН • ФАНАТЫ</div>
 <a href="#matches">Матчи</a><a href="#tables">Таблица</a><a href="#news">Новости</a><a href="#squad">Состав</a><a href="#fans">Фан-зона</a>
 <button class="tb" id="theme" aria-label="Сменить тему">◐</button>
 </nav></div></header>
