@@ -1158,6 +1158,13 @@
    "transfer": false
   },
   {
+   "title": "Футболист «Ростова» Мелехин: «Сулейманов заслужил свой гол в матче с «Рубином»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3haYWY0Tll4WVJiaTVuMjAxcEVlMl9SZ25DUzVVT3l4MnFmTll2WEZZRklLaFpIMlZ1MFBkT0FRb25yNVhTRFN2Vnc1Rzk1X0hKbzNPLThoeE14eFdQRTNuWjdFb1VkT0tFQVlFcHNJOVN4OW43OWJiNkswS2RNdEFzaExnZDBZRXk4QUd1RU04OXZJMWtVc2lFRHByWkNRa3ZYeEUzS1IyS3FKRVhTMjV6dzRTNHZMNFFRUVFmei1vdw?oc=5",
+   "date": "2026-12-26T11:56:06.000Z",
+   "transfer": false
+  },
+  {
    "title": "Спортдиректор «Рубина»: «Олейников прибыл в Казань в расположение клуба, чтобы завершить переход»",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONHdPS1RwMm1zWC0xcUp2dWZJMlhjVXhOMTVYMzhYWndycVRDR1AzWVZVX19oU3VBQ0h0VjhSaXFpcXU2d2hKTVpHQzA0blR4SGZ0NkJDcHZob09hazB0aFVDakR6N0dZNHMwRTBLZVhjLXk1SU44M3ZFbkJ4SGVNMlBsZ3pZc1NKR20zSXlMU1RDSUw0cTlQYVRJYTdLSHR3Q2JYMnBNaE16ME9hb2N3UVE4YVBMVXVhUFJvTU16VEtsRURuWDh2WER5SWlzdzcwalBPeTUtSWVERm8?oc=5",
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kS3lmTy1WTzNVRkdhTnpXVXV0RExQeFo4U1llR1l0YzA1Nk5HajNuX01odkR3bktMR2Z5Y2h5QmN4V0RUbmhTa2JhT2k5WXEyUG00Q2hLRDFUdVZna2w3OGIxcXrSAVNBVV95cUxPNDk3bkdtYUs0b3BnenZqLThFbG1iTG8teDREVzJVSWhHVEZuMEl5MnNfNkhfSEphWEQ4MXFJQTZWUXgtejlqSldZR044RnVvMkdGMA?oc=5",
    "date": "2026-12-22T04:25:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "Гурцкая: у Бердыева не получится в «Локо», вспомните его провалы с «Рубином» и «Сочи»",
-   "source": "Советский спорт",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUtrQ2JUR2wwMkxnaHlfY1VNNUNxeXlDU0FmUE9RWUFjWUlzcGc1dzZXekExa0VOamJ0ZFRLaHJjOHRWZGdMVzF5eDAyc1h1anB2bzVpRDF2MEVDU1I1d0FZeFpvdkVtTlZBbUg1Y0VQc0RfZEUwY0tXRUh2MkFiZXdVb1l5ZzY3RW4tT0JBSmlMSEpGTUxZeFV6b193eXE3dTdiaTdRcXM5Zm1rRkNOM0RabzllejA2LXI3dg?oc=5",
-   "date": "2026-12-21T17:15:38.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-26T15:29:06.555Z",
+ "updated": "2026-12-26T16:29:20.500Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
