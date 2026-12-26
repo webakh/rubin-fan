@@ -9,7 +9,7 @@
    "rank": 1,
    "id": "596",
    "team": "Динамо",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+   "logo": "assets/logos/596.png",
    "p": 17,
    "w": 11,
    "d": 3,
@@ -18,13 +18,14 @@
    "ga": 15,
    "gd": 12,
    "pts": 36,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png"
   },
   {
    "rank": 2,
    "id": "2533",
    "team": "Зенит",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
+   "logo": "assets/logos/2533.png",
    "p": 17,
    "w": 11,
    "d": 2,
@@ -33,13 +34,14 @@
    "ga": 20,
    "gd": 18,
    "pts": 35,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png"
   },
   {
    "rank": 3,
    "id": "11336",
    "team": "Краснодар",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
+   "logo": "assets/logos/11336.png",
    "p": 17,
    "w": 8,
    "d": 7,
@@ -48,13 +50,14 @@
    "ga": 20,
    "gd": 8,
    "pts": 31,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png"
   },
   {
    "rank": 4,
    "id": "1941",
    "team": "Спартак",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+   "logo": "assets/logos/1941.png",
    "p": 17,
    "w": 9,
    "d": 4,
@@ -63,13 +66,14 @@
    "ga": 15,
    "gd": 14,
    "pts": 31,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png"
   },
   {
    "rank": 5,
    "id": "1963",
    "team": "ЦСКА",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
+   "logo": "assets/logos/1963.png",
    "p": 17,
    "w": 7,
    "d": 5,
@@ -78,13 +82,14 @@
    "ga": 29,
    "gd": -1,
    "pts": 26,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png"
   },
   {
    "rank": 6,
    "id": "3851",
    "team": "Рубин",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+   "logo": "assets/logos/3851.png",
    "p": 17,
    "w": 6,
    "d": 6,
@@ -93,13 +98,14 @@
    "ga": 20,
    "gd": 0,
    "pts": 24,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png"
   },
   {
    "rank": 7,
    "id": "21949",
    "team": "Балтика",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
+   "logo": "assets/logos/21949.png",
    "p": 17,
    "w": 6,
    "d": 6,
@@ -108,13 +114,14 @@
    "ga": 16,
    "gd": 5,
    "pts": 24,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png"
   },
   {
    "rank": 8,
    "id": "3852",
    "team": "Ростов",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
+   "logo": "assets/logos/3852.png",
    "p": 17,
    "w": 6,
    "d": 6,
@@ -123,13 +130,14 @@
    "ga": 22,
    "gd": 2,
    "pts": 24,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png"
   },
   {
    "rank": 9,
    "id": "3850",
    "team": "Крылья Советов",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+   "logo": "assets/logos/3850.png",
    "p": 17,
    "w": 5,
    "d": 7,
@@ -138,13 +146,14 @@
    "ga": 24,
    "gd": -3,
    "pts": 22,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png"
   },
   {
    "rank": 10,
    "id": "442",
    "team": "Локомотив",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
+   "logo": "assets/logos/442.png",
    "p": 17,
    "w": 4,
    "d": 6,
@@ -153,13 +162,14 @@
    "ga": 24,
    "gd": -3,
    "pts": 18,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png"
   },
   {
    "rank": 11,
    "id": "18285",
    "team": "Оренбург",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+   "logo": "assets/logos/18285.png",
    "p": 17,
    "w": 3,
    "d": 9,
@@ -168,13 +178,14 @@
    "ga": 19,
    "gd": -3,
    "pts": 18,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png"
   },
   {
    "rank": 12,
    "id": "2991",
    "team": "Ахмат",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
+   "logo": "assets/logos/2991.png",
    "p": 17,
    "w": 4,
    "d": 6,
@@ -183,13 +194,14 @@
    "ga": 23,
    "gd": -3,
    "pts": 18,
-   "note": "Relegation playoffs"
+   "note": "Relegation playoffs",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png"
   },
   {
    "rank": 13,
    "id": "21927",
    "team": "Родина",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+   "logo": "assets/logos/21927.png",
    "p": 17,
    "w": 5,
    "d": 3,
@@ -198,13 +210,14 @@
    "ga": 34,
    "gd": -10,
    "pts": 18,
-   "note": "Relegation playoffs"
+   "note": "Relegation playoffs",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png"
   },
   {
    "rank": 14,
    "id": "22300",
    "team": "Динамо Мх",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
+   "logo": "assets/logos/22300.png",
    "p": 17,
    "w": 5,
    "d": 2,
@@ -213,13 +226,14 @@
    "ga": 31,
    "gd": -11,
    "pts": 17,
-   "note": ""
+   "note": "",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png"
   },
   {
    "rank": 15,
    "id": "22271",
    "team": "Акрон",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
+   "logo": "assets/logos/22271.png",
    "p": 17,
    "w": 2,
    "d": 7,
@@ -228,13 +242,14 @@
    "ga": 31,
    "gd": -13,
    "pts": 13,
-   "note": "Relegation"
+   "note": "Relegation",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png"
   },
   {
    "rank": 16,
    "id": "21539",
    "team": "Факел",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
+   "logo": "assets/logos/21539.png",
    "p": 17,
    "w": 2,
    "d": 5,
@@ -243,7 +258,8 @@
    "ga": 25,
    "gd": -12,
    "pts": 11,
-   "note": "Relegation"
+   "note": "Relegation",
+   "logoSrc": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png"
   }
  ],
  "season": "2026-27 Russian Premier League",
@@ -255,8 +271,8 @@
     "comp": "РПЛ",
     "home": "Краснодар",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/11336.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:0",
     "res": "L",
     "done": true,
@@ -269,8 +285,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Акрон",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/22271.png",
     "score": "3:0",
     "res": "W",
     "done": true,
@@ -284,8 +300,8 @@
     "round": "Группа A, 6 тур",
     "home": "Рубин",
     "away": "Родина",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/21927.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -298,8 +314,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Зенит",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/2533.png",
     "score": "3:1",
     "res": "W",
     "done": true,
@@ -312,8 +328,8 @@
     "comp": "РПЛ",
     "home": "Локомотив",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/442.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "0:1",
     "res": "W",
     "done": true,
@@ -326,8 +342,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Факел",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/21539.png",
     "score": "1:0",
     "res": "W",
     "done": true,
@@ -341,8 +357,8 @@
     "round": "Группа A, 5 тур",
     "home": "Спартак",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/1941.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:0",
     "res": "L",
     "done": true,
@@ -355,8 +371,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Крылья Советов",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/3850.png",
     "score": "0:2",
     "res": "L",
     "done": true,
@@ -369,8 +385,8 @@
     "comp": "РПЛ",
     "home": "Спартак",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/1941.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "4:0",
     "res": "L",
     "done": true,
@@ -384,8 +400,8 @@
     "round": "Группа A, 4 тур",
     "home": "Рубин",
     "away": "Оренбург",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/18285.png",
     "score": "1:4",
     "res": "L",
     "done": true,
@@ -398,8 +414,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Динамо",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/596.png",
     "score": "0:1",
     "res": "L",
     "done": true,
@@ -412,8 +428,8 @@
     "comp": "РПЛ",
     "home": "Родина",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/21927.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -426,8 +442,8 @@
     "comp": "РПЛ",
     "home": "ЦСКА",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/1963.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -440,8 +456,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Ахмат",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/2991.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -455,8 +471,8 @@
     "round": "Группа A, 3 тур",
     "home": "Оренбург",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/18285.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -469,8 +485,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Динамо Мх",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/22300.png",
     "score": "3:1",
     "res": "W",
     "done": true,
@@ -483,8 +499,8 @@
     "comp": "РПЛ",
     "home": "Балтика",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/21949.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -498,8 +514,8 @@
     "round": "Группа A, 2 тур",
     "home": "Рубин",
     "away": "Спартак",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/1941.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -512,8 +528,8 @@
     "comp": "РПЛ",
     "home": "Ростов",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/3852.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -526,8 +542,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Оренбург",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/18285.png",
     "score": "1:1",
     "res": "D",
     "done": true,
@@ -541,8 +557,8 @@
     "round": "Группа A, 1 тур",
     "home": "Родина",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/21927.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "5:0",
     "res": "L",
     "done": true,
@@ -555,8 +571,8 @@
     "comp": "РПЛ",
     "home": "Акрон",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22271.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/22271.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "1:2",
     "res": "W",
     "done": true,
@@ -569,8 +585,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Краснодар",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11336.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/11336.png",
     "score": "1:3",
     "res": "L",
     "done": true,
@@ -585,8 +601,8 @@
     "comp": "РПЛ",
     "home": "Динамо",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/596.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -599,8 +615,8 @@
     "comp": "РПЛ",
     "home": "Ахмат",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2991.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/2991.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -613,8 +629,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Ростов",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3852.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/3852.png",
     "score": "",
     "res": "",
     "done": false,
@@ -627,8 +643,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Спартак",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1941.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/1941.png",
     "score": "",
     "res": "",
     "done": false,
@@ -641,8 +657,8 @@
     "comp": "РПЛ",
     "home": "Оренбург",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18285.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/18285.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -655,8 +671,8 @@
     "comp": "РПЛ",
     "home": "Динамо Мх",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/22300.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -669,8 +685,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Балтика",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21949.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/21949.png",
     "score": "",
     "res": "",
     "done": false,
@@ -683,8 +699,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Локомотив",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/442.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/442.png",
     "score": "",
     "res": "",
     "done": false,
@@ -697,8 +713,8 @@
     "comp": "РПЛ",
     "home": "Факел",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21539.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/21539.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -711,8 +727,8 @@
     "comp": "РПЛ",
     "home": "Крылья Советов",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/3850.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -725,8 +741,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "ЦСКА",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1963.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/1963.png",
     "score": "",
     "res": "",
     "done": false,
@@ -739,8 +755,8 @@
     "comp": "РПЛ",
     "home": "Рубин",
     "away": "Родина",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21927.png",
+    "homeLogo": "assets/logos/3851.png",
+    "awayLogo": "assets/logos/21927.png",
     "score": "",
     "res": "",
     "done": false,
@@ -753,8 +769,8 @@
     "comp": "РПЛ",
     "home": "Зенит",
     "away": "Рубин",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2533.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+    "homeLogo": "assets/logos/2533.png",
+    "awayLogo": "assets/logos/3851.png",
     "score": "",
     "res": "",
     "done": false,
@@ -770,26 +786,28 @@
     "num": "25",
     "age": 35,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Artur_Nigmatullin_2021.jpg/330px-Artur_Nigmatullin_2021.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/b0fbc1a20448.jpg",
     "ru": "Артур Нигматуллин",
     "credit": {
      "file": "Artur_Nigmatullin_2021.jpg",
      "author": "Анна Нэсси",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Artur_Nigmatullin_2021.jpg/330px-Artur_Nigmatullin_2021.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Evgeni Staver",
     "num": "38",
     "age": 28,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Yevgeni_Staver_2025.jpg/330px-Yevgeni_Staver_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/f76abccabdb9.jpg",
     "ru": "Евгений Ставер",
     "credit": {
      "file": "Yevgeni_Staver_2025.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Yevgeni_Staver_2025.jpg/330px-Yevgeni_Staver_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Ilya Ezhov",
@@ -814,26 +832,28 @@
     "num": "2",
     "age": 25,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yegor_Teslenko_2022.jpg/330px-Yegor_Teslenko_2022.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/d6934a974c61.jpg",
     "ru": "Егор Тесленко",
     "credit": {
      "file": "Yegor_Teslenko_2022.jpg",
      "author": "Антон Зайцев",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yegor_Teslenko_2022.jpg/330px-Yegor_Teslenko_2022.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Denil Maldonado",
     "num": "3",
     "age": 28,
     "country": "Honduras",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Denil_witth_Motagua.png?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo": "assets/players/b622feab07fa.png",
     "ru": "Дениль Мальдонадо",
     "credit": {
      "file": "Denil_witth_Motagua.png",
      "author": "CarlosAldana32",
      "license": "CC BY-SA 4.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/9/99/Denil_witth_Motagua.png?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "name": "Konstantin Nizhegorodov",
@@ -848,39 +868,42 @@
     "num": "5",
     "age": 32,
     "country": "Montenegro",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/FC_Zenit_Saint_Petersburg_vs._FC_Rubin_Kazan_30.11.2025_5_%28cropped%29.jpg/330px-FC_Zenit_Saint_Petersburg_vs._FC_Rubin_Kazan_30.11.2025_5_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/5349860c39bc.jpg",
     "ru": "Игор Вуячич",
     "credit": {
      "file": "FC_Zenit_Saint_Petersburg_vs._FC_Rubin_Kazan_30.11.2025_5_(cropped).jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/FC_Zenit_Saint_Petersburg_vs._FC_Rubin_Kazan_30.11.2025_5_%28cropped%29.jpg/330px-FC_Zenit_Saint_Petersburg_vs._FC_Rubin_Kazan_30.11.2025_5_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Anderson Arroyo",
     "num": "12",
     "age": 27,
     "country": "Colombia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anderson_Arroyo_2025.jpg/330px-Anderson_Arroyo_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/0b07872a5c2e.jpg",
     "ru": "Андерсон Арройо",
     "credit": {
      "file": "Anderson_Arroyo_2025.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anderson_Arroyo_2025.jpg/330px-Anderson_Arroyo_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Jakhongir Urozov",
     "num": "13",
     "age": 22,
     "country": "Uzbekistan",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Jahongir_O%CA%BBrozov.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo": "assets/players/477ae2fb0af3.jpg",
     "ru": "Жахонгир Урозов",
     "credit": {
      "file": "Jahongir_Oʻrozov.jpg",
      "author": "NOC of Uzbekistan",
      "license": "CC BY 4.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Jahongir_O%CA%BBrozov.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "name": "Maksim Ignatyev",
@@ -895,65 +918,70 @@
     "num": "23",
     "age": 24,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bezrukov.jpg/330px-Bezrukov.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/b035b159634e.jpg",
     "ru": "Руслан Безруков",
     "credit": {
      "file": "Bezrukov.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bezrukov.jpg/330px-Bezrukov.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Aleksey Gritsaenko",
     "num": "27",
     "age": 31,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Aleksei_Gritsayenko.jpg/330px-Aleksei_Gritsayenko.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/91ec23735fec.jpg",
     "ru": "Алексей Грицаенко",
     "credit": {
      "file": "Aleksei_Gritsayenko.jpg",
      "author": "Елена Рыбакова",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Aleksei_Gritsayenko.jpg/330px-Aleksei_Gritsayenko.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Ilya Rozhkov",
     "num": "51",
     "age": 21,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ilya_Rozhkov_2025.jpg/330px-Ilya_Rozhkov_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/fc12807dab03.jpg",
     "ru": "Илья Рожков",
     "credit": {
      "file": "Ilya_Rozhkov_2025.jpg",
      "author": "Вячеслав Евдокимов / ФК «Зенит»",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ilya_Rozhkov_2025.jpg/330px-Ilya_Rozhkov_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Dmitri Kabutov",
     "num": "70",
     "age": 34,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dmitri_Kabutov_2022.jpg/330px-Dmitri_Kabutov_2022.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/382ae48f4e1e.jpg",
     "ru": "Дмитрий Кабутов",
     "credit": {
      "file": "Dmitri_Kabutov_2022.jpg",
      "author": "Кирилл Венедиктов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dmitri_Kabutov_2022.jpg/330px-Dmitri_Kabutov_2022.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Ilya Samoshnikov",
     "num": "71",
     "age": 29,
     "country": "Russia",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ilya_Samoshnikov_2025.jpg",
+    "photo": "assets/players/d157b072c19c.jpg",
     "ru": "Илья Самошников",
     "credit": {
      "file": "Ilya_Samoshnikov_2025.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ilya_Samoshnikov_2025.jpg"
    },
    {
     "name": "Nikita Lobov",
@@ -970,26 +998,28 @@
     "num": "6",
     "age": 27,
     "country": "Armenia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ugochukwu_Iwu.jpg/330px-Ugochukwu_Iwu.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/4cebbbdfa4b7.jpg",
     "ru": "Угочукву Иву",
     "credit": {
      "file": "Ugochukwu_Iwu.jpg",
      "author": "Andranik Ghazaryan",
      "license": "CC BY-SA 4.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ugochukwu_Iwu.jpg/330px-Ugochukwu_Iwu.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Bogdan Jocic",
     "num": "8",
     "age": 25,
     "country": "Serbia",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bogdan_Jo%C4%8Di%C4%87_2025.jpg",
+    "photo": "assets/players/55a2d1597862.jpg",
     "ru": "Богдан Йочич",
     "credit": {
      "file": "Bogdan_Jočić_2025.jpg",
      "author": "Вячеслав Евдокимов / ФК «Зенит»",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bogdan_Jo%C4%8Di%C4%87_2025.jpg"
    },
    {
     "name": "Nazmi Gripshi",
@@ -1002,33 +1032,36 @@
      "file": "Nazmi_Gripshi_(cropped).jpg",
      "author": "BesmirKodra",
      "license": "CC BY-SA 4.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nazmi_Gripshi_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "name": "Ignacio Saavedra",
     "num": "14",
     "age": 27,
     "country": "Chile",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ignacio_Antonio_Saavedra_Pino.jpg/330px-Ignacio_Antonio_Saavedra_Pino.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/97278a487511.jpg",
     "ru": "Игнасио Сааведра",
     "credit": {
      "file": "Ignacio_Antonio_Saavedra_Pino.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ignacio_Antonio_Saavedra_Pino.jpg/330px-Ignacio_Antonio_Saavedra_Pino.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Veldin Hodza",
     "num": "22",
     "age": 24,
     "country": "Kosovo",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_17_%28cropped%29.jpg/330px-FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_17_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/ed2bee2b2ff4.jpg",
     "ru": "Велдин Ходжа",
     "credit": {
      "file": "FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_17_(cropped).jpg",
      "author": "Анна Мейер и Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_17_%28cropped%29.jpg/330px-FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_17_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Daniil Kuznetsov",
@@ -1043,13 +1076,14 @@
     "num": "77",
     "age": 26,
     "country": "Austria",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/1178429_sPICT.jpg/330px-1178429_sPICT.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/282db70a3063.jpg",
     "ru": "Александар Юкич",
     "credit": {
      "file": "1178429_sPICT.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/1178429_sPICT.jpg/330px-1178429_sPICT.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Matvey Ivanov",
@@ -1066,13 +1100,14 @@
     "num": "7",
     "age": 22,
     "country": "Russia",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ulvi_Babayev_2025.jpg/330px-Ulvi_Babayev_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "assets/players/0c84c6eee1c3.jpg",
     "ru": "Ульви Бабаев",
     "credit": {
      "file": "Ulvi_Babayev_2025.jpg",
      "author": "Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ulvi_Babayev_2025.jpg/330px-Ulvi_Babayev_2025.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
     "name": "Eddie Salcedo",
@@ -1087,13 +1122,14 @@
     "num": "43",
     "age": 25,
     "country": "France",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_15_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo": "assets/players/9bf023c325c4.jpg",
     "ru": "Жак Сиве",
     "credit": {
      "file": "FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_15_(cropped).jpg",
      "author": "Анна Мейер и Вячеслав Евдокимов",
      "license": "CC BY-SA 3.0"
-    }
+    },
+    "photoSrc": "https://upload.wikimedia.org/wikipedia/commons/5/58/FC_Rubin_Kazan_vs._FC_Zenit_Saint_Petersburg_21.11.2026_15_%28cropped%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "name": "Daniil Motorin",
@@ -1133,6 +1169,13 @@
    "source": "https://www.championat.ru/",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzlpQWNXZnluSTU0YkM1ZW85VDE4M3BRLUVfT1N0ZVpCckVUcWFjVnBUZWgxWDl2bGNhTlRzbUFKSWlRN0FUbFpRQU9aTnlEUTltSFpGM1pjRGlkTUNsYjMtV1BxSjlXRlgzRktpa1ZIWjJVSV9KWTJ4eVlPUE1VY3ZlUUhGMlZhOUVkZmUwbzdJOEdYYWxveTE1Yk56YUpHcndZWC13Z2tjSEJHT0ZuQ1ZBNmRJSms0ZXBBbUN3NFhIQQ?oc=5",
    "date": "2026-12-26T07:02:30.000Z",
+   "transfer": true
+  },
+  {
+   "title": "Гасилин рассказал, какие позиции стоит усилить «Рубину» в зимнее трансферное окно",
+   "source": "Sport24.ru",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlhjN2NJSTIyV01xTDA3N2NYOVpyczlMRWp5Y3l5LU11UzRCMFJHay03MmQwYTNzZG9sdi1wb2ZIUUQ3VVNBOXhfalJJYlNMNXA0aUhUSDFseERfVF9INWI1S0VHd0o5MlQtelFuakcyb0ZqOGZaLXpVVmMxblVwQTFIRm9ocjFIVmpYaElTckpxc0NuQ3gzZi1QVDZYbkFNMGpVRUQzZ21rdzJJaWlrRE1leGNVUEZRZjk3WkRn0gHDAUFVX3lxTFBWWVJPME92QWJsUUZNOUN0RlpFYUFmZjZwbnlpTzZKS3Q5Sl9mYjRGTU9JalI2TUtIY0tQX1BBbC1OQnctSjhpUjZxM19lNVR5WDRWU3VqTnd6NElvcE5YZFNQbHctd1RiVFRxMF9Ua19obDBaR2ZQV2dQYU9mQXZ6ZFlQQ01xTUdnLXIxSWJlOUlzRUNZd091MXV1TnRhc0ExcmI2M3hxa1RKeGN6MWs5Wk96Vy0wLWVnYkhyTlkycGJhdw?oc=5",
+   "date": "2026-12-26T06:46:35.000Z",
    "transfer": true
   },
   {
@@ -1176,13 +1219,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk5fVlZkNy15eEhpVDFpYjRpN19NX1ZrbTY2ZzBESjhsdXFGX0J2Z1hHc1hTTUw3OEJ4Z1E0Q0NBVGhfUWRhYWRmeV9xRGZXYWktUFVTa3dvZXB4Z0tjOWFlblpFRkRJUFdGbE5OQUhEcFZwb0VPVkVVT01YNFM2UTZBektseXNxQ0R2MzlzQ2c4b016RjY0OTJn0gGfAUFVX3lxTE1IYzEtOWFINGZLTTdtTFl5VDJLdnpjYWF3UTRaQUUtZ3ZtVnZJY0t0R19TbEFuZ1dncGwxdzJyTHEwR1c4VnpMY1V2Y3V4Zy12Mml6WFloQkQ1cHF6REctakJwdGFPNk0tZkQ4V05iWmVDZmhEa1dTSzNvclpNenM4b216bjZfelRPX2M5Sm1HQzNaZVBGMTY3VlM2aUpVNA?oc=5",
    "date": "2026-12-25T11:48:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Президент «Рубина» Сафиуллин о срыве трансфера Олейникова: «Обиды на ЦСКА нет, это рабочий момент»",
-   "source": "sport-express.net",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXlkb2NlcnRFc1NiR0R2elFEVjJvdDNpdzF2TWtBSUp6YUZGLUpHYV83dTlRQnNXSTlSOFpFNW4zMC10dnZGX0VrZnBJV1paUkZRdVV0dUJiYWtuZ0R0bjBGQ2JTZFBwa3NZMHVJQ2ZtVGFPY3huN3VJT2lqTGVuRnZ5Qm9qWTVZNXpwUFdoNTNvcWR6NUVMOHpTS2xrc3ZWYTVXaXNfU0o2QllaUlhpRDhfenBWMkw3YVZOakluR0d4cFdhRW91QjZtYWVwMEhEZ2s5WlBBMHE3Q3o4S2ROdW9hdw?oc=5",
-   "date": "2026-12-25T11:23:00.000Z",
-   "transfer": true
   },
   {
    "title": "«Рубин» вошёл в число самых проверяемых клубов РПЛ в ноябре",
@@ -1231,6 +1267,13 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenNlYTNVcmRYZGt6dF9MWVVpemthcDhkZnU2aTd2ckhMdU9oWlNRRHZic3BuMVdVenJrUVN2Y0VQdUdxcjUtaDRJVmFKcFlDY1JNbm9pR1FmNUZNY1lMRGhxdXRGRDNvRWRMV1BDUFV5aTdNdmxib1dQVGlwVVc2bmRaMXRKSVd1aFYyNGZfNGNDdmNJa19maGRDYTNVQlRSZ1pHM3JzZ0t4azJkMkxUZ2d0aFRkdFZqTTdYUWFJMXhCWGxkVk41cmIzbks?oc=5",
    "date": "2026-12-23T06:29:47.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Футболист «Рубина» Ходжа: «Уверен, что Даку проявит себя в «Спартаке», он забьет еще много голов»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHk3MEJFY2xPTXBiMUpGWWZJNWpyWVl2MDU5NkFUVlhhR2RRM28wczNUSnd0dG5nR0VjdFZFdGZpbG9iVHV6eFdFSlF0V0ZxRmUtMk1Tb3JVc1hFVDB6M2tFS2N3ZjdTMVlTWHBPQ3ZKdGVpbHRsakpfM1piWUZLbU9QbkpobWxZUTFaaWZaV1gtSGVvbE1TempMVTRQZF8zUGRRMEktQ2Fnb2lwLVMwMTlaa1I3MWJYTEFnMlpYSV9FWDdsb1JMZkNyMXFJS0RrcGxicFVSblY1YVlPWHc?oc=5",
+   "date": "2026-12-23T06:22:35.000Z",
    "transfer": false
   },
   {
@@ -1316,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObGZ1QVdCSWFzbENKMDYxa3FCR1hjVTRJdXVGbTlQOWpRZzZmT1FsZkZvTmRBZzI1S1RuaWJQc21LZEpfbW1vcDhMWllWcGlHbmd2ZlFaSjRQaXRYQS15aFhVRjQ5dFJhZU45UTNPZG45dlFUSnZhVFNHOHBTWGxDUmxHTG9TX0xoMjJzUlRFYV9HZWJ4aDBfZ201TlQ4SnRNTWkyLUlRdmxtOGVWUU9USdIBtgFBVV95cUxPa1ZWY0pyaUt5Z3RxZ0t4d0N2M19ES3BZUHNwS3RXZ0pxd1RZaFowNkhMZkNVNWQ4WEFHUlRPR1RSVWhSTVNRcVVkMWJQeV80d3oyTzMtNTJsRU9XZzFGd0RZaE81dUVoU1BUMDE0Y29tNFRTc1FmLTNRMHkyQVhzZUdNblZMbjZqVmRVNVQ3VjRlci0zWUZWbWYtUTVsSnA0c2R5Z3RXRHVna3Y5Vl9yMHZGNXQ0dw?oc=5",
    "date": "2026-12-19T13:42:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Газизов прояснил ситуацию с уходом Агаларова в «Рубин»",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUU9KRExfUWd2cjZHa3pybjl1eFRwWUNvUUs2Uks2dUtSdG5tU24zUU8xcU5kSWh1M053b2hNZzNqbkhac0xFLTFlZ1dMblhMRmEwMVBEUF9nckdURXdxNHVlelZNTU41RkdNcEJLM1FuQzNuQVM5Tko0c1cyWnZMOW5tREFjUDZUY0RvUG1tMTDSAUxBVV95cUxQcU1xUTFvOFJiRjdEWEFZNGRiQmtoSGNzUU83VEd3aGlEVW9SMnFsMk1nNkNJSktLYncyMnZWaXJMQXQ1d1pweS1vMUMz?oc=5",
-   "date": "2026-12-19T09:24:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1338,8 +1374,8 @@
   "comp": "РПЛ",
   "home": "Динамо",
   "away": "Рубин",
-  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/596.png",
-  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3851.png",
+  "homeLogo": "assets/logos/596.png",
+  "awayLogo": "assets/logos/3851.png",
   "score": "",
   "res": "",
   "done": false,
@@ -1354,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-26T09:19:05.442Z",
+ "updated": "2026-12-26T09:51:17.272Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
@@ -1363,8 +1399,8 @@
    "round": "Группа A, 1 тур",
    "home": "Родина",
    "away": "Рубин",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/21927.png",
+   "awayLogo": "assets/logos/3851.png",
    "score": "5:0",
    "res": "L",
    "done": true,
@@ -1378,8 +1414,8 @@
    "round": "Группа A, 2 тур",
    "home": "Рубин",
    "away": "Спартак",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/3851.png",
+   "awayLogo": "assets/logos/1941.png",
    "score": "1:1",
    "res": "D",
    "done": true,
@@ -1393,8 +1429,8 @@
    "round": "Группа A, 3 тур",
    "home": "Оренбург",
    "away": "Рубин",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/18285.png",
+   "awayLogo": "assets/logos/3851.png",
    "score": "1:1",
    "res": "D",
    "done": true,
@@ -1408,8 +1444,8 @@
    "round": "Группа A, 4 тур",
    "home": "Рубин",
    "away": "Оренбург",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/3851.png",
+   "awayLogo": "assets/logos/18285.png",
    "score": "1:4",
    "res": "L",
    "done": true,
@@ -1423,8 +1459,8 @@
    "round": "Группа A, 5 тур",
    "home": "Спартак",
    "away": "Рубин",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/1941.png",
+   "awayLogo": "assets/logos/3851.png",
    "score": "1:0",
    "res": "L",
    "done": true,
@@ -1438,8 +1474,8 @@
    "round": "Группа A, 6 тур",
    "home": "Рубин",
    "away": "Родина",
-   "homeLogo": "",
-   "awayLogo": "",
+   "homeLogo": "assets/logos/3851.png",
+   "awayLogo": "assets/logos/21927.png",
    "score": "1:1",
    "res": "D",
    "done": true,
@@ -1480,5 +1516,23 @@
    "checked": "2026-12-24T16:12:09.726Z",
    "ru": "Дардан Шабанхаджай"
   }
+ },
+ "logoMap": {
+  "442": "assets/logos/442.png",
+  "596": "assets/logos/596.png",
+  "1941": "assets/logos/1941.png",
+  "1963": "assets/logos/1963.png",
+  "2533": "assets/logos/2533.png",
+  "2991": "assets/logos/2991.png",
+  "3850": "assets/logos/3850.png",
+  "3851": "assets/logos/3851.png",
+  "3852": "assets/logos/3852.png",
+  "11336": "assets/logos/11336.png",
+  "18285": "assets/logos/18285.png",
+  "21539": "assets/logos/21539.png",
+  "21927": "assets/logos/21927.png",
+  "21949": "assets/logos/21949.png",
+  "22271": "assets/logos/22271.png",
+  "22300": "assets/logos/22300.png"
  }
 }
