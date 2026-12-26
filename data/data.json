@@ -1115,6 +1115,13 @@
  },
  "news": [
   {
+   "title": "Гасилин посоветовал «Рубину» усилить две позиции в зимнее трансферное окно",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzlpQWNXZnluSTU0YkM1ZW85VDE4M3BRLUVfT1N0ZVpCckVUcWFjVnBUZWgxWDl2bGNhTlRzbUFKSWlRN0FUbFpRQU9aTnlEUTltSFpGM1pjRGlkTUNsYjMtV1BxSjlXRlgzRktpa1ZIWjJVSV9KWTJ4eVlPUE1VY3ZlUUhGMlZhOUVkZmUwbzdJOEdYYWxveTE1Yk56YUpHcndZWC13Z2tjSEJHT0ZuQ1ZBNmRJSms0ZXBBbUN3NFhIQQ?oc=5",
+   "date": "2026-12-26T07:02:30.000Z",
+   "transfer": true
+  },
+  {
    "title": "Гасилин назвал позиции, которые стоит усилить «Рубину»",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDF5WDNuNTZrZG03c0xUam8xZzl2dGtsSklWUGVKa2g3RTdudGRnWVRfbEJjVjNTamVILXhweFNXSVAzRkZuM0RJUnlZZTRMRkg2Y0VMNUFOVURmaE16b1ZXUjdLSFJwQkxTRmp5Sy1oZ3hsX09QdXJ3YXA2YU03eFJpbGxNNTEzSGxtVGpzdXdrb0Y3R2l4OFczVVh1R0tNWnRN?oc=5",
@@ -1316,13 +1323,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVJUaEM5WDJpZ2YyaHFPX2RkSkpPLVN0aE1taUN4d0hWYzZ6T1lzQ1VDZUZoRFZqbnB4UlBOMDJackNZMFB2enNjakF1M0loelR4LTl5M3h5WWkxSDBwS01UeURnaFo4YnhnVERfeXhGMGNDYmdIY3pTdWMzeEZ5b3hsMmI3bGQ2SWRWS2JVc05qWmJXcEZYaTVYOXZUMlN5Z0F3YzUyNTRMQWlIeUY2VG0wOGlxUUNTNmhaQ21PYjB5MEtMU2V3azZPNnZyM09JYkNpZEtjcERDSGVOakdQSlZsZEhWdXVC0gFMQVVfeXFMT0ctcFZLQjFjeWpMMVV6R09BdzczV1FHUkZNVnlKa3lWRURXVkZPWG5mZlFCNDhKR1AySW1iTjdxUm96SUtxaU9udUNoTg?oc=5",
    "date": "2026-12-18T23:00:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "Инсайдер Карпов: форвард махачкалинского «Динамо» Агаларов близок к переходу в «Рубин»",
-   "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1laGpiSUdtQy05ZERuN0FSa0N1XzJsQ01Ia1I3d3JlLXU1cEJQRWdIdFVINHdEblF6MGFtOG1qQ0Zib09SS3FmdUZ6clRYWmV2djliTtIBU0FVX3lxTFA5QU9aejZYMFZmM0lpWUk0OFZnMW1TeVdVNndTSTE5NG1BU1BDYXE2Zkp6RXJ4eEVQTjFQbjM1MmZtWWMwX1dWcWZOUEh2Y2JMRTJR?oc=5",
-   "date": "2026-12-18T20:54:00.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1354,7 +1354,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-26T06:13:14.884Z",
+ "updated": "2026-12-26T07:14:46.787Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
