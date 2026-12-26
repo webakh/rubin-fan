@@ -213,7 +213,7 @@ var RUN={"rubin":"Рубин","zenit":"Зенит","spartak":"Спартак","c
 var RUK=Object.keys(RUN).sort(function(a,b){return b.length-a.length});
 function ruN(n){n=n||"";var l=n.toLowerCase();for(var i=0;i<RUK.length;i++)if(l.indexOf(RUK[i])>-1)return RUN[RUK[i]];return n}
 function jget(u){return fetch(u).then(function(r){if(!r.ok)throw r.status;return r.json()})}
-function lg(t){return t&&(t.logos&&t.logos[0]&&t.logos[0].href||t.logo)||""}
+function lg(t){if(!t)return"";var m=DATA&&DATA.logoMap||{};return m[String(t.id)]||(t.logos&&t.logos[0]&&t.logos[0].href||t.logo)||""}
 function toM(ev){var c=ev.competitions[0],H={},A={};c.competitors.forEach(function(x){if(x.homeAway==="home")H=x;else A=x});
  var sc=function(x){return typeof x.score==="object"&&x.score?(x.score.displayValue!=null?x.score.displayValue:x.score.value):x.score};
  var st=(c.status||ev.status||{}).type||{},done=!!st.completed,res="";

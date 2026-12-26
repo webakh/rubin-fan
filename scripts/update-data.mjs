@@ -2,6 +2,8 @@
 // Node 20+, без зависимостей. Запуск: node scripts/update-data.mjs
 // Тест без сети: MOCK_DIR=папка_с_json node scripts/update-data.mjs
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 
 const TEAM_ID = "3851";            // Rubin Kazan в ESPN
 const LEAGUE = "rus.1";            // РПЛ в ESPN
@@ -248,6 +250,39 @@ async function wikidataFill(players) {
   }
 }
 
+// ---------- Копии эмблем и фото на самом сайте ----------
+// Внешние CDN (ESPN, Wikimedia) могут быть недоступны у посетителей, поэтому храним файлы в assets/.
+// Скачиваем только то, чего ещё нет. Исходный адрес остаётся в *Src для запасного варианта.
+async function mirror(url, dir, name) {
+  if (!url || !/^https?:/.test(url) || MOCK) return url;
+  const ext = (url.split("?")[0].match(/\.(png|jpe?g|svg|webp)$/i) || [, "png"])[1].toLowerCase();
+  const rel = `assets/${dir}/${name}.${ext}`;
+  if (existsSync(rel)) return rel;
+  try {
+    await new Promise(r => setTimeout(r, /wikimedia/.test(url) ? 1500 : 200));
+    const r = await fetch(url, { headers: { "user-agent": "rubin-fan-site-bot/1.0 (static fan site updater)" }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(r.status);
+    const buf = Buffer.from(await r.arrayBuffer());
+    if (buf.length < 200) throw new Error("пустой файл");
+    await mkdir(`assets/${dir}`, { recursive: true });
+    await writeFile(rel, buf);
+    return rel;
+  } catch (e) { console.error("mirror:", url, e.message); return url; }
+}
+async function mirrorAll() {
+  const logos = {};
+  for (const r of data.table || []) { r.logoSrc = r.logoSrc || r.logo; r.logo = await mirror(r.logoSrc, "logos", r.id); logos[r.logoSrc] = r.logo; }
+  const fix = m => { for (const k of ["homeLogo", "awayLogo"]) if (logos[m[k]]) m[k] = logos[m[k]]; };
+  (data.matches?.results || []).forEach(fix); (data.matches?.upcoming || []).forEach(fix); (data.cup || []).forEach(fix);
+  if (data.next) fix(data.next);
+  for (const p of Object.values(data.squad || {}).flat()) {
+    if (!p.photo || p.photo.startsWith("assets/")) continue;
+    p.photoSrc = p.photo;
+    p.photo = await mirror(p.photo, "players", createHash("md5").update(p.photo).digest("hex").slice(0, 12));
+  }
+  data.logoMap = Object.fromEntries((data.table || []).filter(r => r.logo.startsWith("assets/")).map(r => [r.id, r.logo]));
+}
+
 // --- сборка: если источник упал, оставляем прошлые данные этого раздела
 let prev = {};
 try { prev = JSON.parse(await readFile(OUT, "utf8")); } catch {}
@@ -277,12 +312,14 @@ await run("wikidata", () => wikidataFill(Object.values(data.squad || {}).flat())
 // Кубок вливаем в общий список матчей; эмблемы берём из таблицы РПЛ по названию
 if (data.matches && data.cup) {
   const logoBy = Object.fromEntries((data.table || []).map(r => [r.team, r.logo]));
-  const cupM = data.cup.map(m => ({ ...m, homeLogo: logoBy[m.home] || "", awayLogo: logoBy[m.away] || "" }));
+  data.cup = data.cup.map(m => ({ ...m, homeLogo: logoBy[m.home] || m.homeLogo || "", awayLogo: logoBy[m.away] || m.awayLogo || "" }));
+  const cupM = data.cup;
   const noCup = l => (l || []).filter(m => m.comp !== "Кубок");
   data.matches.results = [...noCup(data.matches.results), ...cupM.filter(m => m.done)].sort((a, b) => b.date.localeCompare(a.date));
   data.matches.upcoming = [...noCup(data.matches.upcoming), ...cupM.filter(m => !m.done && new Date(m.date) > Date.now() - 3 * 36e5)].sort((a, b) => a.date.localeCompare(b.date));
 }
 
+await run("mirror", mirrorAll, () => {});
 const res = data.matches?.results || [];
 data.form = res.slice(0, 5).map(m => m.res);
 data.next = data.matches?.upcoming?.[0] || null;
