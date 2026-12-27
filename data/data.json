@@ -1228,13 +1228,6 @@
    "transfer": true
   },
   {
-   "title": "Олег Иванов: «Если Даку будут доверять, как в «Рубине», «Спартак» получит бомбардира с приставкой «супер»!",
-   "source": "sport-express.net",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTkFCWVVQSmg0VnZqV3dyRThQWkRJRWlwZ08tNFRwRHBrTmZkeERvUWVud1BnRkVkSEhpNURYZXdmOEZMenlhQS1yMG96RFp2eDNZUzZCbDFSOG45LVk3bWwxamJTUW1hNU16RExzV3EwU2kxUGlndlRLa2ZiNDRaa2t2aXpFSzI4ZDMwWHZNelBLSTFXenRiaEozQi1VY0pKZldGVURYTnVBejNyMmJya1Faazd2RHBLRWFqeHNRUFJwbkZJT0ZKYWRaeUtzSFAzRE1EQkdRWDZfYXhsUkl2ZjhpMGdNUlFlVVE?oc=5",
-   "date": "2026-12-26T07:00:01.000Z",
-   "transfer": false
-  },
-  {
    "title": "Гасилин назвал позиции, которые стоит усилить «Рубину»",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDF5WDNuNTZrZG03c0xUam8xZzl2dGtsSklWUGVKa2g3RTdudGRnWVRfbEJjVjNTamVILXhweFNXSVAzRkZuM0RJUnlZZTRMRkg2Y0VMNUFOVURmaE16b1ZXUjdLSFJwQkxTRmp5Sy1oZ3hsX09QdXJ3YXA2YU03eFJpbGxNNTEzSGxtVGpzdXdrb0Y3R2l4OFczVVh1R0tNWnRN?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWm80OXFVZkt1MVIwWVRrUm1ZcDdfWXYyZG85NjY2bHVaYlRTTVNvamp5UHBqc09ERHVaNVM0YXRKVm9yYTJYQ3AwbjQzemEzZmF3YlZMdExMSDVienVzd2JTdU1TVzJOUGp0UXNEbjFjZw?oc=5",
    "date": "2026-12-23T03:17:56.000Z",
    "transfer": false
+  },
+  {
+   "title": "Истина посередине. Итоги года для «Рубина», «Ростова», «Балтики» и «Крыльев Советов»",
+   "source": "Советский спорт",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalZvOGtDX1lMc01FUGZRZnJwRzVGaTBkbVpmMVJIU3lUOTViQmJaOTMzVXBJQkk5WFF1OTN6LXEzOFpZRzJQa2NEX0czbWt4ZTh1UTJCTEUzbEpTSWg1alVjaFU5ZWtybTB0VjFhOVZlV3lINWhaaWlQZko2bFFzYnl1NHpsb21LbHhibWxfeGJHSFZVd2V2TUZFbmN5Q0x6RlJidzNCYWk3WTlvWHN5ZE02WDA3dw?oc=5",
+   "date": "2026-12-22T20:15:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-27T12:54:09.024Z",
+ "updated": "2026-12-27T14:14:17.537Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
