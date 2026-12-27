@@ -1340,13 +1340,6 @@
    "transfer": false
   },
   {
-   "title": "Футбольный клуб Рубин: статистика во всех турнирах Спорт-Экспресс.",
-   "source": "sport-express.net",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWm80OXFVZkt1MVIwWVRrUm1ZcDdfWXYyZG85NjY2bHVaYlRTTVNvamp5UHBqc09ERHVaNVM0YXRKVm9yYTJYQ3AwbjQzemEzZmF3YlZMdExMSDVienVzd2JTdU1TVzJOUGp0UXNEbjFjZw?oc=5",
-   "date": "2026-12-23T03:17:56.000Z",
-   "transfer": false
-  },
-  {
    "title": "Истина посередине. Итоги года для «Рубина», «Ростова», «Балтики» и «Крыльев Советов»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalZvOGtDX1lMc01FUGZRZnJwRzVGaTBkbVpmMVJIU3lUOTViQmJaOTMzVXBJQkk5WFF1OTN6LXEzOFpZRzJQa2NEX0czbWt4ZTh1UTJCTEUzbEpTSWg1alVjaFU5ZWtybTB0VjFhOVZlV3lINWhaaWlQZko2bFFzYnl1NHpsb21LbHhibWxfeGJHSFZVd2V2TUZFbmN5Q0x6RlJidzNCYWk3WTlvWHN5ZE02WDA3dw?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlCS21EN1psaWJvX2Zfa1h2NElGRXl0SFpadUp2TVFEcjRUaXdYOTNEWjhtQkpSNkUyQVVZU0JselFYSHBWb1FuanJqZkR2Sm9zakJwNDFrYm1PMjFNS1I4LTh1cDhWX1dBQlFxS1o5bnBtQ1U2dXpobDJkamtRbkYyS202QlFFZ1RN?oc=5",
    "date": "2026-12-22T12:50:00.000Z",
    "transfer": true
+  },
+  {
+   "title": "Рубин - ЦСКА (1:2) 18 июля 2009. Россия. Чемпионат России. Премьер-лига. 2009. Протокол матча",
+   "source": "Sportbox",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHlxLUcyeUJmYjE1R3gwLUxGajJWOVRxYjZQUmI2anBsdEYyTUpUb2o1OV9YTVYzSVE3bXB6aFJZcmhQZXFvVDZ2Q0RFdzNla1Q5SVVFR1dxbGVta2ExOXEwdnV4WEp2Y3FvQkgxV3oybmxTOFU0aVE5dlByamVZZU8zMzdEamNCUUpQZmtGdDdIblNpcXlFOTdJd0M5XzA?oc=5",
+   "date": "2026-12-22T07:24:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-27T20:15:27.390Z",
+ "updated": "2026-12-27T20:48:39.455Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
