@@ -1151,13 +1151,6 @@
  },
  "news": [
   {
-   "title": "«Оренбург» разгромил «Рубин» в гостевом матче Кубка России",
-   "source": "StavkiPrognozy.ru",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU5GZEFYeGtnZjhKQmJ5blFwaUUwZXM0Rk0yRU1UQjh1aWhjTzUzS0JGeGh5a0t6TVNXZjNqbENfS0lPN3hOeUd3N3A0Sjl2SlllU1haTXV2RFVzTFNCQ29uVU94WElGTzJWYW1ON2k3N09xZkY5M0FXdmVoemszOXJwVmFrWEhDendVQlhNZjY5X2ZxTVJ3eDRFclBoTGF3TVR4SGFMUQ?oc=5",
-   "date": "2026-12-27T09:13:48.000Z",
-   "transfer": false
-  },
-  {
    "title": "Экс-игрок «Рубина» Давиташвили может перейти в сербскую «Црвену Звезду»",
    "source": "Спорт Mail",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11NlVxLTAxSl84Zm0ydjIwSC12SFJfQ3FnNHlkdXA5eFVPNUQyclpNdDFMcGkxWG5SaFhsSDNaYTNoM1RsV3JUMGh4VXAwUmdxam9nS2R6OTJfYUExWkJlRFZB?oc=5",
@@ -1347,6 +1340,13 @@
    "transfer": false
   },
   {
+   "title": "Футбольный клуб Рубин: статистика во всех турнирах Спорт-Экспресс.",
+   "source": "sport-express.net",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWm80OXFVZkt1MVIwWVRrUm1ZcDdfWXYyZG85NjY2bHVaYlRTTVNvamp5UHBqc09ERHVaNVM0YXRKVm9yYTJYQ3AwbjQzemEzZmF3YlZMdExMSDVienVzd2JTdU1TVzJOUGp0UXNEbjFjZw?oc=5",
+   "date": "2026-12-23T03:17:56.000Z",
+   "transfer": false
+  },
+  {
    "title": "Истина посередине. Итоги года для «Рубина», «Ростова», «Балтики» и «Крыльев Советов»",
    "source": "Советский спорт",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalZvOGtDX1lMc01FUGZRZnJwRzVGaTBkbVpmMVJIU3lUOTViQmJaOTMzVXBJQkk5WFF1OTN6LXEzOFpZRzJQa2NEX0czbWt4ZTh1UTJCTEUzbEpTSWg1alVjaFU5ZWtybTB0VjFhOVZlV3lINWhaaWlQZko2bFFzYnl1NHpsb21LbHhibWxfeGJHSFZVd2V2TUZFbmN5Q0x6RlJidzNCYWk3WTlvWHN5ZE02WDA3dw?oc=5",
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-27T15:16:35.330Z",
+ "updated": "2026-12-27T15:49:09.588Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
