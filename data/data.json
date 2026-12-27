@@ -1319,6 +1319,13 @@
    "transfer": false
   },
   {
+   "title": "Грицаенко Алексей: футболист команды Рубин — новости и статистика игрока",
+   "source": "Footboom",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qR3c5eXZweFlmX1N3T1haRVkxbU1ZWXNscDRMY0VvbHR4NjFCZXEtc2R0WmZveDNjbUVyOUx1QWpjMjdyLURWQXhEd0pvMkM2VXZGS3dBa0JPUDBMRG5Ec3lpV0dFYUFp?oc=5",
+   "date": "2026-12-25T00:03:14.000Z",
+   "transfer": false
+  },
+  {
    "title": "Слуцкий ответил, считает ли провалом приглашение Артиги в \"Рубин\"",
    "source": "Sport.ru",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU25xbW1zVGowbkxYRV9POGlmaXhwbnp5Y25xOTNhQ19ocmJIWDB1WjlJR1M2V1pVdk5ETktZblJLdF92dUlZNDlfWFZ4d1VjYV9hUjh3V2NOWC1abnhWWFo1emlyclhFVTQzeWNTUXYzUDQxdTF0eE0yeUdCZ3JkSDY2RFZRdGlsa1pwblV3TmNrTThJNW9FQTZHbU1PTjhralhKY196dm5HZHN1dXZJ?oc=5",
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalZvOGtDX1lMc01FUGZRZnJwRzVGaTBkbVpmMVJIU3lUOTViQmJaOTMzVXBJQkk5WFF1OTN6LXEzOFpZRzJQa2NEX0czbWt4ZTh1UTJCTEUzbEpTSWg1alVjaFU5ZWtybTB0VjFhOVZlV3lINWhaaWlQZko2bFFzYnl1NHpsb21LbHhibWxfeGJHSFZVd2V2TUZFbmN5Q0x6RlJidzNCYWk3WTlvWHN5ZE02WDA3dw?oc=5",
    "date": "2026-12-22T20:15:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "СМИ: ФК «Краснодар» заинтересован в трансфере Ходжи из «Рубина»",
-   "source": "Кубань 24",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlCS21EN1psaWJvX2Zfa1h2NElGRXl0SFpadUp2TVFEcjRUaXdYOTNEWjhtQkpSNkUyQVVZU0JselFYSHBWb1FuanJqZkR2Sm9zakJwNDFrYm1PMjFNS1I4LTh1cDhWX1dBQlFxS1o5bnBtQ1U2dXpobDJkamtRbkYyS202QlFFZ1RN?oc=5",
-   "date": "2026-12-22T12:50:00.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-27T21:16:58.389Z",
+ "updated": "2026-12-27T21:49:08.470Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
