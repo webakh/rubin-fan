@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "«Норильск» победил «Рубин» в Тюмени и прервал серию поражений",
+   "source": "StavkiPrognozy.ru",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmJfNTFVWnNTVEFOdURmWkdPR3dfSVRYb1ZJbXRmd3NxMko1eFVYVU5rMEhFaEhtanR4X0t4c2YzS0xtWlJ3eVZCZ25ZV2kydTFPNDRpRmJ6WE5jQ1ZrRTNkZDhyS01jNlByTEt3Vm5KYWV2UzB2REdyaXRXenVTbW1mMHNLVmIyNl9TalVCZy1pWXFucjhmSU5LNm4wZ3dZakN4dk8xbWRkUQ?oc=5",
+   "date": "2026-12-27T14:43:16.000Z",
+   "transfer": false
+  },
+  {
    "title": "«Оренбург» разгромил «Рубин» в гостевом матче Кубка России",
    "source": "StavkiPrognozy.ru",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU5GZEFYeGtnZjhKQmJ5blFwaUUwZXM0Rk0yRU1UQjh1aWhjTzUzS0JGeGh5a0t6TVNXZjNqbENfS0lPN3hOeUd3N3A0Sjl2SlllU1haTXV2RFVzTFNCQ29uVU94WElGTzJWYW1ON2k3N09xZkY5M0FXdmVoemszOXJwVmFrWEhDendVQlhNZjY5X2ZxTVJ3eDRFclBoTGF3TVR4SGFMUQ?oc=5",
@@ -1333,10 +1340,10 @@
    "transfer": false
   },
   {
-   "title": "Дубль Дамьянович принес ЦСКА победу над «Рубином» в матче женской Суперлиги",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenNlYTNVcmRYZGt6dF9MWVVpemthcDhkZnU2aTd2ckhMdU9oWlNRRHZic3BuMVdVenJrUVN2Y0VQdUdxcjUtaDRJVmFKcFlDY1JNbm9pR1FmNUZNY1lMRGhxdXRGRDNvRWRMV1BDUFV5aTdNdmxib1dQVGlwVVc2bmRaMXRKSVd1aFYyNGZfNGNDdmNJa19maGRDYTNVQlRSZ1pHM3JzZ0t4azJkMkxUZ2d0aFRkdFZqTTdYUWFJMXhCWGxkVk41cmIzbks?oc=5",
-   "date": "2026-12-23T06:29:47.000Z",
+   "title": "Футбольный клуб Рубин: статистика во всех турнирах Спорт-Экспресс.",
+   "source": "sport-express.net",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWm80OXFVZkt1MVIwWVRrUm1ZcDdfWXYyZG85NjY2bHVaYlRTTVNvamp5UHBqc09ERHVaNVM0YXRKVm9yYTJYQ3AwbjQzemEzZmF3YlZMdExMSDVienVzd2JTdU1TVzJOUGp0UXNEbjFjZw?oc=5",
+   "date": "2026-12-23T03:17:56.000Z",
    "transfer": false
   },
   {
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTlCS21EN1psaWJvX2Zfa1h2NElGRXl0SFpadUp2TVFEcjRUaXdYOTNEWjhtQkpSNkUyQVVZU0JselFYSHBWb1FuanJqZkR2Sm9zakJwNDFrYm1PMjFNS1I4LTh1cDhWX1dBQlFxS1o5bnBtQ1U2dXpobDJkamtRbkYyS202QlFFZ1RN?oc=5",
    "date": "2026-12-22T12:50:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "Рубин - ЦСКА (1:2) 18 июля 2009. Россия. Чемпионат России. Премьер-лига. 2009. Протокол матча",
-   "source": "Sportbox",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHlxLUcyeUJmYjE1R3gwLUxGajJWOVRxYjZQUmI2anBsdEYyTUpUb2o1OV9YTVYzSVE3bXB6aFJZcmhQZXFvVDZ2Q0RFdzNla1Q5SVVFR1dxbGVta2ExOXEwdnV4WEp2Y3FvQkgxV3oybmxTOFU0aVE5dlByamVZZU8zMzdEamNCUUpQZmtGdDdIblNpcXlFOTdJd0M5XzA?oc=5",
-   "date": "2026-12-22T07:24:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-27T16:19:12.719Z",
+ "updated": "2026-12-27T16:55:12.318Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
