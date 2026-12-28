@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "Сафиуллин подвел итоги первой части сезона для «Рубина» после ухода Артиги",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdldDOEdObGRuT2VVbXVyX3RuZGNfNnV6dE5adGk4V0lCSXJXckZJcHNqY0FLQjVVYUJRT0Z0ZFgxWUVSYkczdENVT1hrMmFWZ3NGREdLMlhTeEpNOHJBWGoyUDJ1N1lhMnJ6cUIyREpjamRBVl84NXV5R3phV1J6ZjI1aFhfUUp4UVZQbTFvZ0lVZWRpY3UtT2pFa29BZG5KbndmUG9uSXdyVHlORGdWZUVVMkl0SEpD0gG-AUFVX3lxTE9zaEtrWlA1RUJNNS1zNDVVWjlkeWxrR1dBTkVVR2QyUUlaZm55WThDQnFHY0FOdVl1dk5vYTQ1TTFwQl9GVWZYLTBFVE9RV3BwaEdfc1RYdXhUdVd6c3daVkRXa2lQQVFSc1JMLWJxTnVEOVNkaFdTTHVLUFhBa2w2RERXSUhRM05KUm1lc2ZGS2JPcnRRSVdtckZfRHk4SkpEaXQtcWpWREx6OFBYUFk3SURzZzRsS1AyR28xbGc?oc=5",
+   "date": "2026-12-28T18:57:00.000Z",
+   "transfer": false
+  },
+  {
    "title": "Президент «Рубина» оценил работу Кузьмина",
    "source": "Евро-Футбол",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHFkUW9kTUVrZ2VuTk83WDY0RXc3SEdQTHg1V0xnamhHNGgxN3BSVkNmQzNNM0l0b056UU55U2h1cHUtMjF3N2d0RXhRQ2dGSlNqVDhDOWlITnFEYUVLZTJmYmUwNHY4YWVTcjluQURqTUc2VmFhNWJjdlNoX1NLaDA0a0tESU1qNUd5Y0k2MnFCaFk?oc=5",
@@ -1218,13 +1225,6 @@
    "source": "metaratings.by",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWRsc2RieU9FcUI0WENLckI2dVJjV2dOcGwtRzZmS2FjQWU0VXBaelVHRVJVYi1ob0o3V3h5c2tEMDNNSUxvM21COEFfNkRBR1k2RVJ4eXByYW1tMWk0WUFwUUxVV05ySkUyS0RFVDMyMXlmT1BQdDhEVm1QTUtRamNial9YbjBRakJ0aE9iS1hPRXlLMXNDSE00Q2hwTnVHMDFkV3pqZw?oc=5",
    "date": "2026-12-26T12:55:30.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Футболист «Ростова» Мелехин: «Сулейманов заслужил свой гол в матче с «Рубином»",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3haYWY0Tll4WVJiaTVuMjAxcEVlMl9SZ25DUzVVT3l4MnFmTll2WEZZRklLaFpIMlZ1MFBkT0FRb25yNVhTRFN2Vnc1Rzk1X0hKbzNPLThoeE14eFdQRTNuWjdFb1VkT0tFQVlFcHNJOVN4OW43OWJiNkswS2RNdEFzaExnZDBZRXk4QUd1RU04OXZJMWtVc2lFRHByWkNRa3ZYeEUzS1IyS3FKRVhTMjV6dzRTNHZMNFFRUVFmei1vdw?oc=5",
-   "date": "2026-12-26T11:56:06.000Z",
    "transfer": false
   },
   {
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-28T18:16:22.844Z",
+ "updated": "2026-12-28T19:08:52.579Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
