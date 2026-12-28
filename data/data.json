@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "Президент «Рубина» оценил результаты команды после отставки Артиги",
+   "source": "Спорт Mail",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10TjlWRW1ISHY1WVJqUG90bFBwNzRIWjUyYXhENXZoOEpmRFdSQ2NqR2E5QW5CcUdPczFjQzIyU3J0LWxxSzBNeHRFRldDMnBfRm9maDZTZWYwQVpKTHlzOUk4a2lmY2lQUVp1SlZRV1NpemZBbVBnMzRkdC1pUQ?oc=5",
+   "date": "2026-12-28T22:33:44.000Z",
+   "transfer": false
+  },
+  {
    "title": "Сафиуллин подвел итоги первой части сезона для «Рубина» после ухода Артиги",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdldDOEdObGRuT2VVbXVyX3RuZGNfNnV6dE5adGk4V0lCSXJXckZJcHNqY0FLQjVVYUJRT0Z0ZFgxWUVSYkczdENVT1hrMmFWZ3NGREdLMlhTeEpNOHJBWGoyUDJ1N1lhMnJ6cUIyREpjamRBVl84NXV5R3phV1J6ZjI1aFhfUUp4UVZQbTFvZ0lVZWRpY3UtT2pFa29BZG5KbndmUG9uSXdyVHlORGdWZUVVMkl0SEpD0gG-AUFVX3lxTE9zaEtrWlA1RUJNNS1zNDVVWjlkeWxrR1dBTkVVR2QyUUlaZm55WThDQnFHY0FOdVl1dk5vYTQ1TTFwQl9GVWZYLTBFVE9RV3BwaEdfc1RYdXhUdVd6c3daVkRXa2lQQVFSc1JMLWJxTnVEOVNkaFdTTHVLUFhBa2w2RERXSUhRM05KUm1lc2ZGS2JPcnRRSVdtckZfRHk4SkpEaXQtcWpWREx6OFBYUFk3SURzZzRsS1AyR28xbGc?oc=5",
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkNzMVhYR0U5eHoyWmI1ODIyNjhiWEhlMXR6bFlGUmpMRmM5UE5ZQnpPanJPcHBjNmlsMGRUX0lzVkZSTnBYQkttOGNVYldsaEx6d195eUxjM054eGIxWkdtMjZpZFNwcFhsUEVQSl9YUm1QNm11VlBnTFltNF9rUk9VSkFYdGh6NnFNbkRqaDZFMXY5bXNlSFl3SHFiaF9iR3c0R2FkU1F4MXIwQkZaQjdHbVYzVWFCbk9ZZdIBwgFBVV95cUxOV2ZybndxdEVGcGwtN0pJWlN3QVRob29rQ2Z0YWpPaTNEOVZtQ3Vhb215a0NEV1FsVXhWOGQwbWhmbWUzbkNxakZXWm52UEVuVmFCMUtKemktUkNZdUVjbmdRQWNkWlR4R0hxLVpBNkpzTjJCZldWalE3alFDNDVTTHl6YTgzb2NjQXZUVVgtZ1hvTzc1Q2M0Q3MxN3d3TmRULURVWnVwekFwdmhvQVgtSHdwZ2NhTFZmc1JJMXFqNk0zZw?oc=5",
    "date": "2026-12-23T13:11:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Слуцкий объяснил провал Артиги в «Рубине» решением руководства клуба",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSTFHSGF0UVJMQ1pXcFkyelhmalBrcGVYaTJtNXBXdFFNUzVXSVAwSlhrYzF6YmVXSXByU25NU2VBRU1hbXFmNXQ0azBmNmNNYy05eGJPbWJEaDZlek5xV05pd3lHdGpnZTdsdGxNYnd2c2Rsa2dFWlpoTW5xR3F1VDRZZXBBOVllRzNRWEVhU0xNdWVFbWVhUkFJR3IzcGdOcExGVmNkS2VMMlJi0gGyAUFVX3lxTE02a1BVSkgyUlJNdXF5cUotUUMzR3pnXzhxekFuTlA1dEZaN3RJUWZpZUhxU1M3SmFjSXNEYVNjd1dnNE0wSXZDbGRzOVNydG9uM01md1RFRlZpYkh0UVNmbTcyazNweFZpYlIzMGgzUTNhdExPblFxa1p6Y2tzd2RLNUtUSk5ZQnlxNVhpSWZLblNlXzlPNE9KM2NWNG5GMU9LRXh6aDByaXVxQW42ZThZcUE?oc=5",
-   "date": "2026-12-23T12:53:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-28T22:23:48.390Z",
+ "updated": "2026-12-28T23:03:46.933Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
