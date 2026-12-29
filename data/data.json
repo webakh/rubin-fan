@@ -1319,6 +1319,13 @@
    "transfer": false
   },
   {
+   "title": "Грицаенко Алексей: футболист команды Рубин — новости и статистика игрока",
+   "source": "Footboom",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qR3c5eXZweFlmX1N3T1haRVkxbU1ZWXNscDRMY0VvbHR4NjFCZXEtc2R0WmZveDNjbUVyOUx1QWpjMjdyLURWQXhEd0pvMkM2VXZGS3dBa0JPUDBMRG5Ec3lpV0dFYUFp?oc=5",
+   "date": "2026-12-25T00:03:14.000Z",
+   "transfer": false
+  },
+  {
    "title": "Слуцкий — о работе Артиги в «Рубине»: Это был гарантированный провал, который и случился",
    "source": "LiveResult",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFRUbUxpMG1WcUczSE80VHlLQzBIREg4aEpxSENuTG10cjlUU0VNRFAyOEw1ZG5TdnhVNFpSZi1VcGpCQmp2UFY4V3I1OGpHb2xvYldJUjB4cmlKV2FkMXZ4QUhUQW5WanI3SElSUkFhN05wSXptOUdEcDJicVF6dTJKRV9Sa3VGZHJPWnMzZl8xQ1FEaTNtMFBBR2RWekJwdm1CbHFIMFdkNDAtMy1FTElTNWUtZE93b204NXZINmM0MzA4eDI4Z3lB?oc=5",
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSTFHSGF0UVJMQ1pXcFkyelhmalBrcGVYaTJtNXBXdFFNUzVXSVAwSlhrYzF6YmVXSXByU25NU2VBRU1hbXFmNXQ0azBmNmNNYy05eGJPbWJEaDZlek5xV05pd3lHdGpnZTdsdGxNYnd2c2Rsa2dFWlpoTW5xR3F1VDRZZXBBOVllRzNRWEVhU0xNdWVFbWVhUkFJR3IzcGdOcExGVmNkS2VMMlJi0gGyAUFVX3lxTE02a1BVSkgyUlJNdXF5cUotUUMzR3pnXzhxekFuTlA1dEZaN3RJUWZpZUhxU1M3SmFjSXNEYVNjd1dnNE0wSXZDbGRzOVNydG9uM01md1RFRlZpYkh0UVNmbTcyazNweFZpYlIzMGgzUTNhdExPblFxa1p6Y2tzd2RLNUtUSk5ZQnlxNVhpSWZLblNlXzlPNE9KM2NWNG5GMU9LRXh6aDByaXVxQW42ZThZcUE?oc=5",
    "date": "2026-12-23T12:53:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Экс-тренер «Рубина» Хавьер Грасия вошёл в список кандидатов на пост тренера ЦСКА",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZm51UlhfVFJheVNkZGI3UFU4VG9QSGlkTG1Gd1draV90NEtXdlRrV05JQ0paVVBOOHY0eWx2ZWJ0c0ZRR2FRMG5kNnlHcUY5TURzc0RfTzJJWkoxc3J0YVNXd3M2cEdjeDd2WlVkcTFKdEdxTW82NWVHczg5Q09oNktUSU5SX0VRZTM5dXBHdFQtZTd1M1g1ZmVWTkRySTlUa0ZfRTI4cng4bGRqTm5uWUo3REpNZ2I5TUd0SW5GYWXSAcYBQVVfeXFMT1dPSkhYSHc5ZDVtNUt5aWNyM0RXa2pJbUtOa2tZenNCZjEzaDQxNlh2MllWczBOd2tZUG9oY202MXhHandCeTJoVVZtd2N1WlAzZUVVMm9ieUV2cC1RUno1ZHRwNlpBYzFIY2cybWp2empMMDFjWkJnQ3ZCT3hLYU9BdzBNT0luQ3duRkRtOFQwTlpZM0FlcVVLS1FJbU4xSUM5eURDRUhvVFp4eWc0S3Z1OHpXNDE0NE14WlhkcVZDdXRBOVd3?oc=5",
-   "date": "2026-12-23T11:00:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T00:32:21.757Z",
+ "updated": "2026-12-29T02:48:52.930Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
