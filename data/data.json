@@ -1293,7 +1293,7 @@
   {
    "title": "Бывший нападающий «Рубина» Иван Игнатьев может продолжить карьеру в «Факеле»",
    "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzZaTFZpS1BhOTY5YlRXNUZPOE1Fc1hKVjBfcnhnZjdqMXBHanNKZDZpM2RzQWdBc0NVeEJMamJ6ZF9fWDJGMzdJYWdRNk5rR0JtUWdqbXhtYWZVdkZmOEppc1h4Z0RDNHd3MjJ2NzJkY0ZpMUdMZEl1Ylkzbnc0MjB4UzF5a2c5SDFfRVI2Uk41YlByc0puMnlEdUxiM1o5VjAwcVVXcDBiMWRxNDQ4SVFPcVk5TWRLSDZn0gHAAUFVX3lxTE95dXJJTlpCSExENXprU2FUM1BGTWI3WDNKOWtOZGUxLU1CZG9oYVJ3SVZFVkRNMDkzZ2RjOVVPOHE5OUhXYVBZVHc1Vkw4Nl81NDdIcHRlUTkxNjRDWTJVTXgtUFkyREM4bFZFRVRVb3BSTVZWMEIta3czVUlCOGl6LXpvbTFvTkd6eWJ1QlFLeVl4a09Ud1FweEVUMjVhZ20ySHQ4TVJ5Yk5tZzh5RF9PeXV5dS11TFpxM2Z4Ql9BRQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzBadUFjcnczeTd2TTRFNTBJOTQtV1FaZzd2SXE2OUxSbHFaSU9JTllVeHB2eTUyRFA1UVBsR3AyQXJBWVNLVW1sMGVxeFVWVlFsdmJDT05nRElWVXF6ZVF0NFY5UmQ2YmNzU1RpSFpNNm9DZGFiU0xxZkJySjBhVVJ4czJFLVFEMWNrSDR1bVNwaE5UQk9GRl9GR0RPdnlqR2Zob3pDUndmcXdnb296eFJTQm1BMmtX0gG-AUFVX3lxTE4wWVlaQmRoMHpaa2VIbW5sTUJjTXRuZzRlMHpFR0JET3lRcVhWSnJzaXlGOUpTT0tCSlE3ek9uVVQ1bS0zYzhKZ0xRanFRLWt1bGFSaVVoMDAtOVI4THpmTnJUdFItZ2pIS2Y2c1JwQUFlTi0ycFE2dUFxWmhXNEJfZk9fWmQ4OTRLNzBfVnh0Rkl2NXgxMWRaM3BQNWQ0TGNkUjVTUGdxS0tTUEk5V19DNjhTbWg1T0l5Q3RTdnc?oc=5",
    "date": "2026-12-28T10:10:00.000Z",
    "transfer": false
   },
@@ -1302,6 +1302,13 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS0hJWUtOeTl1TjNTNHRCVnAtQjhFZlhOZ0phYlo1cWhqZHNLMHR2bGlsNVpteWJJUzRDWm9FVmVvWXRTcnpyVF9PeGxibnd0VkhKTldxRUprTV9UdDJqY2JMcW5YTDJKd1dMcnY0M2t1bDVnWTdhd1hSbnplTkdVOGlQT3ZXVEJNVHJyYTlDVXVaWmVmaUpoMnQzd1RnYzBVTzBPaWZxUjVBd1B0NUx2dEJRcVhPN2ItdkZ4eEV4dkF2NFRIbGZER1NXQTJwQzlHZGtXVFdCRlZ3MVh0NF9WTGhOR1BVUGZXMUZNRGFONmFEVUxDeEtYOTNB?oc=5",
    "date": "2026-12-28T07:24:35.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Краснодар» победил «Рубин» и вышел на третье место в таблице РПЛ",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUphNkNaTkpvZ1h2WkttUG5SNkU1eFBTNUdFRU40LTRKanp0T01ray1oSEpKX3FqVE5QQ1NRdDlmZm9HYmI0d1dseEtabjJnaE1pbUlSU0xGS0xYbFhROGhvRGcwQkt0U0Y5Q09GVXd3MGJOa3MwU01fMG81SS1WaTVMbndCWmgwT2Z4bnhVclMxa25sNXZSRU56S0hQQ3BIQkVSR3dFT3JaUzZMLWRocERmYm9mTkU?oc=5",
+   "date": "2026-12-28T07:22:57.000Z",
    "transfer": false
   },
   {
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzR5WXA3RnZjUXNJZFgtT0lmczdiNWFvRnd3dmtpWHZlTlQxQVlta1dvU0RQZTBWU21LcTUzMHNSMzBETU5vUGRYRU9OdTAtV2V2X3FkYUZhZ3FKS3RKQk5tSk1rNVJrNWU5aFhsSkdsTDV0OFVKNGVEUTFOMnRIOGRGdnF4SW_SAUxBVV95cUxQX1c1SDNWNW1HN2xvUzVpX29LbEZTZnc1NEUwaHgzVHVfS3Y1RlFDSGZmZUNTNFZsQS1faVJrX0RGbVY0N0pkamZmLXNX?oc=5",
    "date": "2026-12-26T07:10:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Гасилин посоветовал «Рубину» усилить две позиции в зимнее трансферное окно",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzlpQWNXZnluSTU0YkM1ZW85VDE4M3BRLUVfT1N0ZVpCckVUcWFjVnBUZWgxWDl2bGNhTlRzbUFKSWlRN0FUbFpRQU9aTnlEUTltSFpGM1pjRGlkTUNsYjMtV1BxSjlXRlgzRktpa1ZIWjJVSV9KWTJ4eVlPUE1VY3ZlUUhGMlZhOUVkZmUwbzdJOEdYYWxveTE1Yk56YUpHcndZWC13Z2tjSEJHT0ZuQ1ZBNmRJSms0ZXBBbUN3NFhIQQ?oc=5",
-   "date": "2026-12-26T07:02:30.000Z",
-   "transfer": true
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T22:24:33.810Z",
+ "updated": "2026-12-29T22:58:10.891Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
