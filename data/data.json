@@ -1298,13 +1298,6 @@
    "transfer": false
   },
   {
-   "title": "Футболист «Рубина» Иву — о матче с «Оренбургом»: «Учитывая результат последней игры в Кубке, сейчас ничья скорее в плюс»",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS0hJWUtOeTl1TjNTNHRCVnAtQjhFZlhOZ0phYlo1cWhqZHNLMHR2bGlsNVpteWJJUzRDWm9FVmVvWXRTcnpyVF9PeGxibnd0VkhKTldxRUprTV9UdDJqY2JMcW5YTDJKd1dMcnY0M2t1bDVnWTdhd1hSbnplTkdVOGlQT3ZXVEJNVHJyYTlDVXVaWmVmaUpoMnQzd1RnYzBVTzBPaWZxUjVBd1B0NUx2dEJRcVhPN2ItdkZ4eEV4dkF2NFRIbGZER1NXQTJwQzlHZGtXVFdCRlZ3MVh0NF9WTGhOR1BVUGZXMUZNRGFONmFEVUxDeEtYOTNB?oc=5",
-   "date": "2026-12-28T07:24:35.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Краснодар» победил «Рубин» и вышел на третье место в таблице РПЛ",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUphNkNaTkpvZ1h2WkttUG5SNkU1eFBTNUdFRU40LTRKanp0T01ray1oSEpKX3FqVE5QQ1NRdDlmZm9HYmI0d1dseEtabjJnaE1pbUlSU0xGS0xYbFhROGhvRGcwQkt0U0Y5Q09GVXd3MGJOa3MwU01fMG81SS1WaTVMbndCWmgwT2Z4bnhVclMxa25sNXZSRU56S0hQQ3BIQkVSR3dFT3JaUzZMLWRocERmYm9mTkU?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzR5WXA3RnZjUXNJZFgtT0lmczdiNWFvRnd3dmtpWHZlTlQxQVlta1dvU0RQZTBWU21LcTUzMHNSMzBETU5vUGRYRU9OdTAtV2V2X3FkYUZhZ3FKS3RKQk5tSk1rNVJrNWU5aFhsSkdsTDV0OFVKNGVEUTFOMnRIOGRGdnF4SW_SAUxBVV95cUxQX1c1SDNWNW1HN2xvUzVpX29LbEZTZnc1NEUwaHgzVHVfS3Y1RlFDSGZmZUNTNFZsQS1faVJrX0RGbVY0N0pkamZmLXNX?oc=5",
    "date": "2026-12-26T07:10:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "Гасилин посоветовал «Рубину» усилить две позиции в зимнее трансферное окно",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzlpQWNXZnluSTU0YkM1ZW85VDE4M3BRLUVfT1N0ZVpCckVUcWFjVnBUZWgxWDl2bGNhTlRzbUFKSWlRN0FUbFpRQU9aTnlEUTltSFpGM1pjRGlkTUNsYjMtV1BxSjlXRlgzRktpa1ZIWjJVSV9KWTJ4eVlPUE1VY3ZlUUhGMlZhOUVkZmUwbzdJOEdYYWxveTE1Yk56YUpHcndZWC13Z2tjSEJHT0ZuQ1ZBNmRJSms0ZXBBbUN3NFhIQQ?oc=5",
+   "date": "2026-12-26T07:02:30.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T19:41:23.433Z",
+ "updated": "2026-12-29T20:28:11.075Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
