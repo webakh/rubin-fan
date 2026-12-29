@@ -1153,8 +1153,15 @@
   {
    "title": "Экс-игрок «Рубина» Ребров возглавил футбольный клуб из ОАЭ",
    "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qcnR6SlhBM2lmRXY1VVQ2S2xCUjRKSzVMRy13bGY3ZDdrcTBlMzBaS2hWM2l1M044VUlEdG95REhaTUctVklvVGU3SFptX0pmMlpteQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qcnR6SlhBM2lmRXY1VVQ2S2xCUjRKSzVMRy13bGY3ZDdrcTBlMzBaS2hWM2l1M044VUlEdG95REhaTUctVklvVGU3SFptX0pmMlptedIBU0FVX3lxTE1HSExJYkdGRUNnVnRTcXl0UFBzRnV1N3lkUkpuMTc4bkoyX01FTEswbFR6RGZWWVJpM1lPTEhLUWNja2tKN3NIcDg0dFZoVlRONjJn?oc=5",
    "date": "2026-12-29T11:20:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Факел» может пополниться игроками «Краснодара», «Ростова», «Акрона» и «Рубина»",
+   "source": "Bombardir.ru",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm1jSkpOdW5SRUlaNjdGYjFkbHpuRHFnS0VXVkdYeElEeUNSY29qSE0zUWw4cmJOWlh5dkJGclc5aHFFVktMQV9GR01Cb1dCNGJVRFhDQVNHek9tRW1HNnpWckFhSjgtTXUtMXI2TFhFVXdCWGNMdmRCV2dVZFNXWmVtSGpPbE8zaGY5TUkxSlVMd2FZTzV4Y1hBaExoVFRtamfSAUxBVV95cUxQa0Zvb0Q3UXFBSHNwSVltcHZ3YUJQcUNsc1NrTTc0TU1CLVVid3FQaExzeVowQzJ2Y0UxVkFJUGNKM1lBNnNfaXNpODZF?oc=5",
+   "date": "2026-12-29T10:55:00.000Z",
    "transfer": false
   },
   {
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDZDRzQ1UGZxWmhQQ2xobVpPNk5vQ2NjUGhTcGRVaWR0SnF1LUN3dEhZMTl3WHRYdm1RSEp2R3FnM2ZIc1pfUEpmU210T09LVUc2dVVwRk5MaEQyT1hlM1NkcmlNVHJlSm11RmRXQ0liems3N3pmWWZCdjJaUDFwY1hQbkFkUVhNWjRFWlAta2FGdVl3djY1VE9wZjZZQVRyYUhxR3BzTHhtd9IBrwFBVV95cUxOZlMyQjhDWHc5YTBqREp2c3ZZMkFmNEhIQ2daNEFPT243cldHbFY3VEN0OXdsNGp1d3N2VjUzeExiajhoQ283TF9xMlpWUkRYWm5PWWNGdHk4bzNVYzNlRUw2UVJRV2JIQWVmS3lzTmxGd2xGN3hjYnBybGVZSmVSTkRJMmNHVXNEX3Z3Wk5ycmJUZzcxN3FRZ1NOTm1xUDQ0R2JHaEJXclJ1SFdXeDV3?oc=5",
    "date": "2026-12-25T14:10:00.000Z",
    "transfer": true
-  },
-  {
-   "title": "Газизов прокомментировал интерес «Рубина» к Агаларову",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk5fVlZkNy15eEhpVDFpYjRpN19NX1ZrbTY2ZzBESjhsdXFGX0J2Z1hHc1hTTUw3OEJ4Z1E0Q0NBVGhfUWRhYWRmeV9xRGZXYWktUFVTa3dvZXB4Z0tjOWFlblpFRkRJUFdGbE5OQUhEcFZwb0VPVkVVT01YNFM2UTZBektseXNxQ0R2MzlzQ2c4b016RjY0OTJn0gGfAUFVX3lxTE1IYzEtOWFINGZLTTdtTFl5VDJLdnpjYWF3UTRaQUUtZ3ZtVnZJY0t0R19TbEFuZ1dncGwxdzJyTHEwR1c4VnpMY1V2Y3V4Zy12Mml6WFloQkQ1cHF6REctakJwdGFPNk0tZkQ4V05iWmVDZmhEa1dTSzNvclpNenM4b216bjZfelRPX2M5Sm1HQzNaZVBGMTY3VlM2aUpVNA?oc=5",
-   "date": "2026-12-25T11:48:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T11:50:24.680Z",
+ "updated": "2026-12-29T12:32:55.859Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
