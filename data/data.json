@@ -1242,6 +1242,13 @@
    "transfer": false
   },
   {
+   "title": "Гасилин знает, в чём нуждается «Рубин»",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVmp6SmR0M2s2bEJaSUpKTjdZREtTd1lRMHpVLTJZZTkxWUpYSGV3WHlUeXNQVGQtZVhFb0ZqUUVzVk9YQ2JCUDdzRjQtSTREeHpNN25peXVsVkgzeFFoXzg0ZlFocFFQSThDQm1zaTd3ODIzMzlFUFZsaUc4YmNsRjAyUXFvVzRnT0tCNXp0RVd3Zw?oc=5",
+   "date": "2026-12-26T08:00:26.000Z",
+   "transfer": false
+  },
+  {
    "title": "Названы позиции, требующие усиления в «Рубине»",
    "source": "Bombardir.ru",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzR5WXA3RnZjUXNJZFgtT0lmczdiNWFvRnd3dmtpWHZlTlQxQVlta1dvU0RQZTBWU21LcTUzMHNSMzBETU5vUGRYRU9OdTAtV2V2X3FkYUZhZ3FKS3RKQk5tSk1rNVJrNWU5aFhsSkdsTDV0OFVKNGVEUTFOMnRIOGRGdnF4SW_SAUxBVV95cUxQX1c1SDNWNW1HN2xvUzVpX29LbEZTZnc1NEUwaHgzVHVfS3Y1RlFDSGZmZUNTNFZsQS1faVJrX0RGbVY0N0pkamZmLXNX?oc=5",
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkNzMVhYR0U5eHoyWmI1ODIyNjhiWEhlMXR6bFlGUmpMRmM5UE5ZQnpPanJPcHBjNmlsMGRUX0lzVkZSTnBYQkttOGNVYldsaEx6d195eUxjM054eGIxWkdtMjZpZFNwcFhsUEVQSl9YUm1QNm11VlBnTFltNF9rUk9VSkFYdGh6NnFNbkRqaDZFMXY5bXNlSFl3SHFiaF9iR3c0R2FkU1F4MXIwQkZaQjdHbVYzVWFCbk9ZZdIBwgFBVV95cUxOV2ZybndxdEVGcGwtN0pJWlN3QVRob29rQ2Z0YWpPaTNEOVZtQ3Vhb215a0NEV1FsVXhWOGQwbWhmbWUzbkNxakZXWm52UEVuVmFCMUtKemktUkNZdUVjbmdRQWNkWlR4R0hxLVpBNkpzTjJCZldWalE3alFDNDVTTHl6YTgzb2NjQXZUVVgtZ1hvTzc1Q2M0Q3MxN3d3TmRULURVWnVwekFwdmhvQVgtSHdwZ2NhTFZmc1JJMXFqNk0zZw?oc=5",
    "date": "2026-12-23T13:11:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Слуцкий объяснил провал Артиги в «Рубине» решением руководства клуба",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSTFHSGF0UVJMQ1pXcFkyelhmalBrcGVYaTJtNXBXdFFNUzVXSVAwSlhrYzF6YmVXSXByU25NU2VBRU1hbXFmNXQ0azBmNmNNYy05eGJPbWJEaDZlek5xV05pd3lHdGpnZTdsdGxNYnd2c2Rsa2dFWlpoTW5xR3F1VDRZZXBBOVllRzNRWEVhU0xNdWVFbWVhUkFJR3IzcGdOcExGVmNkS2VMMlJi0gGyAUFVX3lxTE02a1BVSkgyUlJNdXF5cUotUUMzR3pnXzhxekFuTlA1dEZaN3RJUWZpZUhxU1M3SmFjSXNEYVNjd1dnNE0wSXZDbGRzOVNydG9uM01md1RFRlZpYkh0UVNmbTcyazNweFZpYlIzMGgzUTNhdExPblFxa1p6Y2tzd2RLNUtUSk5ZQnlxNVhpSWZLblNlXzlPNE9KM2NWNG5GMU9LRXh6aDByaXVxQW42ZThZcUE?oc=5",
-   "date": "2026-12-23T12:53:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T02:48:52.930Z",
+ "updated": "2026-12-29T04:52:18.797Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
