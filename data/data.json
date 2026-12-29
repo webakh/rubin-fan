@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "Тренер \"Рубина\" предложил расширить РПЛ",
+   "source": "prospect.com.ru",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0hXMHlRQkx4WURBNGhBbzh5ZkJnSW51a0h4aWw0SW5sdVhCVnpzVVA4T3RBajNuaDV5VGhZekxwR19FV2tnRnpvV1BhN0F1TEF2OXhLLUM5Z3BFZHdEZWtKLWk4T0dnX3JWN3d6MG0wcDJFdm5TM0Z6XzNZbDFvYjlPR0RoQQ?oc=5",
+   "date": "2026-12-29T16:32:13.000Z",
+   "transfer": false
+  },
+  {
    "title": "Агаларов или Мусаев: кого «Рубин» возьмет зимой на позицию форварда?",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmFqaTBweW9pOFdZeS1BU2p2UEJpMUVoRGZOU1lGRHk5aGxvdlkzdXRBeDBta21KZl9fWW42Y3FUeE9IcXFrRThZazFFTVd0SVZrbWRfTXFMNVpybEwzOVJaekE0ZTRyT2J0V2xnaWI1SEhJcHg5ZndwNGttY2N4XzY4MU5SUjUycnhvQV9UeV9ON1pCbDJwTWctNDBrdUpZTTI5N3VhUEY?oc=5",
@@ -1254,13 +1261,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10TjlWRW1ISHY1WVJqUG90bFBwNzRIWjUyYXhENXZoOEpmRFdSQ2NqR2E5QW5CcUdPczFjQzIyU3J0LWxxSzBNeHRFRldDMnBfRm9maDZTZWYwQVpKTHlzOUk4a2lmY2lQUVp1SlZRV1NpemZBbVBnMzRkdC1pUQ?oc=5",
    "date": "2026-12-28T22:33:44.000Z",
    "transfer": false
-  },
-  {
-   "title": "Сафиуллин – о срыве трансфера Олейникова в «Рубин»: «Никаких конфликтов нет»",
-   "source": "БО Спорт",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MNlBSbHlPSlI1bmxrdVBoRlE0NjcxcU9HS1pLdkJ6QnJOLTMyZmVRdFgwTkRhMnFiOEp2cHYwVlNRN29tNWRDXzUyb1RVTnJYWG1ZaWQtbw?oc=5",
-   "date": "2026-12-28T22:08:00.000Z",
-   "transfer": true
   },
   {
    "title": "Сафиуллин подвел итоги первой части сезона для «Рубина» после ухода Артиги",
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-29T20:28:11.075Z",
+ "updated": "2026-12-29T21:53:57.027Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
