@@ -1172,13 +1172,6 @@
    "transfer": false
   },
   {
-   "title": "«Рубин» предложит 30 миллионов за нападающего клуба РПЛ",
-   "source": "Bombardir.ru",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzNfS0Z6TjVKZTBJUHNCWlo2NUZmZ2E1dVAyemhpUlpOa2ZGZmdRMXVpQ0JSVGhjTFVNY2RJZmxrRlBEQWhqdUlLaUdCUzcxUS1nWXhmaWlaYlBvSjZ5TWd2NDlRZEJ0ZzViUXV6c3BFVGJfSXVIUlRQQ0NCdlFIMnRaTGRLNzg0S3g1R3VjSUthSDNr0gFMQVVfeXFMTllHMU1zRE9jRXp4czFSb0NxbmtKUGVUdVNWemR0c3ZxQzJYZm5qNHRKSWNmLWdtcGNNalh5bTZLRDVQZUc3RzJJZ0hRWg?oc=5",
-   "date": "2026-12-30T10:29:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "Агент Мусаева допустил уход форварда из ЦСКА на фоне интереса «Рубина»",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOajY1MlBhM2JUUENtekJSYjNjaGozLTlRMTEyQU5VSk5UX3FZWEpjdnpCNlNiZ0F0Z1VQZElKcF91al9pcnU3WWpvTlZ5VENZM1dxWVN6V3BNcTNDYTZOM2x5dGstM0U1NlNhSFJRV19vdzRobzZtQnpybjVoYnZ6Z0RZV0t3LUdZdTRCR2szVGJPVkFBRzBLSm44bU1iSHhRamQ1OFRyNVVLN3FLS2fSAbMBQVVfeXFMTzVmV2RRMTV5TWJHLWJSc0FxdlQ4M2FYZUVwNEoxNzRobWlfSHJBelk1dy1IWkRFOGtQMW5zTlhVdUJuSEtXT0k0Z2YxTEprOFduNUY4V20tYU5YRWZnbUJNQmNlM3ZDbXF1anFWZlktNTBEYjJkaUF0ZUFsd3NSUm5WX3ZfT1JoYnB0NjNodFFOMTh2UDRac2ZLa2RGMFhNMFUtT2xDcVllbkdrcllaUndNY2c?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS0hJWUtOeTl1TjNTNHRCVnAtQjhFZlhOZ0phYlo1cWhqZHNLMHR2bGlsNVpteWJJUzRDWm9FVmVvWXRTcnpyVF9PeGxibnd0VkhKTldxRUprTV9UdDJqY2JMcW5YTDJKd1dMcnY0M2t1bDVnWTdhd1hSbnplTkdVOGlQT3ZXVEJNVHJyYTlDVXVaWmVmaUpoMnQzd1RnYzBVTzBPaWZxUjVBd1B0NUx2dEJRcVhPN2ItdkZ4eEV4dkF2NFRIbGZER1NXQTJwQzlHZGtXVFdCRlZ3MVh0NF9WTGhOR1BVUGZXMUZNRGFONmFEVUxDeEtYOTNB?oc=5",
    "date": "2026-12-28T07:24:35.000Z",
    "transfer": false
+  },
+  {
+   "title": "Экс-игрок «Рубина» Давиташвили может перейти в сербскую «Црвену Звезду»",
+   "source": "Спорт Mail",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11NlVxLTAxSl84Zm0ydjIwSC12SFJfQ3FnNHlkdXA5eFVPNUQyclpNdDFMcGkxWG5SaFhsSDNaYTNoM1RsV3JUMGh4VXAwUmdxam9nS2R6OTJfYUExWkJlRFZB?oc=5",
+   "date": "2026-12-26T19:05:50.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-30T22:34:05.998Z",
+ "updated": "2026-12-30T23:48:54.447Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
