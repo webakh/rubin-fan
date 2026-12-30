@@ -1172,13 +1172,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер «Рубина» Иванов — о работе с Артигой: «Мой фронт работы ограничивался расстановкой квадратов»",
-   "source": "Sport24.ru",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEpFUUp4SjY1MzBrV1pMS3FMUFp0T1JSdnVoc0owd2tuT0FxcHlHbnFrOHEzS0xJWFhocXFwZlpqSEtBaU9hQlVuUnhxZlBDWm1DUkZ2eFdqbTBEbkZYemdqMXNFZXJKNno0VE9DazZxdTFOelVaeDZuN3pHU2Q5b2ozcmdVa1VBR09fZGtpNVZiTklwREVkdU9IOGFsWWxzNUxRanpHRVRhejA1YUtrRFFJbGlGb0FKbUtNQ2VQNGFFbU53d3BDOXU5LWpzZU1y0gHWAUFVX3lxTE91SWZOTk85d0ZTME5MMlJTTENudVVQc0llV3FYOERER3BWUjE1cUZmVlZNMzhPYjk1UEJHYUg4UXFJZXJwVVNlVXNPU09jc0J5M1c5NmNseHJTWUpZY05WSGZULVdhUUFSVVlFWnVZMlZuSG0wcFdVaWVXNjd5a1BDRVFBdG9XNkVMYkZxMFJwS3BVaWdVN0NPY1JSN1BhZWluNXVLMHFUYzE2UUs3QWNyR3lOUzZWWFdMUnNwQW5Id3hacGtyd3pWZExIUGgxTm00ZmFPdHc?oc=5",
-   "date": "2026-12-29T13:31:16.000Z",
-   "transfer": false
-  },
-  {
    "title": "Стало известно, что «Рубин» ищет нападающего и правого вингера",
    "source": "evening-kazan",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTdkaTd1emh0UFFnQXhuVkRxZ3Bfcktrc1pWMWhVVkhVSE1fZzE1aENIVXRoSUViRHpScmNzN3Y2YXpLMS1ic0tORzIydHBTTFpocDJCOERIWm56QWtGUVNZb281M1dWN2tFT1lhdFZkUzRXRXJiRldhR3VwQWctQzBUWUN1VHJWVDJteDFSSW5lWmNaanl1bVNTUlZCdUd2WXlURm5VVTBoTnNKSkUwelpn0gGyAUFVX3lxTE55N2RpN3V6aHRQUWdBeG5WRHFncF9yS2tzWlYxaFVWSFVITV9nMTVoQ0hVdGhJRWJEelJyY3M3djZheksxLWJzS05HMjJ0cFNMWmhwMkI4REhabnpBa0ZRU1lvbzUzV1Y3a0VPWWF0VmRTNFdFcmJGV2FHdXBBZy1DMFRZQ3VUclZUMm14MVJJbmVaY1pqeXVtU1NSVkJ1R3ZZeVRGblVVMGhOc0pKRTB6Wmc?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzR5WXA3RnZjUXNJZFgtT0lmczdiNWFvRnd3dmtpWHZlTlQxQVlta1dvU0RQZTBWU21LcTUzMHNSMzBETU5vUGRYRU9OdTAtV2V2X3FkYUZhZ3FKS3RKQk5tSk1rNVJrNWU5aFhsSkdsTDV0OFVKNGVEUTFOMnRIOGRGdnF4SW_SAUxBVV95cUxQX1c1SDNWNW1HN2xvUzVpX29LbEZTZnc1NEUwaHgzVHVfS3Y1RlFDSGZmZUNTNFZsQS1faVJrX0RGbVY0N0pkamZmLXNX?oc=5",
    "date": "2026-12-26T07:10:00.000Z",
    "transfer": false
+  },
+  {
+   "title": "Гасилин посоветовал «Рубину» усилить две позиции в зимнее трансферное окно",
+   "source": "https://www.championat.ru/",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzlpQWNXZnluSTU0YkM1ZW85VDE4M3BRLUVfT1N0ZVpCckVUcWFjVnBUZWgxWDl2bGNhTlRzbUFKSWlRN0FUbFpRQU9aTnlEUTltSFpGM1pjRGlkTUNsYjMtV1BxSjlXRlgzRktpa1ZIWjJVSV9KWTJ4eVlPUE1VY3ZlUUhGMlZhOUVkZmUwbzdJOEdYYWxveTE1Yk56YUpHcndZWC13Z2tjSEJHT0ZuQ1ZBNmRJSms0ZXBBbUN3NFhIQQ?oc=5",
+   "date": "2026-12-26T07:02:30.000Z",
+   "transfer": true
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-30T03:26:22.149Z",
+ "updated": "2026-12-30T04:23:19.693Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
