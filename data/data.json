@@ -1151,10 +1151,24 @@
  },
  "news": [
   {
+   "title": "«Рубин» оценил Агаларова в 30 млн рублей и готовит предложение «Динамо»",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1NqY3BQcXMtbTM2eFFSZVlJSld4cEZrSVdJV2RMd3d2UWpSaG9IdFM1V1Vsb1hBWmVoV1JieEUtN0htWm50LXF1V1lBUFlGY202STQtTzNBWEdPeV9tT2NTTXRMc0xoVlplRjM2V3UydnFZRnZlMXMyR2xVVF9wczE0cm1UZUlJcG5meEZlMW03bnJ0cGlNa0UxVWFfV3h2dmdhN21CUEtlemRlZ0ZTQ9IBtgFBVV95cUxNQ3psT0xNTmIxYjAya3ZFMnlEMWVSbFQ4by1DWHlyUS1xNDQ1SjRIc0pfUlJxTV9GaFlCNkJfY3hpZm5JbjJHNm1oQmxVY0ZRNWlDRWlhN19SOGNiZVJkZDBwM3gxbGY2Q2wzczBnM3BfX2ZtUFVLeVJoTERYaW5JM0FhcjFJLUlVTDZORnlKRFhON3VXeG91elRMV09QNmk3TEtJcWFvdWtpdDlpNUtTU3FRbDhEZw?oc=5",
+   "date": "2026-12-30T11:10:00.000Z",
+   "transfer": false
+  },
+  {
+   "title": "«Рубин» готовит 30 миллионов на нападающего",
+   "source": "Евро-Футбол",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWExeWNMV3N5OHg3YUVISi1HUkRNTHJUaGFRdFRKWHBHMmN1YnF3cVg4emoxNVdUM1FvQlN1WENFZTBzWWNlaWJsNG9QV3JKVndWLTBzZTNfX1pHM1Y5UGVJcm5xYnVfX1hacFRteWQyZWZlYVU2TFFMT0t6WFlwWHFlZ0hZNnhMODVJMzdDSGtTNjgwcFFZX3R1bw?oc=5",
+   "date": "2026-12-30T10:49:39.000Z",
+   "transfer": false
+  },
+  {
    "title": "Стали известны детали оффера «Рубина» по Агаларову",
    "source": "Football24.ru",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXd6S3AydXNMVDJBZVg2c1hHYzdkZmpPYUJnVk53OUc1U1RqU2ZwV3RIZ1QyZWM3TUV0V2pmQlNFZ2x0ZVp6QnFCdzl0TkplbFVSR1lsVnZza3JVSUREam9nVy1sVlhMa2cySG9VXzh4VTZaZjFsRlJreFp0NG1sRXg0RHZyOXNaQTl0Y3B6UnZLSEh4V0I3NllreHFXZnBKTWZmblo2amNaSmJ0ZUN3WFg0ZUo3VEE?oc=5",
-   "date": "2026-12-30T10:35:49.000Z",
+   "date": "2026-12-30T10:36:05.000Z",
    "transfer": false
   },
   {
@@ -1223,7 +1237,7 @@
   {
    "title": "Экс-игрок «Рубина» Ребров возглавил футбольный клуб из ОАЭ",
    "source": "БИЗНЕС Online — Новости Казани",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HSExJYkdGRUNnVnRTcXl0UFBzRnV1N3lkUkpuMTc4bkoyX01FTEswbFR6RGZWWVJpM1lPTEhLUWNja2tKN3NIcDg0dFZoVlRONjJn0gFTQVVfeXFMTUdITEliR0ZFQ2dWdFNxeXRQUHNGdXU3eWRSSm4xNzhuSjJfTUVMSzBsVHpEZlZZUmkzWU9MSEtRY2Nra0o3c0hwODR0VmhWVE42Mmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qcnR6SlhBM2lmRXY1VVQ2S2xCUjRKSzVMRy13bGY3ZDdrcTBlMzBaS2hWM2l1M044VUlEdG95REhaTUctVklvVGU3SFptX0pmMlptedIBU0FVX3lxTE1HSExJYkdGRUNnVnRTcXl0UFBzRnV1N3lkUkpuMTc4bkoyX01FTEswbFR6RGZWWVJpM1lPTEhLUWNja2tKN3NIcDg0dFZoVlRONjJn?oc=5",
    "date": "2026-12-29T11:20:00.000Z",
    "transfer": false
   },
@@ -1345,20 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm1zNTN6eUY0QXFqaWVoS2xFMkNOQWNEUmdVTjBRNTB3RjQwd3VvaXhPVTJvdFJxMGlBYm9JemUxMkVkMkx4VWFFYm9Va2sxSXVPUjlxNDJ0ck1IZUpNeGlOSXZDLTNhYUxjLUMtc1VETFN4UndPcElSZktDNkVfMWVMYUpYNUMxTmEtNkNvN1JyUUFZSlVWeVZua2lzRjd4M0HSAacBQVVfeXFMT0QyTlowMzB6bm9FZWdLTDZQV18xaG8zenpuTFZkY0xkMlhqX3lHQTNPbEl0Zkl4SVpNUTRNX1RnaG93QTZ0WElMRjlVbWxya1U5WkVFQW5wNG9DVVB4YlZqdG1UZ0tSeU5WV2U1aXhZOHFlakxMU2xBQWI4VGhnMHh5dDdKM1BxVUI2YmJITUJhU0Jrc1BjLWdNa25HazRkZ1FabTdPaUk?oc=5",
    "date": "2026-12-26T18:50:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "«Црвена Звезда» может подписать экс-футболиста «Рубина» — Mozzart Sport",
-   "source": "https://www.championat.ru/",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNek1mOVZoLVI2dS1nVFlrRFNDNVh2NWUyNGZ0TnhMTEVGcHFFYnlVNWN3SDBKeVF2SnVvcXVNYnVJdjIwemZBaFkwaUk2Y3dUR3VzRG0wSjdYVENFb29WTXMtQnFCdXJKMGxiYnVqZXl5Z1lnMmxrWVhKdEdLT3FzN0h1MmdyUzdUYXMwV29qTWJXRFNkSURxUXRLVXlBOHBYdW1idmJ3MHozQ251VklrcjdhN2RkVDhZQkE?oc=5",
-   "date": "2026-12-26T16:30:27.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Гасилин назвал позиции, которые «Рубину» нужно усилить зимой",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE85MC1kOHdIMnVLUXpBYncxMUFjWl9pekY0RW9rdkhWTlFKaVRjYjFQeFFXeEtYeXRTZHYwOVloWEM1TEpDU21rS1Izb2g4NC1rX2RiQkdpYW52dmlaWmo4VnlubG9lamFnX1pjTUF0blpBT1NjTmY3ZW5kTEZKbjhRSXhJdjJVVFZMeUNKeUlVVUdwM1kyN21GMmVBT1QwQ3fSAacBQVVfeXFMUFljVFNOU1AxQzRiOFVyLXlmRVlISkZTZmwxcHB2VDRwSHdORmMxcF9LempMYnE2WHJ6ckdWOHdlVEJYanJjRFhDbTRiekd2NFlVWXBNX0drZ3ZVRTZEZ0U5cTRrVldEclhYZ0lkcnl4aVh2anUzVzVJR09zam1GR0JtcFpNZzF0YjQyaFp3eUNRMi1hUU9VMnhHTm1ndklVcW1GbkMxMzg?oc=5",
-   "date": "2026-12-26T10:29:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-30T10:41:17.230Z",
+ "updated": "2026-12-30T11:25:42.133Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
