@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1210,7 +1209,7 @@
   {
    "title": "Иванов – о потенциале футболиста «Рубина»: «Какой-то Винисиус»",
    "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQjRtRWoyUXF1NzNMQjBLNlRtb3h3UEFua2ZwU0pfQmxuRnNGOWNMT0R5QmdIb3ZmVl9zVWYxSGZad3loTW5aei12QnFnenk0a2VsaTBuQXIxQkQyMXhvTF81aTVJLWR0MUZBckp6LWtWVUNLaG1VRlVYQ2dkb1ZsSTE2MXlUUXN5dFQ4bF9UZTAzYnNRZGRjTm1MQ3V6d1nSAaQBQVVfeXFMUDgycERvcDB1T1hucGM1eU84Tno0ZkFtV0RHLWRnN1c4R19aaXJTMS13REFnRFdWRGhYWmJ2eXhJcmRvSVdBZklZXzdObjVzT1pFVjM0WVVUVTJwenJreF81WG91Sy1tRWlQbXNmOTdKMzRFMUk2eEQ4b2g4MXJUbUlJVFZlY196ZFNQV2VXMnpJNjlWcEVyTzRQR3Z0UVk5V3Z2U0s?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM3VQY25vTDFpczBRanpIZ1VkeUFXZnI4Tk43dE9CRnp1MG1hbllyb1dWTHBQemVhQW5CdWNKWm9XckQ5eEppQnhIYmJyTzFYcUE4UE81bU13YThaYVpPcXo4UFk0dUxoWEpseHhGRWhCTGg4ZlFXSnJvRXJhWlFHdFoyQkI5NkJKN0R5aWFjQVp1UkQxa0phcWg3TDU2NHg4c0HSAacBQVVfeXFMUEpMek94TUpQaktoRlpnTXNsR3YtVDhvaXdOWWtnNGVZWnhuQU5QYmxzcUxfMmhLZkh0c1k3S1BoQnJfYm1rRUMxOUN6dlRHU1luenJiS0hUalEwX2hYZURaSS1NcVF0NVBEbXdDaWJlYXNXeE5vQ0FMVGF4LXJGR0thbUZaOGhkTWhKSW1ZWFZuSXNyRjVyQXYtLXFXaVhZZVpDUXlEWXM?oc=5",
    "date": "2026-12-29T13:50:00.000Z",
    "transfer": false
   },
@@ -1391,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T08:42:03.232Z",
+ "updated": "2026-12-31T10:24:52.422Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
