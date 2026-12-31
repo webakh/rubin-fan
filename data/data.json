@@ -1165,13 +1165,6 @@
    "transfer": false
   },
   {
-   "title": "Махачкалинское «Динамо» назвало «Рубину» цену на Агаларова",
-   "source": "Бомбардир",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzZKblJsOFk0bXdfQmhqc3k3OENWUDFVNlU3OU5KZnlJdGVhTVVmOEdKNVlSZ1dDTnZxcnYtVUxoT1pXTXZkMi1hSGY4MUtMMHpTUnE2ZVZoRDdsNmZDZFBSNFhrUmRTUGx4dUxHUWVpd1Rpanh2WWwzVDZUSHhQWW5yNHRZaTRNNzB1Mm1MdkdBZ9IBTEFVX3lxTE5XS0RSUkRMTFVoLUxsUEJqWFZwekw3WklKX080YXRwM291emxyaE9oNjB6SWFWWDdjcGhrMDVFQUlYaEV5ZkFnSlY2Z2Y?oc=5",
-   "date": "2026-12-31T12:25:34.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Рубин» предложил 30 млн за Агаларова: Махачкала требует в 2,5 раза больше",
    "source": "sportandbets.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDFiRTROM3ZTTm9laEJ5amlRVVNmLTI3VEdLWnowTE5aQUxWYnBEVEgtT0wtS3FZaUJwbDhLaXdvOVNpUnd2WHFaYUhBSW9JMTdtd1RXQVF3TGhJczZYWmNaM3VKRnBHT0FYci1TakdGSldmd2Y4ZXBBajBLc1VKUGtNUVdUeERFTkZqRXkwcWxHWHRZb1JTSEg5ZDhKRzYtb3hFcF9Ld1U0UUt6WmRrVlBR?oc=5",
@@ -1197,6 +1190,13 @@
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGMxYlBJYlhrTEJXS0tQVlB4dGFaQTNoZGhYZVdYTFg4dl80N2VtTjM5bWNaa3R4T1lvQ3RJRDh1d1VhOURpQ0RDOGhUTEx6SWk1WjZQc0RKdk5XdjdOTWpJU0o3S2VkRnlYanE3b0hEb3hkc3FGUHNxNjQ3TDlxeURfR2JZT2FUVWxLQjdaUnZRbk1UM1BxamhKS01NdWpYa1ZJQXZGT2NTOHk3TFNkT3E5WQ?oc=5",
    "date": "2026-12-31T08:12:52.000Z",
+   "transfer": false
+  },
+  {
+   "title": "Махачкалинское «Динамо» назвало «Рубину» цену на Агаларова",
+   "source": "Бомбардир",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzZKblJsOFk0bXdfQmhqc3k3OENWUDFVNlU3OU5KZnlJdGVhTVVmOEdKNVlSZ1dDTnZxcnYtVUxoT1pXTXZkMi1hSGY4MUtMMHpTUnE2ZVZoRDdsNmZDZFBSNFhrUmRTUGx4dUxHUWVpd1Rpanh2WWwzVDZUSHhQWW5yNHRZaTRNNzB1Mm1MdkdBZ9IBTEFVX3lxTE5XS0RSUkRMTFVoLUxsUEJqWFZwekw3WklKX080YXRwM291emxyaE9oNjB6SWFWWDdjcGhrMDVFQUlYaEV5ZkFnSlY2Z2Y?oc=5",
+   "date": "2026-12-30T20:00:23.000Z",
    "transfer": false
   },
   {
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T21:59:43.364Z",
+ "updated": "2026-12-31T22:33:04.597Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
