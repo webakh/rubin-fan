@@ -2,8 +2,7 @@
  "errors": [
   "table: 403 https://site.api.espn.com/apis/v2/sports/soccer/rus.1/standings",
   "matches: matches: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule; 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/schedule?fixture=true",
-  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster",
-  "news: 503 https://news.google.com/rss/search?q=%22%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%22+%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB+when%3A14d&hl=ru&gl=RU&ceid=RU:ru"
+  "squad: 403 https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/teams/3851/roster"
  ],
  "table": [
   {
@@ -1152,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "«Рубин» предложил 30 млн за Агаларова: Махачкала требует в 2,5 раза больше",
+   "source": "sportandbets.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDFiRTROM3ZTTm9laEJ5amlRVVNmLTI3VEdLWnowTE5aQUxWYnBEVEgtT0wtS3FZaUJwbDhLaXdvOVNpUnd2WHFaYUhBSW9JMTdtd1RXQVF3TGhJczZYWmNaM3VKRnBHT0FYci1TakdGSldmd2Y4ZXBBajBLc1VKUGtNUVdUeERFTkZqRXkwcWxHWHRZb1JTSEg5ZDhKRzYtb3hFcF9Ld1U0UUt6WmRrVlBR?oc=5",
+   "date": "2026-12-31T12:03:19.000Z",
+   "transfer": false
+  },
+  {
    "title": "Стало известно, за сколько «Рубин» сможет купить Агаларова",
    "source": "Football24.ru",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1o1N01mekFHSDFmMXFkOTBZX2ZFX2hPNnp6M245ZkRObmh2RDJWOG9xRFJGcjZOMGQ3SU9abGdMeEIweGFqRjh2XzliVDFTd2pQR3VLajZVd1ZxM2tXdUxJWjNhQWNxRXNVcnY1OVVOQVJGZ1JSQ21ZM0JTUkJTWEhBa1NmRnU0eEV2TVZ5ZFlVNzhzR1I5RlVSWFpVYVdTbHJmc2dXRmdLdzJqTDR1dG9ROW55YXE0SnFERUY2UQ?oc=5",
@@ -1353,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdldDOEdObGRuT2VVbXVyX3RuZGNfNnV6dE5adGk4V0lCSXJXckZJcHNqY0FLQjVVYUJRT0Z0ZFgxWUVSYkczdENVT1hrMmFWZ3NGREdLMlhTeEpNOHJBWGoyUDJ1N1lhMnJ6cUIyREpjamRBVl84NXV5R3phV1J6ZjI1aFhfUUp4UVZQbTFvZ0lVZWRpY3UtT2pFa29BZG5KbndmUG9uSXdyVHlORGdWZUVVMkl0SEpD0gG-AUFVX3lxTE9zaEtrWlA1RUJNNS1zNDVVWjlkeWxrR1dBTkVVR2QyUUlaZm55WThDQnFHY0FOdVl1dk5vYTQ1TTFwQl9GVWZYLTBFVE9RV3BwaEdfc1RYdXhUdVd6c3daVkRXa2lQQVFSc1JMLWJxTnVEOVNkaFdTTHVLUFhBa2w2RERXSUhRM05KUm1lc2ZGS2JPcnRRSVdtckZfRHk4SkpEaXQtcWpWREx6OFBYUFk3SURzZzRsS1AyR28xbGc?oc=5",
    "date": "2026-12-28T18:57:00.000Z",
    "transfer": false
-  },
-  {
-   "title": "Президент «Рубина» оценил работу Кузьмина",
-   "source": "Евро-Футбол",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHFkUW9kTUVrZ2VuTk83WDY0RXc3SEdQTHg1V0xnamhHNGgxN3BSVkNmQzNNM0l0b056UU55U2h1cHUtMjF3N2d0RXhRQ2dGSlNqVDhDOWlITnFEYUVLZTJmYmUwNHY4YWVTcjluQURqTUc2VmFhNWJjdlNoX1NLaDA0a0tESU1qNUd5Y0k2MnFCaFk?oc=5",
-   "date": "2026-12-28T14:36:30.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1391,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T11:09:11.020Z",
+ "updated": "2026-12-31T12:30:04.372Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
