@@ -1193,13 +1193,6 @@
    "transfer": false
   },
   {
-   "title": "Футболист ЦСКА Данилов: «Могли забивать «Рубину» больше одного мяча»",
-   "source": "Матч ТВ",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdW9ILWk0RVpldWJDdUp2NXdJV0ZibEV5b3pNTV9GdDR3VGU0Sm5KUDFZa3Q4Vnl4MW84TkZKMXFBMkZ1OWptbURkYjlPU2tkRG9lX3RDbDlhVDNmaWk4T1k0UWtyaEJ5VXhpNUZjcUZ3WmpDX2VKT1JzTDN0RWI5bnBFOC1ZTWh1VW5rOGtuNVBaUC05OF9iVm5XZEtwbklmT1ZTRGdIUm95UGQ3Tm5IbGxSRQ?oc=5",
-   "date": "2026-12-31T08:18:55.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Крылья Советов» на выезде обыграли «Рубин» в матче 12‑го тура РПЛ",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGMxYlBJYlhrTEJXS0tQVlB4dGFaQTNoZGhYZVdYTFg4dl80N2VtTjM5bWNaa3R4T1lvQ3RJRDh1d1VhOURpQ0RDOGhUTEx6SWk1WjZQc0RKdk5XdjdOTWpJU0o3S2VkRnlYanE3b0hEb3hkc3FGUHNxNjQ3TDlxeURfR2JZT2FUVWxLQjdaUnZRbk1UM1BxamhKS01NdWpYa1ZJQXZGT2NTOHk3TFNkT3E5WQ?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDN5clg5UWcxNURyR1Zqa21nUVV2bW0xUU1zejJIaEhZbU92dHd3ampkT2xmYjJRVVYyMzlFQVhPeDVGdHo5aVRHTW9wb2ptTjNTcWFVcGpUZEFxWVlXNHNnOEhDVnVtMnBMRXM3QVllOXdQOUVWS2llOEF4bGh1NGF4eTJXOURNRmgwT1U2ek1IcGRJRTJTUzZBT0pTOHJtak5ERlFocnYxUTB2d1ROSV8yLWtCR1MzZ280NGxldm5qU094SVdIcDdtLVBNYWhuVjZsNnZNbDJkbFJSR2xOR3NOQlB1R0pXU1JYc3loQVdpRC1mMXc?oc=5",
    "date": "2026-12-29T07:09:56.000Z",
    "transfer": false
+  },
+  {
+   "title": "«Родина» и «Рубин» не забили голов в первом тайме матча РПЛ",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYl9idE5kU0pSRGg3ZEdGZnVQTXo4X1dyOENLSjhEWFhsbHMyLTFhRmZVRkczRXFPMHpyWXVaT1l1OHVpa0c2N0ctNVFNNXZqdDQ5cWVkV2FQakhUZlFTejcxTmVPTFBHX0VkNXpJbEE2RWpYLVMtLTRYUlVPbXVjYkZXTnZGeTZzc2lhSG5XNEItS3RoUWJtUjJiVTMxLWI3cDFPOWREYWpXZw?oc=5",
+   "date": "2026-12-29T07:01:04.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T20:45:18.160Z",
+ "updated": "2026-12-31T21:20:51.713Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
