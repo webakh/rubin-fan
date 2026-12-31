@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "Стало известно, за сколько «Рубин» сможет купить Агаларова",
+   "source": "Football24.ru",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1o1N01mekFHSDFmMXFkOTBZX2ZFX2hPNnp6M245ZkRObmh2RDJWOG9xRFJGcjZOMGQ3SU9abGdMeEIweGFqRjh2XzliVDFTd2pQR3VLajZVd1ZxM2tXdUxJWjNhQWNxRXNVcnY1OVVOQVJGZ1JSQ21ZM0JTUkJTWEhBa1NmRnU0eEV2TVZ5ZFlVNzhzR1I5RlVSWFpVYVdTbHJmc2dXRmdLdzJqTDR1dG9ROW55YXE0SnFERUY2UQ?oc=5",
+   "date": "2026-12-31T16:46:17.000Z",
+   "transfer": false
+  },
+  {
    "title": "ФК «Рубин»: главные события 2026 года",
    "source": "Официальный сайт ФК Рубин",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14enpYcTdtZnNURFlhdkFUbDNkMlM3dENYWlN0RzRwWXRXeTR3VlRHNGtjeXAtWWgwUGRCVF84SXI2clBiRGNuVkZZbkZrd21pSU5GVUJHUEpQUE5ZbWNRYlZndXBoaU5tUC1pblBPRzhnZnRaNWF3?oc=5",
@@ -1169,13 +1176,6 @@
    "source": "sportandbets.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDFiRTROM3ZTTm9laEJ5amlRVVNmLTI3VEdLWnowTE5aQUxWYnBEVEgtT0wtS3FZaUJwbDhLaXdvOVNpUnd2WHFaYUhBSW9JMTdtd1RXQVF3TGhJczZYWmNaM3VKRnBHT0FYci1TakdGSldmd2Y4ZXBBajBLc1VKUGtNUVdUeERFTkZqRXkwcWxHWHRZb1JTSEg5ZDhKRzYtb3hFcF9Ld1U0UUt6WmRrVlBR?oc=5",
    "date": "2026-12-31T12:03:19.000Z",
-   "transfer": false
-  },
-  {
-   "title": "Стало известно, за сколько «Рубин» сможет купить Агаларова",
-   "source": "Football24.ru",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1o1N01mekFHSDFmMXFkOTBZX2ZFX2hPNnp6M245ZkRObmh2RDJWOG9xRFJGcjZOMGQ3SU9abGdMeEIweGFqRjh2XzliVDFTd2pQR3VLajZVd1ZxM2tXdUxJWjNhQWNxRXNVcnY1OVVOQVJGZ1JSQ21ZM0JTUkJTWEhBa1NmRnU0eEV2TVZ5ZFlVNzhzR1I5RlVSWFpVYVdTbHJmc2dXRmdLdzJqTDR1dG9ROW55YXE0SnFERUY2UQ?oc=5",
-   "date": "2026-12-31T11:06:34.000Z",
    "transfer": false
   },
   {
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T16:42:58.791Z",
+ "updated": "2026-12-31T17:29:02.904Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
@@ -1501,7 +1501,7 @@
    "ru": "Даниил Кузнецов"
   },
   "Eddie Salcedo": {
-   "checked": "2026-12-24T16:12:08.072Z",
+   "checked": "2026-12-31T17:29:01.328Z",
    "ru": "Эдди Сальседо"
   },
   "Daniil Motorin": {
