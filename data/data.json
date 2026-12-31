@@ -1186,13 +1186,6 @@
    "transfer": false
   },
   {
-   "title": "Махачкалинское «Динамо» просит у «Рубина» 80 миллионов рублей за Агаларова",
-   "source": "sport-express.net",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjk3QjZubUZnMEJJZGhlNHU2MndOcG8tUnpLUFM2UFBXVzBQTTlqVVowTjN5VWc4ZWpuT1QwaXg2am1UbHVwd2pkR21PMGtNeERocHpEQ3MwaFZSR242VURTLVAtSmJUUG14V1RZaHBDZ0tCZUZ2cC16U3BfaUZ4SktUYzE2am1zTTFJc1JzZEpORzUzajJKYlZlN19iUWRMNmFxc2l0QW1Tc1h4bTdpaWI1ejg3ajR1NXYwRWFCS2RvOVFpQ1ZZZw?oc=5",
-   "date": "2026-12-31T09:39:00.000Z",
-   "transfer": false
-  },
-  {
    "title": "«Крылья Советов» на выезде обыграли «Рубин» в матче 12‑го тура РПЛ",
    "source": "Матч ТВ",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGMxYlBJYlhrTEJXS0tQVlB4dGFaQTNoZGhYZVdYTFg4dl80N2VtTjM5bWNaa3R4T1lvQ3RJRDh1d1VhOURpQ0RDOGhUTEx6SWk1WjZQc0RKdk5XdjdOTWpJU0o3S2VkRnlYanE3b0hEb3hkc3FGUHNxNjQ3TDlxeURfR2JZT2FUVWxLQjdaUnZRbk1UM1BxamhKS01NdWpYa1ZJQXZGT2NTOHk3TFNkT3E5WQ?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYl9idE5kU0pSRGg3ZEdGZnVQTXo4X1dyOENLSjhEWFhsbHMyLTFhRmZVRkczRXFPMHpyWXVaT1l1OHVpa0c2N0ctNVFNNXZqdDQ5cWVkV2FQakhUZlFTejcxTmVPTFBHX0VkNXpJbEE2RWpYLVMtLTRYUlVPbXVjYkZXTnZGeTZzc2lhSG5XNEItS3RoUWJtUjJiVTMxLWI3cDFPOWREYWpXZw?oc=5",
    "date": "2026-12-29T07:01:04.000Z",
    "transfer": false
+  },
+  {
+   "title": "Тренер «Оренбурга» Ахметзянов: «Мы прекрасно понимаем, как будет играть «Рубин»",
+   "source": "Матч ТВ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNblV3OFVlMGVrRTh1QlFPdzVBeWh0dnVwbzJDZmhoLU0wNUFtVzE0LWdSVUQ4QTB5ZE92U1RxQXFrTzdUQlFIcVZHak42MmJPejVSdEFMSDc1SmYxQkRvTEF6UWJuY1hjVkpJU3E1OHkxLXQ5XzRmdlhBZ3ZjR29oVDNFb1o2QmtoSWU2VXMzbUNIekp0ZUxBZFJUZ2RtZHpZU0t1bUlpN3NtcGtfbGZwQUFJb2tBcUxXTFlEX0MtTQ?oc=5",
+   "date": "2026-12-29T06:31:11.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2026-12-31T14:27:36.925Z",
+ "updated": "2026-12-31T16:42:58.791Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
@@ -1497,7 +1497,7 @@
    "ru": "Богдан Йочич"
   },
   "Daniil Kuznetsov": {
-   "checked": "2026-12-24T16:12:04.776Z",
+   "checked": "2026-12-31T16:42:23.693Z",
    "ru": "Даниил Кузнецов"
   },
   "Eddie Salcedo": {
@@ -1509,7 +1509,7 @@
    "ru": "Даниил Моторин"
   },
   "Nikita Lobov": {
-   "checked": "2026-12-24T16:12:03.085Z",
+   "checked": "2026-12-31T16:42:21.893Z",
    "ru": "Никита Лобов"
   },
   "Dardan Shabanhaxhaj": {
