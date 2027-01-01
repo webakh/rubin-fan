@@ -1235,13 +1235,6 @@
    "transfer": false
   },
   {
-   "title": "Тренер \"Рубина\" предложил расширить РПЛ",
-   "source": "prospect.com.ru",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0hXMHlRQkx4WURBNGhBbzh5ZkJnSW51a0h4aWw0SW5sdVhCVnpzVVA4T3RBajNuaDV5VGhZekxwR19FV2tnRnpvV1BhN0F1TEF2OXhLLUM5Z3BFZHdEZWtKLWk4T0dnX3JWN3d6MG0wcDJFdm5TM0Z6XzNZbDFvYjlPR0RoQQ?oc=5",
-   "date": "2026-12-29T16:32:13.000Z",
-   "transfer": false
-  },
-  {
    "title": "Агаларов или Мусаев: кого «Рубин» возьмет зимой на позицию форварда?",
    "source": "Реальное время",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmFqaTBweW9pOFdZeS1BU2p2UEJpMUVoRGZOU1lGRHk5aGxvdlkzdXRBeDBta21KZl9fWW42Y3FUeE9IcXFrRThZazFFTVd0SVZrbWRfTXFMNVpybEwzOVJaekE0ZTRyT2J0V2xnaWI1SEhJcHg5ZndwNGttY2N4XzY4MU5SUjUycnhvQV9UeV9ON1pCbDJwTWctNDBrdUpZTTI5N3VhUEY?oc=5",
@@ -1359,6 +1352,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUFkxOEhLTW52dUx0UEhyT3FxeWNiMWc0WHM1ekE5S0ltOF84M3pMTzJudkR4YmwxWDhuU2UzS0l1TVdzYVhJQV85Y01mTXFHRXZiS25WN241dDRYMk5XdHI3U0RnY28?oc=5",
    "date": "2026-12-28T22:33:44.000Z",
    "transfer": false
+  },
+  {
+   "title": "Сафиуллин подвел итоги первой части сезона для «Рубина» после ухода Артиги",
+   "source": "evening-kazan",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdldDOEdObGRuT2VVbXVyX3RuZGNfNnV6dE5adGk4V0lCSXJXckZJcHNqY0FLQjVVYUJRT0Z0ZFgxWUVSYkczdENVT1hrMmFWZ3NGREdLMlhTeEpNOHJBWGoyUDJ1N1lhMnJ6cUIyREpjamRBVl84NXV5R3phV1J6ZjI1aFhfUUp4UVZQbTFvZ0lVZWRpY3UtT2pFa29BZG5KbndmUG9uSXdyVHlORGdWZUVVMkl0SEpD0gG-AUFVX3lxTE9zaEtrWlA1RUJNNS1zNDVVWjlkeWxrR1dBTkVVR2QyUUlaZm55WThDQnFHY0FOdVl1dk5vYTQ1TTFwQl9GVWZYLTBFVE9RV3BwaEdfc1RYdXhUdVd6c3daVkRXa2lQQVFSc1JMLWJxTnVEOVNkaFdTTHVLUFhBa2w2RERXSUhRM05KUm1lc2ZGS2JPcnRRSVdtckZfRHk4SkpEaXQtcWpWREx6OFBYUFk3SURzZzRsS1AyR28xbGc?oc=5",
+   "date": "2026-12-28T18:57:00.000Z",
+   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2027-01-01T13:48:17.469Z",
+ "updated": "2027-01-01T14:36:09.772Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
