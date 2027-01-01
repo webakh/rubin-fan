@@ -1151,6 +1151,13 @@
  },
  "news": [
   {
+   "title": "Игра: ты точно вспомнишь этих игроков «Рубина»?",
+   "source": "БО Спорт",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ual9WVDR1aFdxTVU1czhqZk9HWERJN0R6ejNfVWo0WlFjWjcwMUNjdUp4eXo2Rzl0b3dlNDVBRVp0dUxCZ2MtT1dnWVdkYmN2cG5laUZ2RQ?oc=5",
+   "date": "2027-01-01T22:31:58.000Z",
+   "transfer": false
+  },
+  {
    "title": "Для Криштиану Роналду создали эксклюзивные часы – инициалы футболиста, «Золотой мяч» и рубины",
    "source": "Tribuna.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGpaN1p1cnF6UHZyQXhHNm9EWU1QbWxxYVJ4SkNOR2prQVpTblVoZXVmT2hocG81QWJVUTduekdnSEd5TURnblJMWWxXNEJUODJlQjY1UWcyOVFpcXcxaXVHZnpFU3o3QktwcURaNTBIODltVWhhbDFZeG9GWF96V1hVdTdIclZacnVCZTVjY3h3UlByWk1WQ0lMcldnUmRpanFMUXpkVEpoWXFSMEHSAbMBQVVfeXFMUFpUaXdzNjJ6S004bVI3XzI2Yk5IREpNWjNFcC1ublM2ZWNsZUlKVF9ldXRuM1czckhoaHJoeF9zTXAyMmdmSEw4RlA3MHZZejJDMHVrQUpRQm51MV9kVnlTeHp0UVhOWmtLcUk1R0YxUG1XV1BTZEp1c2Y3TEFuZGhseHlwa0tocXpGaXVOdHFWRnY0MGhBOEdZX1pLMnpLSDRIRDA1NlptNnlFNjkyNTloOGM?oc=5",
@@ -1299,7 +1306,7 @@
   },
   {
    "title": "«Факел» может пополниться игроками «Краснодара», «Ростова», «Акрона» и «Рубина»",
-   "source": "Бомбардир",
+   "source": "Bombardir.ru",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm1jSkpOdW5SRUlaNjdGYjFkbHpuRHFnS0VXVkdYeElEeUNSY29qSE0zUWw4cmJOWlh5dkJGclc5aHFFVktMQV9GR01Cb1dCNGJVRFhDQVNHek9tRW1HNnpWckFhSjgtTXUtMXI2TFhFVXdCWGNMdmRCV2dVZFNXWmVtSGpPbE8zaGY5TUkxSlVMd2FZTzV4Y1hBaExoVFRtamfSAUxBVV95cUxQa0Zvb0Q3UXFBSHNwSVltcHZ3YUJQcUNsc1NrTTc0TU1CLVVid3FQaExzeVowQzJ2Y0UxVkFJUGNKM1lBNnNfaXNpODZF?oc=5",
    "date": "2026-12-29T10:55:00.000Z",
    "transfer": false
@@ -1352,13 +1359,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUFkxOEhLTW52dUx0UEhyT3FxeWNiMWc0WHM1ekE5S0ltOF84M3pMTzJudkR4YmwxWDhuU2UzS0l1TVdzYVhJQV85Y01mTXFHRXZiS25WN241dDRYMk5XdHI3U0RnY28?oc=5",
    "date": "2026-12-28T22:33:44.000Z",
    "transfer": false
-  },
-  {
-   "title": "Сафиуллин подвел итоги первой части сезона для «Рубина» после ухода Артиги",
-   "source": "evening-kazan",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdldDOEdObGRuT2VVbXVyX3RuZGNfNnV6dE5adGk4V0lCSXJXckZJcHNqY0FLQjVVYUJRT0Z0ZFgxWUVSYkczdENVT1hrMmFWZ3NGREdLMlhTeEpNOHJBWGoyUDJ1N1lhMnJ6cUIyREpjamRBVl84NXV5R3phV1J6ZjI1aFhfUUp4UVZQbTFvZ0lVZWRpY3UtT2pFa29BZG5KbndmUG9uSXdyVHlORGdWZUVVMkl0SEpD0gG-AUFVX3lxTE9zaEtrWlA1RUJNNS1zNDVVWjlkeWxrR1dBTkVVR2QyUUlaZm55WThDQnFHY0FOdVl1dk5vYTQ1TTFwQl9GVWZYLTBFVE9RV3BwaEdfc1RYdXhUdVd6c3daVkRXa2lQQVFSc1JMLWJxTnVEOVNkaFdTTHVLUFhBa2w2RERXSUhRM05KUm1lc2ZGS2JPcnRRSVdtckZfRHk4SkpEaXQtcWpWREx6OFBYUFk3SURzZzRsS1AyR28xbGc?oc=5",
-   "date": "2026-12-28T18:57:00.000Z",
-   "transfer": false
   }
  ],
  "form": [
@@ -1390,7 +1390,7 @@
   "stats": "ESPN",
   "news": "RSS"
  },
- "updated": "2027-01-01T22:25:03.962Z",
+ "updated": "2027-01-01T22:58:29.200Z",
  "cup": [
   {
    "id": "cup-РОД_РУБ",
